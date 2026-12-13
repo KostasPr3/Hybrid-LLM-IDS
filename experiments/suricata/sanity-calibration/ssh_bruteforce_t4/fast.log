@@ -1,0 +1,8 @@
+10/04/2026-20:27:13.126809  [**] [1:2100366:8] GPL ICMP PING *NIX [**] [Classification: Misc activity] [Priority: 3] {ICMP} 192.168.56.10:8 -> 192.168.56.20:0
+10/04/2026-20:27:23.575713  [**] [1:2001219:20] ET SCAN Potential SSH Scan [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.56.10:42886 -> 192.168.56.20:22
+10/04/2026-20:27:23.650195  [**] [1:2006546:9] ET SCAN LibSSH Based Frequent SSH Connections Likely BruteForce Attack [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 192.168.56.10:42886 -> 192.168.56.20:22
+10/04/2026-20:27:46.240543  [**] [1:1000006:1] LOCAL SSH_BRUTEFORCE - SSH brute force, 9 connections to 22 within 60 s from one source [**] [Classification: (null)] [Priority: 3] {TCP} 192.168.56.10:44544 -> 192.168.56.20:22
+10/04/2026-20:28:06.510435  [**] [1:1000006:1] LOCAL SSH_BRUTEFORCE - SSH brute force, 9 connections to 22 within 60 s from one source [**] [Classification: (null)] [Priority: 3] {TCP} 192.168.56.10:44046 -> 192.168.56.20:22
+10/04/2026-20:28:06.644771  [**] [1:1000006:1] LOCAL SSH_BRUTEFORCE - SSH brute force, 9 connections to 22 within 60 s from one source [**] [Classification: (null)] [Priority: 3] {TCP} 192.168.56.10:44062 -> 192.168.56.20:22
+10/04/2026-20:28:08.553583  [**] [1:1000006:1] LOCAL SSH_BRUTEFORCE - SSH brute force, 9 connections to 22 within 60 s from one source [**] [Classification: (null)] [Priority: 3] {TCP} 192.168.56.10:44068 -> 192.168.56.20:22
+10/04/2026-20:28:08.699777  [**] [1:1000006:1] LOCAL SSH_BRUTEFORCE - SSH brute force, 9 connections to 22 within 60 s from one source [**] [Classification: (null)] [Priority: 3] {TCP} 192.168.56.10:44080 -> 192.168.56.20:22

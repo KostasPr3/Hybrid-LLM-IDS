@@ -1,0 +1,12 @@
+{
+  "seed": 20261028,
+  "benign": {"duration_s": 900, "web_users": 8, "think": [0.5, 2.5], "ssh_every_s": 150},
+  "episodes": [
+    {"at_s": 120, "type": "SSH_BRUTEFORCE", "src": "192.168.56.10", "duration_s": 60, "args": {"tasks": 4}},
+    {"at_s": 240, "type": "HTTP_FLOOD",     "src": "192.168.56.10", "duration_s": 30, "args": {"rate": 200, "keepalive": "off"}},
+    {"at_s": 360, "type": "ICMP_FLOOD",     "src": "192.168.56.10", "duration_s": 20, "args": {"rate": 2000}},
+    {"at_s": 480, "type": "UDP_FLOOD",      "src": "192.168.56.10", "duration_s": 20, "args": {"port": 53, "rate": 3000}},
+    {"at_s": 600, "type": "SYN_FLOOD",      "src": "192.168.56.10", "duration_s": 20, "args": {"port": 22, "rate": 2000}},
+    {"at_s": 720, "type": "PORT_SCAN",      "src": "192.168.56.10", "repeat": 3, "args": {"ports": "1-1000"}}
+  ]
+}

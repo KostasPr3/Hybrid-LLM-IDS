@@ -1,0 +1,3 @@
+10/04/2026-19:52:14.941656  [**] [1:2100366:8] GPL ICMP PING *NIX [**] [Classification: Misc activity] [Priority: 3] {ICMP} 192.168.56.10:8 -> 192.168.56.20:0
+10/04/2026-19:52:15.115714  [**] [1:2002825:11] ET INFO POSSIBLE Web Crawl using Curl [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.56.10:34656 -> 192.168.56.20:80
+10/04/2026-19:53:15.211509  [**] [1:2002825:11] ET INFO POSSIBLE Web Crawl using Curl [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.56.10:51772 -> 192.168.56.20:80

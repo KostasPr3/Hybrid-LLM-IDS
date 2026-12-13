@@ -1,0 +1,5 @@
+i: suricata: This is Suricata version 8.0.3 RELEASE running in USER mode
+i: mpm-hs: Rule group caching - loaded: 120 newly cached: 0 total cacheable: 120
+i: threads: Threads created -> RX: 1 W: 1 FM: 1 FR: 1   Engine started.
+i: suricata: Signal Received.  Stopping engine.
+i: pcap: read 1 file, 8032 packets, 1054462 bytes

@@ -1,0 +1,1298 @@
+{
+  "data/calibration/baseline.jsonl": {
+    "candidates": [],
+    "emitted": []
+  },
+  "data/calibration/icmp_flood.jsonl": {
+    "candidates": [
+      {
+        "ts": "2026-09-26T22:10:40Z",
+        "window_end": "2026-09-26T22:10:42Z",
+        "src_ip": "192.168.56.10",
+        "rule": "icmp_flood",
+        "attack_type": "ICMP_FLOOD",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "protocol": "icmp",
+          "packet_count": 1408,
+          "packets_per_second": 704.0,
+          "threshold": 100.0,
+          "window_seconds": 2.0
+        },
+        "description": "1408 ICMP packets from 192.168.56.10 in 2.0 s = 704 packets/s (threshold 100)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:10:40Z",
+        "window_end": "2026-09-26T22:10:42Z",
+        "src_ip": "192.168.56.20",
+        "rule": "icmp_flood",
+        "attack_type": "ICMP_FLOOD",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "protocol": "icmp",
+          "packet_count": 1408,
+          "packets_per_second": 704.0,
+          "threshold": 100.0,
+          "window_seconds": 2.0
+        },
+        "description": "1408 ICMP packets from 192.168.56.20 in 2.0 s = 704 packets/s (threshold 100)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:10:42Z",
+        "window_end": "2026-09-26T22:10:44Z",
+        "src_ip": "192.168.56.10",
+        "rule": "icmp_flood",
+        "attack_type": "ICMP_FLOOD",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "protocol": "icmp",
+          "packet_count": 1485,
+          "packets_per_second": 742.5,
+          "threshold": 100.0,
+          "window_seconds": 2.0
+        },
+        "description": "1485 ICMP packets from 192.168.56.10 in 2.0 s = 742 packets/s (threshold 100)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:10:42Z",
+        "window_end": "2026-09-26T22:10:44Z",
+        "src_ip": "192.168.56.20",
+        "rule": "icmp_flood",
+        "attack_type": "ICMP_FLOOD",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "protocol": "icmp",
+          "packet_count": 1485,
+          "packets_per_second": 742.5,
+          "threshold": 100.0,
+          "window_seconds": 2.0
+        },
+        "description": "1485 ICMP packets from 192.168.56.20 in 2.0 s = 742 packets/s (threshold 100)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:10:44Z",
+        "window_end": "2026-09-26T22:10:46Z",
+        "src_ip": "192.168.56.10",
+        "rule": "icmp_flood",
+        "attack_type": "ICMP_FLOOD",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "protocol": "icmp",
+          "packet_count": 1604,
+          "packets_per_second": 802.0,
+          "threshold": 100.0,
+          "window_seconds": 2.0
+        },
+        "description": "1604 ICMP packets from 192.168.56.10 in 2.0 s = 802 packets/s (threshold 100)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:10:44Z",
+        "window_end": "2026-09-26T22:10:46Z",
+        "src_ip": "192.168.56.20",
+        "rule": "icmp_flood",
+        "attack_type": "ICMP_FLOOD",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "protocol": "icmp",
+          "packet_count": 1604,
+          "packets_per_second": 802.0,
+          "threshold": 100.0,
+          "window_seconds": 2.0
+        },
+        "description": "1604 ICMP packets from 192.168.56.20 in 2.0 s = 802 packets/s (threshold 100)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:10:46Z",
+        "window_end": "2026-09-26T22:10:48Z",
+        "src_ip": "192.168.56.10",
+        "rule": "icmp_flood",
+        "attack_type": "ICMP_FLOOD",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "protocol": "icmp",
+          "packet_count": 1653,
+          "packets_per_second": 826.5,
+          "threshold": 100.0,
+          "window_seconds": 2.0
+        },
+        "description": "1653 ICMP packets from 192.168.56.10 in 2.0 s = 826 packets/s (threshold 100)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:10:46Z",
+        "window_end": "2026-09-26T22:10:48Z",
+        "src_ip": "192.168.56.20",
+        "rule": "icmp_flood",
+        "attack_type": "ICMP_FLOOD",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "protocol": "icmp",
+          "packet_count": 1653,
+          "packets_per_second": 826.5,
+          "threshold": 100.0,
+          "window_seconds": 2.0
+        },
+        "description": "1653 ICMP packets from 192.168.56.20 in 2.0 s = 826 packets/s (threshold 100)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:10:48Z",
+        "window_end": "2026-09-26T22:10:50Z",
+        "src_ip": "192.168.56.10",
+        "rule": "icmp_flood",
+        "attack_type": "ICMP_FLOOD",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "protocol": "icmp",
+          "packet_count": 1600,
+          "packets_per_second": 800.0,
+          "threshold": 100.0,
+          "window_seconds": 2.0
+        },
+        "description": "1600 ICMP packets from 192.168.56.10 in 2.0 s = 800 packets/s (threshold 100)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:10:48Z",
+        "window_end": "2026-09-26T22:10:50Z",
+        "src_ip": "192.168.56.20",
+        "rule": "icmp_flood",
+        "attack_type": "ICMP_FLOOD",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "protocol": "icmp",
+          "packet_count": 1600,
+          "packets_per_second": 800.0,
+          "threshold": 100.0,
+          "window_seconds": 2.0
+        },
+        "description": "1600 ICMP packets from 192.168.56.20 in 2.0 s = 800 packets/s (threshold 100)",
+        "src_macs": []
+      }
+    ],
+    "emitted": [
+      {
+        "ts": "2026-09-26T22:10:40Z",
+        "window_end": "2026-09-26T22:10:42Z",
+        "src_ip": "192.168.56.10",
+        "rule": "icmp_flood",
+        "attack_type": "ICMP_FLOOD",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "protocol": "icmp",
+          "packet_count": 1408,
+          "packets_per_second": 704.0,
+          "threshold": 100.0,
+          "window_seconds": 2.0
+        },
+        "description": "1408 ICMP packets from 192.168.56.10 in 2.0 s = 704 packets/s (threshold 100)",
+        "src_macs": []
+      }
+    ]
+  },
+  "data/calibration/port_scan.jsonl": {
+    "candidates": [
+      {
+        "ts": "2026-09-26T22:12:56Z",
+        "window_end": "2026-09-26T22:12:58Z",
+        "src_ip": "192.168.56.10",
+        "rule": "port_scan",
+        "attack_type": "PORT_SCAN",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "unique_ports": 869,
+          "threshold": 20,
+          "window_seconds": 2.0,
+          "packet_count": 871
+        },
+        "description": "869 distinct destination ports from 192.168.56.10 in 2.0 s (threshold 20)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:12:58Z",
+        "window_end": "2026-09-26T22:13:00Z",
+        "src_ip": "192.168.56.10",
+        "rule": "port_scan",
+        "attack_type": "PORT_SCAN",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "unique_ports": 131,
+          "threshold": 20,
+          "window_seconds": 2.0,
+          "packet_count": 131
+        },
+        "description": "131 distinct destination ports from 192.168.56.10 in 2.0 s (threshold 20)",
+        "src_macs": []
+      }
+    ],
+    "emitted": [
+      {
+        "ts": "2026-09-26T22:12:56Z",
+        "window_end": "2026-09-26T22:12:58Z",
+        "src_ip": "192.168.56.10",
+        "rule": "port_scan",
+        "attack_type": "PORT_SCAN",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "unique_ports": 869,
+          "threshold": 20,
+          "window_seconds": 2.0,
+          "packet_count": 871
+        },
+        "description": "869 distinct destination ports from 192.168.56.10 in 2.0 s (threshold 20)",
+        "src_macs": []
+      }
+    ]
+  },
+  "data/calibration/syn_flood.jsonl": {
+    "candidates": [
+      {
+        "ts": "2026-09-26T22:07:08Z",
+        "window_end": "2026-09-26T22:07:10Z",
+        "src_ip": "192.168.56.10",
+        "rule": "syn_flood",
+        "attack_type": "SYN_FLOOD",
+        "severity": "high",
+        "confidence": 1.0,
+        "evidence": {
+          "syn_count": 648,
+          "ack_count": 0,
+          "syn_per_ack": 648.0,
+          "min_syn": 200,
+          "min_syn_ack": 5.0,
+          "unique_ports": 1,
+          "syn_per_port": 648.0,
+          "min_syn_per_port": 5.0,
+          "window_seconds": 2.0
+        },
+        "description": "648 SYN and 0 ACK from 192.168.56.10 in 2.0 s (648.0 SYN per ACK, 648.0 SYN per port over 1 ports; thresholds 200, 5.0 and 5.0)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:07:08Z",
+        "window_end": "2026-09-26T22:07:10Z",
+        "src_ip": "192.168.56.20",
+        "rule": "port_scan",
+        "attack_type": "PORT_SCAN",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "unique_ports": 648,
+          "threshold": 20,
+          "window_seconds": 2.0,
+          "packet_count": 649
+        },
+        "description": "648 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:07:10Z",
+        "window_end": "2026-09-26T22:07:12Z",
+        "src_ip": "192.168.56.10",
+        "rule": "syn_flood",
+        "attack_type": "SYN_FLOOD",
+        "severity": "high",
+        "confidence": 1.0,
+        "evidence": {
+          "syn_count": 1485,
+          "ack_count": 0,
+          "syn_per_ack": 1485.0,
+          "min_syn": 200,
+          "min_syn_ack": 5.0,
+          "unique_ports": 1,
+          "syn_per_port": 1485.0,
+          "min_syn_per_port": 5.0,
+          "window_seconds": 2.0
+        },
+        "description": "1485 SYN and 0 ACK from 192.168.56.10 in 2.0 s (1485.0 SYN per ACK, 1485.0 SYN per port over 1 ports; thresholds 200, 5.0 and 5.0)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:07:10Z",
+        "window_end": "2026-09-26T22:07:12Z",
+        "src_ip": "192.168.56.20",
+        "rule": "port_scan",
+        "attack_type": "PORT_SCAN",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "unique_ports": 1485,
+          "threshold": 20,
+          "window_seconds": 2.0,
+          "packet_count": 1485
+        },
+        "description": "1485 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:07:12Z",
+        "window_end": "2026-09-26T22:07:14Z",
+        "src_ip": "192.168.56.10",
+        "rule": "syn_flood",
+        "attack_type": "SYN_FLOOD",
+        "severity": "high",
+        "confidence": 1.0,
+        "evidence": {
+          "syn_count": 1494,
+          "ack_count": 0,
+          "syn_per_ack": 1494.0,
+          "min_syn": 200,
+          "min_syn_ack": 5.0,
+          "unique_ports": 1,
+          "syn_per_port": 1494.0,
+          "min_syn_per_port": 5.0,
+          "window_seconds": 2.0
+        },
+        "description": "1494 SYN and 0 ACK from 192.168.56.10 in 2.0 s (1494.0 SYN per ACK, 1494.0 SYN per port over 1 ports; thresholds 200, 5.0 and 5.0)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:07:12Z",
+        "window_end": "2026-09-26T22:07:14Z",
+        "src_ip": "192.168.56.20",
+        "rule": "port_scan",
+        "attack_type": "PORT_SCAN",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "unique_ports": 1494,
+          "threshold": 20,
+          "window_seconds": 2.0,
+          "packet_count": 1494
+        },
+        "description": "1494 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:07:14Z",
+        "window_end": "2026-09-26T22:07:16Z",
+        "src_ip": "192.168.56.10",
+        "rule": "syn_flood",
+        "attack_type": "SYN_FLOOD",
+        "severity": "high",
+        "confidence": 1.0,
+        "evidence": {
+          "syn_count": 1561,
+          "ack_count": 0,
+          "syn_per_ack": 1561.0,
+          "min_syn": 200,
+          "min_syn_ack": 5.0,
+          "unique_ports": 1,
+          "syn_per_port": 1561.0,
+          "min_syn_per_port": 5.0,
+          "window_seconds": 2.0
+        },
+        "description": "1561 SYN and 0 ACK from 192.168.56.10 in 2.0 s (1561.0 SYN per ACK, 1561.0 SYN per port over 1 ports; thresholds 200, 5.0 and 5.0)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:07:14Z",
+        "window_end": "2026-09-26T22:07:16Z",
+        "src_ip": "192.168.56.20",
+        "rule": "port_scan",
+        "attack_type": "PORT_SCAN",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "unique_ports": 1560,
+          "threshold": 20,
+          "window_seconds": 2.0,
+          "packet_count": 1560
+        },
+        "description": "1560 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:07:16Z",
+        "window_end": "2026-09-26T22:07:18Z",
+        "src_ip": "192.168.56.20",
+        "rule": "port_scan",
+        "attack_type": "PORT_SCAN",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "unique_ports": 1589,
+          "threshold": 20,
+          "window_seconds": 2.0,
+          "packet_count": 1589
+        },
+        "description": "1589 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:07:16Z",
+        "window_end": "2026-09-26T22:07:18Z",
+        "src_ip": "192.168.56.10",
+        "rule": "syn_flood",
+        "attack_type": "SYN_FLOOD",
+        "severity": "high",
+        "confidence": 1.0,
+        "evidence": {
+          "syn_count": 1588,
+          "ack_count": 0,
+          "syn_per_ack": 1588.0,
+          "min_syn": 200,
+          "min_syn_ack": 5.0,
+          "unique_ports": 1,
+          "syn_per_port": 1588.0,
+          "min_syn_per_port": 5.0,
+          "window_seconds": 2.0
+        },
+        "description": "1588 SYN and 0 ACK from 192.168.56.10 in 2.0 s (1588.0 SYN per ACK, 1588.0 SYN per port over 1 ports; thresholds 200, 5.0 and 5.0)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:07:18Z",
+        "window_end": "2026-09-26T22:07:20Z",
+        "src_ip": "192.168.56.10",
+        "rule": "syn_flood",
+        "attack_type": "SYN_FLOOD",
+        "severity": "high",
+        "confidence": 1.0,
+        "evidence": {
+          "syn_count": 880,
+          "ack_count": 0,
+          "syn_per_ack": 880.0,
+          "min_syn": 200,
+          "min_syn_ack": 5.0,
+          "unique_ports": 1,
+          "syn_per_port": 880.0,
+          "min_syn_per_port": 5.0,
+          "window_seconds": 2.0
+        },
+        "description": "880 SYN and 0 ACK from 192.168.56.10 in 2.0 s (880.0 SYN per ACK, 880.0 SYN per port over 1 ports; thresholds 200, 5.0 and 5.0)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:07:18Z",
+        "window_end": "2026-09-26T22:07:20Z",
+        "src_ip": "192.168.56.20",
+        "rule": "port_scan",
+        "attack_type": "PORT_SCAN",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "unique_ports": 880,
+          "threshold": 20,
+          "window_seconds": 2.0,
+          "packet_count": 880
+        },
+        "description": "880 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)",
+        "src_macs": []
+      }
+    ],
+    "emitted": [
+      {
+        "ts": "2026-09-26T22:07:08Z",
+        "window_end": "2026-09-26T22:07:10Z",
+        "src_ip": "192.168.56.10",
+        "rule": "syn_flood",
+        "attack_type": "SYN_FLOOD",
+        "severity": "high",
+        "confidence": 1.0,
+        "evidence": {
+          "syn_count": 648,
+          "ack_count": 0,
+          "syn_per_ack": 648.0,
+          "min_syn": 200,
+          "min_syn_ack": 5.0,
+          "unique_ports": 1,
+          "syn_per_port": 648.0,
+          "min_syn_per_port": 5.0,
+          "window_seconds": 2.0
+        },
+        "description": "648 SYN and 0 ACK from 192.168.56.10 in 2.0 s (648.0 SYN per ACK, 648.0 SYN per port over 1 ports; thresholds 200, 5.0 and 5.0)",
+        "src_macs": []
+      }
+    ]
+  },
+  "data/calibration/udp_flood.jsonl": {
+    "candidates": [
+      {
+        "ts": "2026-09-26T22:09:20Z",
+        "window_end": "2026-09-26T22:09:22Z",
+        "src_ip": "192.168.56.10",
+        "rule": "udp_flood",
+        "attack_type": "UDP_FLOOD",
+        "severity": "high",
+        "confidence": 1.0,
+        "evidence": {
+          "protocol": "udp",
+          "packet_count": 2824,
+          "packets_per_second": 1412.0,
+          "threshold": 200.0,
+          "window_seconds": 2.0
+        },
+        "description": "2824 UDP packets from 192.168.56.10 in 2.0 s = 1412 packets/s (threshold 200)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:09:22Z",
+        "window_end": "2026-09-26T22:09:24Z",
+        "src_ip": "192.168.56.10",
+        "rule": "udp_flood",
+        "attack_type": "UDP_FLOOD",
+        "severity": "high",
+        "confidence": 1.0,
+        "evidence": {
+          "protocol": "udp",
+          "packet_count": 2898,
+          "packets_per_second": 1449.0,
+          "threshold": 200.0,
+          "window_seconds": 2.0
+        },
+        "description": "2898 UDP packets from 192.168.56.10 in 2.0 s = 1449 packets/s (threshold 200)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:09:24Z",
+        "window_end": "2026-09-26T22:09:26Z",
+        "src_ip": "192.168.56.10",
+        "rule": "udp_flood",
+        "attack_type": "UDP_FLOOD",
+        "severity": "high",
+        "confidence": 1.0,
+        "evidence": {
+          "protocol": "udp",
+          "packet_count": 2869,
+          "packets_per_second": 1434.5,
+          "threshold": 200.0,
+          "window_seconds": 2.0
+        },
+        "description": "2869 UDP packets from 192.168.56.10 in 2.0 s = 1434 packets/s (threshold 200)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:09:26Z",
+        "window_end": "2026-09-26T22:09:28Z",
+        "src_ip": "192.168.56.10",
+        "rule": "udp_flood",
+        "attack_type": "UDP_FLOOD",
+        "severity": "high",
+        "confidence": 1.0,
+        "evidence": {
+          "protocol": "udp",
+          "packet_count": 2890,
+          "packets_per_second": 1445.0,
+          "threshold": 200.0,
+          "window_seconds": 2.0
+        },
+        "description": "2890 UDP packets from 192.168.56.10 in 2.0 s = 1445 packets/s (threshold 200)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:09:28Z",
+        "window_end": "2026-09-26T22:09:30Z",
+        "src_ip": "192.168.56.10",
+        "rule": "udp_flood",
+        "attack_type": "UDP_FLOOD",
+        "severity": "high",
+        "confidence": 1.0,
+        "evidence": {
+          "protocol": "udp",
+          "packet_count": 2514,
+          "packets_per_second": 1257.0,
+          "threshold": 200.0,
+          "window_seconds": 2.0
+        },
+        "description": "2514 UDP packets from 192.168.56.10 in 2.0 s = 1257 packets/s (threshold 200)",
+        "src_macs": []
+      }
+    ],
+    "emitted": [
+      {
+        "ts": "2026-09-26T22:09:20Z",
+        "window_end": "2026-09-26T22:09:22Z",
+        "src_ip": "192.168.56.10",
+        "rule": "udp_flood",
+        "attack_type": "UDP_FLOOD",
+        "severity": "high",
+        "confidence": 1.0,
+        "evidence": {
+          "protocol": "udp",
+          "packet_count": 2824,
+          "packets_per_second": 1412.0,
+          "threshold": 200.0,
+          "window_seconds": 2.0
+        },
+        "description": "2824 UDP packets from 192.168.56.10 in 2.0 s = 1412 packets/s (threshold 200)",
+        "src_macs": []
+      }
+    ]
+  },
+  "tests/fixtures/icmp_flood_lab.jsonl": {
+    "candidates": [
+      {
+        "ts": "2026-09-26T22:10:40Z",
+        "window_end": "2026-09-26T22:10:42Z",
+        "src_ip": "192.168.56.10",
+        "rule": "icmp_flood",
+        "attack_type": "ICMP_FLOOD",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "protocol": "icmp",
+          "packet_count": 1408,
+          "packets_per_second": 704.0,
+          "threshold": 100.0,
+          "window_seconds": 2.0
+        },
+        "description": "1408 ICMP packets from 192.168.56.10 in 2.0 s = 704 packets/s (threshold 100)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:10:40Z",
+        "window_end": "2026-09-26T22:10:42Z",
+        "src_ip": "192.168.56.20",
+        "rule": "icmp_flood",
+        "attack_type": "ICMP_FLOOD",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "protocol": "icmp",
+          "packet_count": 1408,
+          "packets_per_second": 704.0,
+          "threshold": 100.0,
+          "window_seconds": 2.0
+        },
+        "description": "1408 ICMP packets from 192.168.56.20 in 2.0 s = 704 packets/s (threshold 100)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:10:42Z",
+        "window_end": "2026-09-26T22:10:44Z",
+        "src_ip": "192.168.56.10",
+        "rule": "icmp_flood",
+        "attack_type": "ICMP_FLOOD",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "protocol": "icmp",
+          "packet_count": 1485,
+          "packets_per_second": 742.5,
+          "threshold": 100.0,
+          "window_seconds": 2.0
+        },
+        "description": "1485 ICMP packets from 192.168.56.10 in 2.0 s = 742 packets/s (threshold 100)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:10:42Z",
+        "window_end": "2026-09-26T22:10:44Z",
+        "src_ip": "192.168.56.20",
+        "rule": "icmp_flood",
+        "attack_type": "ICMP_FLOOD",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "protocol": "icmp",
+          "packet_count": 1485,
+          "packets_per_second": 742.5,
+          "threshold": 100.0,
+          "window_seconds": 2.0
+        },
+        "description": "1485 ICMP packets from 192.168.56.20 in 2.0 s = 742 packets/s (threshold 100)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:10:44Z",
+        "window_end": "2026-09-26T22:10:46Z",
+        "src_ip": "192.168.56.10",
+        "rule": "icmp_flood",
+        "attack_type": "ICMP_FLOOD",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "protocol": "icmp",
+          "packet_count": 1604,
+          "packets_per_second": 802.0,
+          "threshold": 100.0,
+          "window_seconds": 2.0
+        },
+        "description": "1604 ICMP packets from 192.168.56.10 in 2.0 s = 802 packets/s (threshold 100)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:10:44Z",
+        "window_end": "2026-09-26T22:10:46Z",
+        "src_ip": "192.168.56.20",
+        "rule": "icmp_flood",
+        "attack_type": "ICMP_FLOOD",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "protocol": "icmp",
+          "packet_count": 1604,
+          "packets_per_second": 802.0,
+          "threshold": 100.0,
+          "window_seconds": 2.0
+        },
+        "description": "1604 ICMP packets from 192.168.56.20 in 2.0 s = 802 packets/s (threshold 100)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:10:46Z",
+        "window_end": "2026-09-26T22:10:48Z",
+        "src_ip": "192.168.56.10",
+        "rule": "icmp_flood",
+        "attack_type": "ICMP_FLOOD",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "protocol": "icmp",
+          "packet_count": 1653,
+          "packets_per_second": 826.5,
+          "threshold": 100.0,
+          "window_seconds": 2.0
+        },
+        "description": "1653 ICMP packets from 192.168.56.10 in 2.0 s = 826 packets/s (threshold 100)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:10:46Z",
+        "window_end": "2026-09-26T22:10:48Z",
+        "src_ip": "192.168.56.20",
+        "rule": "icmp_flood",
+        "attack_type": "ICMP_FLOOD",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "protocol": "icmp",
+          "packet_count": 1653,
+          "packets_per_second": 826.5,
+          "threshold": 100.0,
+          "window_seconds": 2.0
+        },
+        "description": "1653 ICMP packets from 192.168.56.20 in 2.0 s = 826 packets/s (threshold 100)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:10:48Z",
+        "window_end": "2026-09-26T22:10:50Z",
+        "src_ip": "192.168.56.10",
+        "rule": "icmp_flood",
+        "attack_type": "ICMP_FLOOD",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "protocol": "icmp",
+          "packet_count": 1600,
+          "packets_per_second": 800.0,
+          "threshold": 100.0,
+          "window_seconds": 2.0
+        },
+        "description": "1600 ICMP packets from 192.168.56.10 in 2.0 s = 800 packets/s (threshold 100)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:10:48Z",
+        "window_end": "2026-09-26T22:10:50Z",
+        "src_ip": "192.168.56.20",
+        "rule": "icmp_flood",
+        "attack_type": "ICMP_FLOOD",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "protocol": "icmp",
+          "packet_count": 1600,
+          "packets_per_second": 800.0,
+          "threshold": 100.0,
+          "window_seconds": 2.0
+        },
+        "description": "1600 ICMP packets from 192.168.56.20 in 2.0 s = 800 packets/s (threshold 100)",
+        "src_macs": []
+      }
+    ],
+    "emitted": [
+      {
+        "ts": "2026-09-26T22:10:40Z",
+        "window_end": "2026-09-26T22:10:42Z",
+        "src_ip": "192.168.56.10",
+        "rule": "icmp_flood",
+        "attack_type": "ICMP_FLOOD",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "protocol": "icmp",
+          "packet_count": 1408,
+          "packets_per_second": 704.0,
+          "threshold": 100.0,
+          "window_seconds": 2.0
+        },
+        "description": "1408 ICMP packets from 192.168.56.10 in 2.0 s = 704 packets/s (threshold 100)",
+        "src_macs": []
+      }
+    ]
+  },
+  "tests/fixtures/spread15_lab.jsonl": {
+    "candidates": [
+      {
+        "ts": "2026-09-27T16:36:32Z",
+        "window_end": "2026-09-27T16:36:34Z",
+        "src_ip": "192.168.56.20",
+        "rule": "port_scan",
+        "attack_type": "PORT_SCAN",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "unique_ports": 45,
+          "threshold": 20,
+          "window_seconds": 2.0,
+          "packet_count": 960
+        },
+        "description": "45 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-27T16:36:32Z",
+        "window_end": "2026-09-27T16:36:34Z",
+        "src_ip": "192.168.56.10",
+        "rule": "syn_flood",
+        "attack_type": "SYN_FLOOD",
+        "severity": "high",
+        "confidence": 1.0,
+        "evidence": {
+          "syn_count": 959,
+          "ack_count": 0,
+          "syn_per_ack": 959.0,
+          "min_syn": 200,
+          "min_syn_ack": 5.0,
+          "unique_ports": 15,
+          "syn_per_port": 63.93333333333333,
+          "min_syn_per_port": 5.0,
+          "window_seconds": 2.0
+        },
+        "description": "959 SYN and 0 ACK from 192.168.56.10 in 2.0 s (959.0 SYN per ACK, 63.9 SYN per port over 15 ports; thresholds 200, 5.0 and 5.0)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-27T16:36:34Z",
+        "window_end": "2026-09-27T16:36:36Z",
+        "src_ip": "192.168.56.10",
+        "rule": "syn_flood",
+        "attack_type": "SYN_FLOOD",
+        "severity": "high",
+        "confidence": 1.0,
+        "evidence": {
+          "syn_count": 933,
+          "ack_count": 0,
+          "syn_per_ack": 933.0,
+          "min_syn": 200,
+          "min_syn_ack": 5.0,
+          "unique_ports": 15,
+          "syn_per_port": 62.2,
+          "min_syn_per_port": 5.0,
+          "window_seconds": 2.0
+        },
+        "description": "933 SYN and 0 ACK from 192.168.56.10 in 2.0 s (933.0 SYN per ACK, 62.2 SYN per port over 15 ports; thresholds 200, 5.0 and 5.0)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-27T16:36:34Z",
+        "window_end": "2026-09-27T16:36:36Z",
+        "src_ip": "192.168.56.20",
+        "rule": "port_scan",
+        "attack_type": "PORT_SCAN",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "unique_ports": 45,
+          "threshold": 20,
+          "window_seconds": 2.0,
+          "packet_count": 933
+        },
+        "description": "45 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-27T16:36:36Z",
+        "window_end": "2026-09-27T16:36:38Z",
+        "src_ip": "192.168.56.10",
+        "rule": "syn_flood",
+        "attack_type": "SYN_FLOOD",
+        "severity": "high",
+        "confidence": 1.0,
+        "evidence": {
+          "syn_count": 492,
+          "ack_count": 0,
+          "syn_per_ack": 492.0,
+          "min_syn": 200,
+          "min_syn_ack": 5.0,
+          "unique_ports": 15,
+          "syn_per_port": 32.8,
+          "min_syn_per_port": 5.0,
+          "window_seconds": 2.0
+        },
+        "description": "492 SYN and 0 ACK from 192.168.56.10 in 2.0 s (492.0 SYN per ACK, 32.8 SYN per port over 15 ports; thresholds 200, 5.0 and 5.0)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-27T16:36:36Z",
+        "window_end": "2026-09-27T16:36:38Z",
+        "src_ip": "192.168.56.20",
+        "rule": "port_scan",
+        "attack_type": "PORT_SCAN",
+        "severity": "medium",
+        "confidence": 0.75,
+        "evidence": {
+          "unique_ports": 30,
+          "threshold": 20,
+          "window_seconds": 2.0,
+          "packet_count": 492
+        },
+        "description": "30 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)",
+        "src_macs": []
+      }
+    ],
+    "emitted": [
+      {
+        "ts": "2026-09-27T16:36:32Z",
+        "window_end": "2026-09-27T16:36:34Z",
+        "src_ip": "192.168.56.10",
+        "rule": "syn_flood",
+        "attack_type": "SYN_FLOOD",
+        "severity": "high",
+        "confidence": 1.0,
+        "evidence": {
+          "syn_count": 959,
+          "ack_count": 0,
+          "syn_per_ack": 959.0,
+          "min_syn": 200,
+          "min_syn_ack": 5.0,
+          "unique_ports": 15,
+          "syn_per_port": 63.93333333333333,
+          "min_syn_per_port": 5.0,
+          "window_seconds": 2.0
+        },
+        "description": "959 SYN and 0 ACK from 192.168.56.10 in 2.0 s (959.0 SYN per ACK, 63.9 SYN per port over 15 ports; thresholds 200, 5.0 and 5.0)",
+        "src_macs": []
+      }
+    ]
+  },
+  "tests/fixtures/syn_flood_lab.jsonl": {
+    "candidates": [
+      {
+        "ts": "2026-09-26T22:07:08Z",
+        "window_end": "2026-09-26T22:07:10Z",
+        "src_ip": "192.168.56.10",
+        "rule": "syn_flood",
+        "attack_type": "SYN_FLOOD",
+        "severity": "high",
+        "confidence": 1.0,
+        "evidence": {
+          "syn_count": 648,
+          "ack_count": 0,
+          "syn_per_ack": 648.0,
+          "min_syn": 200,
+          "min_syn_ack": 5.0,
+          "unique_ports": 1,
+          "syn_per_port": 648.0,
+          "min_syn_per_port": 5.0,
+          "window_seconds": 2.0
+        },
+        "description": "648 SYN and 0 ACK from 192.168.56.10 in 2.0 s (648.0 SYN per ACK, 648.0 SYN per port over 1 ports; thresholds 200, 5.0 and 5.0)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:07:08Z",
+        "window_end": "2026-09-26T22:07:10Z",
+        "src_ip": "192.168.56.20",
+        "rule": "port_scan",
+        "attack_type": "PORT_SCAN",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "unique_ports": 648,
+          "threshold": 20,
+          "window_seconds": 2.0,
+          "packet_count": 649
+        },
+        "description": "648 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:07:10Z",
+        "window_end": "2026-09-26T22:07:12Z",
+        "src_ip": "192.168.56.10",
+        "rule": "syn_flood",
+        "attack_type": "SYN_FLOOD",
+        "severity": "high",
+        "confidence": 1.0,
+        "evidence": {
+          "syn_count": 1485,
+          "ack_count": 0,
+          "syn_per_ack": 1485.0,
+          "min_syn": 200,
+          "min_syn_ack": 5.0,
+          "unique_ports": 1,
+          "syn_per_port": 1485.0,
+          "min_syn_per_port": 5.0,
+          "window_seconds": 2.0
+        },
+        "description": "1485 SYN and 0 ACK from 192.168.56.10 in 2.0 s (1485.0 SYN per ACK, 1485.0 SYN per port over 1 ports; thresholds 200, 5.0 and 5.0)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:07:10Z",
+        "window_end": "2026-09-26T22:07:12Z",
+        "src_ip": "192.168.56.20",
+        "rule": "port_scan",
+        "attack_type": "PORT_SCAN",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "unique_ports": 1485,
+          "threshold": 20,
+          "window_seconds": 2.0,
+          "packet_count": 1485
+        },
+        "description": "1485 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:07:12Z",
+        "window_end": "2026-09-26T22:07:14Z",
+        "src_ip": "192.168.56.10",
+        "rule": "syn_flood",
+        "attack_type": "SYN_FLOOD",
+        "severity": "high",
+        "confidence": 1.0,
+        "evidence": {
+          "syn_count": 1494,
+          "ack_count": 0,
+          "syn_per_ack": 1494.0,
+          "min_syn": 200,
+          "min_syn_ack": 5.0,
+          "unique_ports": 1,
+          "syn_per_port": 1494.0,
+          "min_syn_per_port": 5.0,
+          "window_seconds": 2.0
+        },
+        "description": "1494 SYN and 0 ACK from 192.168.56.10 in 2.0 s (1494.0 SYN per ACK, 1494.0 SYN per port over 1 ports; thresholds 200, 5.0 and 5.0)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:07:12Z",
+        "window_end": "2026-09-26T22:07:14Z",
+        "src_ip": "192.168.56.20",
+        "rule": "port_scan",
+        "attack_type": "PORT_SCAN",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "unique_ports": 1494,
+          "threshold": 20,
+          "window_seconds": 2.0,
+          "packet_count": 1494
+        },
+        "description": "1494 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:07:14Z",
+        "window_end": "2026-09-26T22:07:16Z",
+        "src_ip": "192.168.56.10",
+        "rule": "syn_flood",
+        "attack_type": "SYN_FLOOD",
+        "severity": "high",
+        "confidence": 1.0,
+        "evidence": {
+          "syn_count": 1561,
+          "ack_count": 0,
+          "syn_per_ack": 1561.0,
+          "min_syn": 200,
+          "min_syn_ack": 5.0,
+          "unique_ports": 1,
+          "syn_per_port": 1561.0,
+          "min_syn_per_port": 5.0,
+          "window_seconds": 2.0
+        },
+        "description": "1561 SYN and 0 ACK from 192.168.56.10 in 2.0 s (1561.0 SYN per ACK, 1561.0 SYN per port over 1 ports; thresholds 200, 5.0 and 5.0)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:07:14Z",
+        "window_end": "2026-09-26T22:07:16Z",
+        "src_ip": "192.168.56.20",
+        "rule": "port_scan",
+        "attack_type": "PORT_SCAN",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "unique_ports": 1560,
+          "threshold": 20,
+          "window_seconds": 2.0,
+          "packet_count": 1560
+        },
+        "description": "1560 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:07:16Z",
+        "window_end": "2026-09-26T22:07:18Z",
+        "src_ip": "192.168.56.20",
+        "rule": "port_scan",
+        "attack_type": "PORT_SCAN",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "unique_ports": 1589,
+          "threshold": 20,
+          "window_seconds": 2.0,
+          "packet_count": 1589
+        },
+        "description": "1589 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:07:16Z",
+        "window_end": "2026-09-26T22:07:18Z",
+        "src_ip": "192.168.56.10",
+        "rule": "syn_flood",
+        "attack_type": "SYN_FLOOD",
+        "severity": "high",
+        "confidence": 1.0,
+        "evidence": {
+          "syn_count": 1588,
+          "ack_count": 0,
+          "syn_per_ack": 1588.0,
+          "min_syn": 200,
+          "min_syn_ack": 5.0,
+          "unique_ports": 1,
+          "syn_per_port": 1588.0,
+          "min_syn_per_port": 5.0,
+          "window_seconds": 2.0
+        },
+        "description": "1588 SYN and 0 ACK from 192.168.56.10 in 2.0 s (1588.0 SYN per ACK, 1588.0 SYN per port over 1 ports; thresholds 200, 5.0 and 5.0)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:07:18Z",
+        "window_end": "2026-09-26T22:07:20Z",
+        "src_ip": "192.168.56.10",
+        "rule": "syn_flood",
+        "attack_type": "SYN_FLOOD",
+        "severity": "high",
+        "confidence": 1.0,
+        "evidence": {
+          "syn_count": 880,
+          "ack_count": 0,
+          "syn_per_ack": 880.0,
+          "min_syn": 200,
+          "min_syn_ack": 5.0,
+          "unique_ports": 1,
+          "syn_per_port": 880.0,
+          "min_syn_per_port": 5.0,
+          "window_seconds": 2.0
+        },
+        "description": "880 SYN and 0 ACK from 192.168.56.10 in 2.0 s (880.0 SYN per ACK, 880.0 SYN per port over 1 ports; thresholds 200, 5.0 and 5.0)",
+        "src_macs": []
+      },
+      {
+        "ts": "2026-09-26T22:07:18Z",
+        "window_end": "2026-09-26T22:07:20Z",
+        "src_ip": "192.168.56.20",
+        "rule": "port_scan",
+        "attack_type": "PORT_SCAN",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "unique_ports": 880,
+          "threshold": 20,
+          "window_seconds": 2.0,
+          "packet_count": 880
+        },
+        "description": "880 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)",
+        "src_macs": []
+      }
+    ],
+    "emitted": [
+      {
+        "ts": "2026-09-26T22:07:08Z",
+        "window_end": "2026-09-26T22:07:10Z",
+        "src_ip": "192.168.56.10",
+        "rule": "syn_flood",
+        "attack_type": "SYN_FLOOD",
+        "severity": "high",
+        "confidence": 1.0,
+        "evidence": {
+          "syn_count": 648,
+          "ack_count": 0,
+          "syn_per_ack": 648.0,
+          "min_syn": 200,
+          "min_syn_ack": 5.0,
+          "unique_ports": 1,
+          "syn_per_port": 648.0,
+          "min_syn_per_port": 5.0,
+          "window_seconds": 2.0
+        },
+        "description": "648 SYN and 0 ACK from 192.168.56.10 in 2.0 s (648.0 SYN per ACK, 648.0 SYN per port over 1 ports; thresholds 200, 5.0 and 5.0)",
+        "src_macs": []
+      }
+    ]
+  },
+  "tests/fixtures/portscan_lab.pcap": {
+    "candidates": [
+      {
+        "ts": "2026-09-25T00:39:14Z",
+        "window_end": "2026-09-25T00:39:16Z",
+        "src_ip": "192.168.56.10",
+        "rule": "port_scan",
+        "attack_type": "PORT_SCAN",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "unique_ports": 1000,
+          "threshold": 20,
+          "window_seconds": 2.0,
+          "packet_count": 1001
+        },
+        "description": "1000 distinct destination ports from 192.168.56.10 in 2.0 s (threshold 20)",
+        "src_macs": [
+          "08:00:27:fc:32:05"
+        ]
+      }
+    ],
+    "emitted": [
+      {
+        "ts": "2026-09-25T00:39:14Z",
+        "window_end": "2026-09-25T00:39:16Z",
+        "src_ip": "192.168.56.10",
+        "rule": "port_scan",
+        "attack_type": "PORT_SCAN",
+        "severity": "medium",
+        "confidence": 1.0,
+        "evidence": {
+          "unique_ports": 1000,
+          "threshold": 20,
+          "window_seconds": 2.0,
+          "packet_count": 1001
+        },
+        "description": "1000 distinct destination ports from 192.168.56.10 in 2.0 s (threshold 20)",
+        "src_macs": [
+          "08:00:27:fc:32:05"
+        ]
+      }
+    ]
+  }
+}

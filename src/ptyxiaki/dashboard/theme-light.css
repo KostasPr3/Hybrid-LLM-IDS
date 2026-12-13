@@ -1,0 +1,8 @@
+/* Theme variables, light (spec D16): the same roles, text >= 4.5:1 (checked 03/11). Static: no data. */
+:root {
+  --soc-page: #F3F5F8; --soc-bar: #FAFBFC; --soc-card: #FFFFFF; --soc-inner: #FAFBFC; --soc-border: #D8DEE6;
+  --soc-text: #0F1720; --soc-text2: #2B3644; --soc-muted: #525E6C; --soc-faint: #5F6B79; --soc-nav-active: #E3ECF8;
+  --soc-nav: #3A4655; --soc-attack: #D92D20; --soc-episode: #F4C7C9; --soc-blocked: #D97706; --soc-blocked-text: #8A4B00;
+  --soc-pending: #2563EB; --soc-pending-text: #1D4ED8; --soc-pending-border: #93B4F0; --soc-false: #7C3AED;
+  --soc-healthy: #059669; --soc-shadow: rgba(15, 23, 32, 0.05);
+}

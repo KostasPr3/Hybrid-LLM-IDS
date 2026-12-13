@@ -1,0 +1,81 @@
+table inet ptyxiaki {
+	set allow {
+		type ipv4_addr
+		elements = { 192.168.56.1, 192.168.56.20,
+			     192.168.56.30 }
+	}
+
+	set blocklist {
+		type ipv4_addr
+		size 4096
+		flags timeout
+		counter
+	}
+
+	chain input {
+		type filter hook input priority filter - 10; policy accept;
+		ip saddr @allow accept
+		ip saddr @blocklist counter packets 0 bytes 0 drop
+	}
+}
+table inet ptyxiaki {
+	set allow {
+		type ipv4_addr
+		elements = { 192.168.56.1, 192.168.56.20,
+			     192.168.56.30 }
+	}
+
+	set blocklist {
+		type ipv4_addr
+		size 4096
+		flags timeout
+		counter
+		elements = { 192.168.56.10 counter packets 0 bytes 0 timeout 2m expires 1m22s311ms }
+	}
+
+	chain input {
+		type filter hook input priority filter - 10; policy accept;
+		ip saddr @allow accept
+		ip saddr @blocklist counter packets 0 bytes 0 drop
+	}
+}
+table inet ptyxiaki {
+	set allow {
+		type ipv4_addr
+		elements = { 192.168.56.1, 192.168.56.20,
+			     192.168.56.30 }
+	}
+
+	set blocklist {
+		type ipv4_addr
+		size 4096
+		flags timeout
+		counter
+	}
+
+	chain input {
+		type filter hook input priority filter - 10; policy accept;
+		ip saddr @allow accept
+		ip saddr @blocklist counter packets 0 bytes 0 drop
+	}
+}
+table inet ptyxiaki {
+	set allow {
+		type ipv4_addr
+		elements = { 192.168.56.1, 192.168.56.20,
+			     192.168.56.30 }
+	}
+
+	set blocklist {
+		type ipv4_addr
+		size 4096
+		flags timeout
+		counter
+	}
+
+	chain input {
+		type filter hook input priority filter - 10; policy accept;
+		ip saddr @allow accept
+		ip saddr @blocklist counter packets 0 bytes 0 drop
+	}
+}

@@ -1,0 +1,5 @@
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-05T12:48:46.211Z", "t_end": "2017-07-05T13:10:39.585Z", "name": "DoS slowloris"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-05T13:15:37.936Z", "t_end": "2017-07-05T13:35:52.384Z", "name": "DoS Slowhttptest"}
+{"attack_type": "HTTP_FLOOD", "src_ip": "172.16.0.1", "t_start": "2017-07-05T13:43:23.194Z", "t_end": "2017-07-05T14:00:57.712Z", "name": "DoS Hulk"}
+{"attack_type": "HTTP_FLOOD", "src_ip": "172.16.0.1", "t_start": "2017-07-05T14:10:03.231Z", "t_end": "2017-07-05T14:20:08.915Z", "name": "DoS GoldenEye"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-05T18:12:15.650Z", "t_end": "2017-07-05T18:32:43.294Z", "name": "Heartbleed"}

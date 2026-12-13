@@ -1,0 +1,21 @@
+[2910 - Suricata-Main] 2026-10-21 19:15:36 Notice: suricata: This is Suricata version 8.0.3 RELEASE running in USER mode
+[2910 - Suricata-Main] 2026-10-21 19:15:36 Info: cpu: CPUs/cores online: 1
+[2910 - Suricata-Main] 2026-10-21 19:15:36 Info: suricata: Setting engine mode to IDS mode by default
+[2910 - Suricata-Main] 2026-10-21 19:15:36 Info: exception-policy: master exception-policy set to: auto
+[2910 - Suricata-Main] 2026-10-21 19:15:36 Info: suricata: Preparing unexpected signal handling
+[2910 - Suricata-Main] 2026-10-21 19:15:36 Info: logopenfile: fast output device (regular) initialized: fast.log
+[2910 - Suricata-Main] 2026-10-21 19:15:36 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[2910 - Suricata-Main] 2026-10-21 19:15:36 Info: logopenfile: stats output device (regular) initialized: stats.log
+[2910 - Suricata-Main] 2026-10-21 19:16:16 Info: detect: 1 rule files processed. 53222 rules successfully loaded, 0 rules failed, 0 rules skipped
+[2910 - Suricata-Main] 2026-10-21 19:16:16 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[2910 - Suricata-Main] 2026-10-21 19:16:17 Info: detect: 53227 signatures processed. 1207 are IP-only rules, 4530 are inspecting packet payload, 47254 inspect application layer, 110 are decoder event only
+[2910 - Suricata-Main] 2026-10-21 19:16:20 Notice: mpm-hs: Rule group caching - loaded: 120 newly cached: 0 total cacheable: 120
+[2910 - Suricata-Main] 2026-10-21 19:16:20 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket'
+[2912 - RX#01] 2026-10-21 19:16:20 Info: pcap: Starting file run for /home/kostas/captures/eval-02.pcap
+[2912 - RX#01] 2026-10-21 19:16:20 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
+[2910 - Suricata-Main] 2026-10-21 19:16:20 Notice: threads: Threads created -> RX: 1 W: 1 FM: 1 FR: 1   Engine started.
+[2912 - RX#01] 2026-10-21 19:16:32 Info: pcap: pcap file /home/kostas/captures/eval-02.pcap end of file reached (pcap err code 0)
+[2910 - Suricata-Main] 2026-10-21 19:16:32 Notice: suricata: Signal Received.  Stopping engine.
+[2910 - Suricata-Main] 2026-10-21 19:16:35 Info: suricata: time elapsed 15.054s
+[2912 - RX#01] 2026-10-21 19:16:35 Notice: pcap: read 1 file, 499915 packets, 63950899 bytes
+[2910 - Suricata-Main] 2026-10-21 19:16:35 Info: counters: Alerts: 1449

@@ -1,0 +1,18 @@
+# --- Core pipeline ---
+scapy>=2.5          # packet capture + parsing (Phase 1)
+pandas>=2.0         # data wrangling
+pyarrow>=15.0       # Parquet dataset export (Phase 5)
+scikit-learn>=1.4   # precision/recall/F1/confusion matrix (Phase 6)
+openpyxl>=3.1       # Phase 3B E6 rating sheet (.xlsx)
+xgboost==3.4.1      # Phase 5A ML baseline (spec M5); pinned, the frozen model files depend on it
+
+# --- Dashboard (Phase 4B) ---
+streamlit==1.66.1  # Phase 4B dashboard; also the pyproject extra [dashboard]
+
+# --- LLM backends (Phase 3) ---
+ollama>=0.3         # local models: Gemma3, TinyLlama
+google-genai>=0.3   # Gemini cloud API
+requests>=2.31
+
+# --- Config ---
+python-dotenv>=1.0  # load secrets from .env

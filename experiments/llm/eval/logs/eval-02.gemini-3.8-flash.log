@@ -1,0 +1,32 @@
+INFO ptyxiaki.detect.llm: Gemini thinking setting accepted: {'thinkingLevel': 'low'}
+INFO ptyxiaki.detect.llm: eval-02: 1015 records, 0 already decided; prompt v2 ecb3d765b246; -> experiments\llm\eval\eval-02.gemini.gemini-3.8-flash.predictions.jsonl
+--- LLM run summary ---
+load_ms: n/a
+decided: 944
+parse_failures: 81
+skipped_filtered: 41
+written: 985
+parse_ok_rate: 0.914 (863/944)
+latency_p50_ms: 3481
+latency_p95_ms: 5256
+labels: BENIGN 673, HTTP_FLOOD 41, ICMP_FLOOD 21, PORT_SCAN 143, SSH_BRUTEFORCE 44, SYN_FLOOD 11, UDP_FLOOD 11
+errors: truncated 81
+stopped: Gemini HTTP 402 (no credit): {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.. Rows so far are saved; rerun the same command to resume.
+INFO ptyxiaki.detect.llm: Gemini thinking setting accepted: {'thinkingLevel': 'low'}
+INFO ptyxiaki.detect.llm: eval-02: 1015 records, 985 already decided; prompt v2 ecb3d765b246; -> experiments\llm\eval\eval-02.gemini.gemini-3.8-flash.predictions.jsonl
+--- LLM run summary ---
+load_ms: n/a
+already_done: 985
+decided: 29
+parse_failures: 4
+skipped_filtered: 1
+written: 30
+parse_ok_rate: 0.862 (25/29)
+latency_p50_ms: 3939
+latency_p95_ms: 5624
+labels: BENIGN 23, HTTP_FLOOD 1, PORT_SCAN 5
+errors: truncated 4
+wrote -> experiments\llm\eval\eval-02.gemini.gemini-3.8-flash.predictions.jsonl

@@ -1,0 +1,96 @@
+== baseline (benign): 42 windows, data/calibration/2a2-reextract/baseline.jsonl
+   alerts (sid src->dest): 2100366 192.168.56.10->192.168.56.20 x41; unmatched 0
+   rules         : detected 0/0, class right 0/0, FP 0/42
+   tuned order A : detected 0/0, class right 0/0, FP 21/42 (.10 ATTACK_OTHER 21)
+   tuned order B : detected 0/0, class right 0/0, FP 21/42 (.10 ATTACK_OTHER 21)
+   attacker TCP flows: 1 destination ports (top: 80 x8); Victim reply flags: 0x14 x8
+== port_scan (PORT_SCAN): 4 windows, data/calibration/2a2-reextract/port_scan.jsonl
+   alerts (sid src->dest): 1000001 192.168.56.20->192.168.56.10 x49, 1000002 192.168.56.10->192.168.56.20 x5, 2100366 192.168.56.10->192.168.56.20 x1; unmatched 0
+   rules         : detected 2/2, class right 2/2, FP 0/2
+   tuned order A : detected 2/2, class right 2/2, FP 0/2
+   tuned order B : detected 2/2, class right 0/2, FP 0/2
+   attacker TCP flows: 1000 destination ports (top: 310 x1, 200 x1, 585 x1); Victim reply flags: 0x14 x999, 0x12 x1
+== syn_flood (SYN_FLOOD): 12 windows, data/calibration/2a2-reextract/syn_flood.jsonl
+   alerts (sid src->dest): 1000001 192.168.56.20->192.168.56.10 x379, 1000002 192.168.56.10->192.168.56.20 x35, 2100366 192.168.56.10->192.168.56.20 x1; unmatched 0
+   rules         : detected 6/6, class right 6/6, FP 0/6
+   tuned order A : detected 6/6, class right 0/6, FP 0/6
+   tuned order B : detected 6/6, class right 6/6, FP 0/6
+   attacker TCP flows: 1 destination ports (top: 80 x7656); Victim reply flags: 0x14 x7656
+== udp_flood (UDP_FLOOD): 12 windows, data/calibration/2a2-reextract/udp_flood.jsonl
+   alerts (sid src->dest): 1000003 192.168.56.10->192.168.56.20 x34, 2100366 192.168.56.10->192.168.56.20 x1; unmatched 0
+   rules         : detected 5/6, class right 5/6, FP 0/6
+   tuned order A : detected 6/6, class right 5/6, FP 0/6
+   tuned order B : detected 6/6, class right 5/6, FP 0/6
+   attacker TCP flows: 0 destination ports (top: ); Victim reply flags: 
+== icmp_flood (ICMP_FLOOD): 12 windows, data/calibration/2a2-reextract/icmp_flood.jsonl
+   alerts (sid src->dest): 1000004 192.168.56.10->192.168.56.20 x37, 1000004 192.168.56.20->192.168.56.10 x37, 2100366 192.168.56.10->192.168.56.20 x1; unmatched 0
+   rules         : detected 5/6, class right 5/6, FP 0/6
+   tuned order A : detected 6/6, class right 6/6, FP 0/6
+   tuned order B : detected 6/6, class right 6/6, FP 0/6
+   attacker TCP flows: 0 destination ports (top: ); Victim reply flags: 
+== spread15 (SYN_FLOOD): 8 windows, tests/fixtures/spread15_lab.jsonl
+   alerts (sid src->dest): 1000001 192.168.56.20->192.168.56.10 x121, 1000002 192.168.56.10->192.168.56.20 x10, 2100366 192.168.56.10->192.168.56.20 x1; unmatched 0
+   rules         : detected 3/4, class right 3/4, FP 0/4
+   tuned order A : detected 4/4, class right 0/4, FP 0/4
+   tuned order B : detected 4/4, class right 3/4, FP 0/4
+   attacker TCP flows: 15 destination ports (top: 8 x6, 9 x6, 6 x6); Victim reply flags: 0x14 x90
+== benign_web_light (benign): 100 windows, data/calibration/2c1/benign_web_light.jsonl
+   alerts (sid src->dest): 2002825 192.168.56.10->192.168.56.20 x2, 2100366 192.168.56.10->192.168.56.20 x1; unmatched 0
+   rules         : detected 0/0, class right 0/0, FP 0/100
+   tuned order A : detected 0/0, class right 0/0, FP 2/100 (.10 ATTACK_OTHER 2)
+   tuned order B : detected 0/0, class right 0/0, FP 2/100 (.10 ATTACK_OTHER 2)
+   attacker TCP flows: 1 destination ports (top: 80 x803); Victim reply flags: 0x1b x803
+== benign_web_busy (benign): 122 windows, data/calibration/2c1/benign_web_busy.jsonl
+   alerts (sid src->dest): 2002825 192.168.56.10->192.168.56.20 x2, 2100366 192.168.56.10->192.168.56.20 x1; unmatched 0
+   rules         : detected 0/0, class right 0/0, FP 0/122
+   tuned order A : detected 0/0, class right 0/0, FP 2/122 (.10 ATTACK_OTHER 2)
+   tuned order B : detected 0/0, class right 0/0, FP 2/122 (.10 ATTACK_OTHER 2)
+   attacker TCP flows: 1 destination ports (top: 80 x7117); Victim reply flags: 0x1b x7117
+== benign_ssh (benign): 20 windows, data/calibration/2c1/benign_ssh.jsonl
+   alerts (sid src->dest): 2001219 192.168.56.10->192.168.56.20 x1, 2100366 192.168.56.10->192.168.56.20 x1; unmatched 0
+   rules         : detected 0/0, class right 0/0, FP 0/20
+   tuned order A : detected 0/0, class right 0/0, FP 2/20 (.10 ATTACK_OTHER 1, .10 SSH_BRUTEFORCE 1)
+   tuned order B : detected 0/0, class right 0/0, FP 2/20 (.10 ATTACK_OTHER 1, .10 SSH_BRUTEFORCE 1)
+   attacker TCP flows: 1 destination ports (top: 22 x5); Victim reply flags: 0x1b x5
+== http_flood_20 (HTTP_FLOOD): 32 windows, data/calibration/2c1/http_flood_20.jsonl
+   alerts (sid src->dest): 2100366 192.168.56.10->192.168.56.20 x1; unmatched 0
+   rules         : detected 0/16, class right 0/16, FP 0/16
+   tuned order A : detected 1/16, class right 0/16, FP 0/16
+   tuned order B : detected 1/16, class right 0/16, FP 0/16
+   attacker TCP flows: 1 destination ports (top: 80 x8); Victim reply flags: 0x1b x8
+== http_flood_50 (HTTP_FLOOD): 32 windows, data/calibration/2c1/http_flood_50.jsonl
+   alerts (sid src->dest): 2100366 192.168.56.10->192.168.56.20 x1; unmatched 0
+   rules         : detected 0/16, class right 0/16, FP 0/16
+   tuned order A : detected 1/16, class right 0/16, FP 0/16
+   tuned order B : detected 1/16, class right 0/16, FP 0/16
+   attacker TCP flows: 1 destination ports (top: 80 x1500); Victim reply flags: 0x1b x1500
+== http_flood_200 (HTTP_FLOOD): 32 windows, data/calibration/2c1/http_flood_200.jsonl
+   alerts (sid src->dest): 1000005 192.168.56.10->192.168.56.20 x30, 2100366 192.168.56.10->192.168.56.20 x1; unmatched 0
+   rules         : detected 16/16, class right 16/16, FP 0/16
+   tuned order A : detected 16/16, class right 16/16, FP 0/16
+   tuned order B : detected 16/16, class right 16/16, FP 0/16
+   attacker TCP flows: 1 destination ports (top: 80 x64); Victim reply flags: 0x1b x64
+== ssh_bruteforce_t1 (SSH_BRUTEFORCE): 40 windows, data/calibration/2c1/ssh_bruteforce_t1.jsonl
+   alerts (sid src->dest): 2001219 192.168.56.10->192.168.56.20 x1, 2100366 192.168.56.10->192.168.56.20 x1; unmatched 0
+   rules         : detected 0/20, class right 0/20, FP 0/20
+   tuned order A : detected 2/20, class right 1/20, FP 0/20
+   tuned order B : detected 2/20, class right 1/20, FP 0/20
+   attacker TCP flows: 1 destination ports (top: 22 x5); Victim reply flags: 0x1b x4, 0x1a x1
+== ssh_bruteforce_t4 (SSH_BRUTEFORCE): 42 windows, data/calibration/2c1/ssh_bruteforce_t4.jsonl
+   alerts (sid src->dest): 1000006 192.168.56.10->192.168.56.20 x5, 2001219 192.168.56.10->192.168.56.20 x1, 2006546 192.168.56.10->192.168.56.20 x1, 2100366 192.168.56.10->192.168.56.20 x1; unmatched 0
+   rules         : detected 13/21, class right 13/21, FP 0/21
+   tuned order A : detected 5/21, class right 4/21, FP 0/21
+   tuned order B : detected 5/21, class right 4/21, FP 0/21
+   attacker TCP flows: 1 destination ports (top: 22 x13); Victim reply flags: 0x1b x9, 0x1a x4
+== syn_flood_22 (SYN_FLOOD): 22 windows, data/calibration/2c1/syn_flood_22.jsonl
+   alerts (sid src->dest): 1000002 192.168.56.10->192.168.56.20 x45, 2001219 192.168.56.10->192.168.56.20 x1, 2100366 192.168.56.10->192.168.56.20 x1; unmatched 0
+   rules         : detected 11/11, class right 11/11, FP 0/11
+   tuned order A : detected 11/11, class right 11/11, FP 0/11
+   tuned order B : detected 11/11, class right 11/11, FP 0/11
+   attacker TCP flows: 1 destination ports (top: 22 x10017); Victim reply flags: 0x12 x10017
+== syn_flood_80 (SYN_FLOOD): 24 windows, data/calibration/2c1/syn_flood_80.jsonl
+   alerts (sid src->dest): 1000002 192.168.56.10->192.168.56.20 x50, 2100366 192.168.56.10->192.168.56.20 x1; unmatched 0
+   rules         : detected 10/12, class right 10/12, FP 0/12
+   tuned order A : detected 11/12, class right 10/12, FP 0/12
+   tuned order B : detected 11/12, class right 10/12, FP 0/12
+   attacker TCP flows: 1 destination ports (top: 80 x10495); Victim reply flags: 0x12 x10495

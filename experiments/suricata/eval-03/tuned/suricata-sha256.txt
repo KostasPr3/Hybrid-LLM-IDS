@@ -1,0 +1,3 @@
+ea8f9b55833de6d048680d341314c448277c03e19a54bfeacf55d7d3ca363b8a  eve.json
+e4afba6bce8eb47a7634087debf0d844f65bcd58fcf61ef873146c2098a69f12  eval-03.pcap
+9abfb12adc870596c5782361359f3acd2878c02f7c769c9c69b0fa2bb13df899  /home/kostas/ptyxiaki/experiments/suricata/local.rules

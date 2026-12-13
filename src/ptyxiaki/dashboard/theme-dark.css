@@ -1,0 +1,8 @@
+/* Theme variables, dark (spec D16; the mockup's README). Static: no data. */
+:root {
+  --soc-page: #0B0F14; --soc-bar: #0F141B; --soc-card: #121821; --soc-inner: #0F141B; --soc-border: #1F2A37;
+  --soc-text: #E6EDF3; --soc-text2: #C9D4DF; --soc-muted: #8B98A5; --soc-faint: #7D8996; --soc-nav-active: #16263A;
+  --soc-nav: #AAB6C2; --soc-attack: #F05252; --soc-episode: #5B1E22; --soc-blocked: #F59E0B; --soc-blocked-text: #FBBF24;
+  --soc-pending: #60A5FA; --soc-pending-text: #93C5FD; --soc-pending-border: #1E4A7A; --soc-false: #A78BFA;
+  --soc-healthy: #34D399; --soc-shadow: rgba(0, 0, 0, 0.0);
+}

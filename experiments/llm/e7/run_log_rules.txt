@@ -1,0 +1,202 @@
+/home/kostas/ptyxiaki/.venv/lib/python3.14/site-packages/scapy/layers/tls/crypto/groups.py:25: CryptographyDeprecationWarning: Diffie-Hellman over finite fields (FFDH) is deprecated and support will be removed in a future release. Use a more modern key exchange algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dh import DHParameterNumbers
+INFO ptyxiaki.mitigate.runner: dry-run agent command: setup
+INFO ptyxiaki.mitigate.firewall: mitigation ready via dry-run (nothing is executed): ttl 300 s, never blocking 192.168.56.1, 192.168.56.20, 192.168.56.30; ip-mac policy learn, 4 static/learned bindings
+INFO ptyxiaki.detect.rules: loaded 6 rules: http_flood, icmp_flood, port_scan, ssh_bruteforce, syn_flood, udp_flood
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (47 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (66 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (75 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (81 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (88 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (98 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (95 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (93 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (77 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (95 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (94 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (91 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (93 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (96 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (86 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (83 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (93 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (89 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (93 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (79 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (89 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (83 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (89 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (81 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (84 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (92 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (86 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (90 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (91 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (89 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (93 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (101 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: blocked 192.168.56.10 for 300 s (ssh_bruteforce, 0.020 s after the alert)
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (91 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (ssh_bruteforce, 0.023 s after the alert)
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (96 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (ssh_bruteforce, 0.014 s after the alert)
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (90 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (95 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (ssh_bruteforce, 0.012 s after the alert)
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (98 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (95 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (ssh_bruteforce, 0.007 s after the alert)
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (95 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (97 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (ssh_bruteforce, 0.023 s after the alert)
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (98 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (97 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (ssh_bruteforce, 0.011 s after the alert)
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (95 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (97 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (ssh_bruteforce, 0.010 s after the alert)
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (95 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (ssh_bruteforce, 0.028 s after the alert)
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (97 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (ssh_bruteforce, 0.013 s after the alert)
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (86 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (95 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (93 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (81 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (81 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (97 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (86 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (80 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (97 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (92 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (96 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (97 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (97 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (97 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (97 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (88 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (95 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (92 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (96 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (97 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (91 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (96 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (96 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (94 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (94 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (98 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (98 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (89 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (101 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (103 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (http_flood, 0.009 s after the alert)
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (105 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (http_flood, 0.011 s after the alert)
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (90 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (http_flood, 0.020 s after the alert)
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (109 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (http_flood, 0.008 s after the alert)
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (89 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (http_flood, 0.018 s after the alert)
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (99 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (http_flood, 0.015 s after the alert)
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (109 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (http_flood, 0.010 s after the alert)
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (93 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (http_flood, 0.030 s after the alert)
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (105 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (http_flood, 0.015 s after the alert)
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (103 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (http_flood, 0.008 s after the alert)
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (109 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (http_flood, 0.018 s after the alert)
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (96 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (http_flood, 0.013 s after the alert)
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (112 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (http_flood, 0.022 s after the alert)
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (101 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (http_flood, 0.021 s after the alert)
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (102 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (http_flood, 0.021 s after the alert)
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (99 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (86 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (87 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (93 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (89 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (88 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (90 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (85 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (79 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (77 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (71 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (87 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (78 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (85 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (64 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (86 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (76 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (84 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (92 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (87 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (89 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (86 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (85 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (86 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (74 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (72 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (82 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (81 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (92 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (87 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (44 distinct destination ports from 192.168.56.20 in 2.0 s (threshold 20)) - taken as reply traffic; the source may be spoofed
+--- detection summary ---
+records_seen: 294
+records_invalid: 0
+alerts_raised: 146
+rule_errors: 0
+rule_slow: 0
+alerts_protected: 121
+alerts_whitelisted: 0
+alerts_suppressed: 0
+alerts_cooldown: 0
+alerts_out_of_order: 0
+alerts_undated: 0
+alerts_fired: 25
+HTTP_FLOOD: 15
+SSH_BRUTEFORCE: 10
+blocks_requested: 25
+blocks_applied: 1
+blocks_refreshed: 24
+blocks_refused: 0
+blocks_refused_ipmac: 0
+ipmac_unverified_blocks: 0
+blocks_failed: 0
+block_retries: 0
+blocks_abandoned: 0
+ipmac_bindings: 4
+ipmac_conflicts: 0

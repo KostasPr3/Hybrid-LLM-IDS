@@ -1,0 +1,47 @@
+{
+ "service": "lab-api",
+ "status": "ok",
+ "version": 3,
+ "items": [
+  {
+   "id": 0,
+   "name": "archive",
+   "count": 0
+  },
+  {
+   "id": 1,
+   "name": "budget",
+   "count": 37
+  },
+  {
+   "id": 2,
+   "name": "calendar",
+   "count": 74
+  },
+  {
+   "id": 3,
+   "name": "contacts",
+   "count": 10
+  },
+  {
+   "id": 4,
+   "name": "deploy",
+   "count": 47
+  },
+  {
+   "id": 5,
+   "name": "forms",
+   "count": 84
+  },
+  {
+   "id": 6,
+   "name": "handbook",
+   "count": 20
+  },
+  {
+   "id": 7,
+   "name": "inventory",
+   "count": 57
+  }
+ ]
+}

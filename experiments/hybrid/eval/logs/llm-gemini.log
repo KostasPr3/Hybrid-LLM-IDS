@@ -1,0 +1,16 @@
+INFO ptyxiaki.detect.llm: Gemini thinking setting accepted: {'thinkingLevel': 'low'}
+INFO ptyxiaki.detect.llm: reused 474 answers of the hybrid run experiments/hybrid/eval/eval-03.hybrid.gemini.gemini-3.8-flash.predictions.jsonl
+INFO ptyxiaki.detect.llm: eval-03: 1125 records, 474 already decided; prompt v2 ecb3d765b246; -> experiments\llm\eval\eval-03.gemini.gemini-3.8-flash.predictions.jsonl
+--- LLM run summary ---
+load_ms: n/a
+already_done: 474
+decided: 593
+reused_from_hybrid: 474
+skipped_filtered: 58
+written: 651
+parse_ok_rate: 1.000 (593/593)
+latency_p50_ms: 3441
+latency_p95_ms: 5721
+labels: BENIGN 370, HTTP_FLOOD 21, ICMP_FLOOD 21, PORT_SCAN 153, SSH_BRUTEFORCE 6, SYN_FLOOD 11, UDP_FLOOD 11
+wrote -> experiments\llm\eval\eval-03.gemini.gemini-3.8-flash.predictions.jsonl
+attempt 1 rc=0 {"rows_total": 1125, "decided": 1067, "skipped_filtered": 58, "parse_failures": 0, "transient_error": 0, "http_400": 0, "p50_ms": 3450, "p95_ms": 11412}

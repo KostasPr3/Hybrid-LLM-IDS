@@ -1,0 +1,4 @@
+run_all.sh (1012) exited 2026-10-20 18:56:41
+1b eval-01 check 1 {"rows_total": 1021, "decided": 976, "skipped_filtered": 45, "parse_failures": 0, "transient_error": 0, "p50_ms": 1867, "p95_ms": 2160} 2026-10-20 18:56:42
+1b eval-02 check 1 {"rows_total": 1015, "decided": 973, "skipped_filtered": 42, "parse_failures": 0, "transient_error": 0, "p50_ms": 1806, "p95_ms": 1912} 2026-10-20 18:56:42
+RESUME DONE 2026-10-20 18:56:42

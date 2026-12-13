@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "status": "frozen",
+  "frozen": "2026-10-26",
+  "approved": "2026-10-26, by the user (Phase 4A spec H2, acceptance A2)",
+  "derived_from": "data/calibration/2c1 and data/calibration/2a2-reextract only; decision and tables in experiments/hybrid/zones-calibration.md",
+  "semantics": "ESCALATE: no rule fires and escalate_min <= value < threshold. CONFIRM: the rule fires and threshold <= value < confirm_max. CLEAR_ATTACK: value >= confirm_max. Rules without an entry here have no zone: any hit is CLEAR_ATTACK.",
+  "zones": {
+    "ssh_bruteforce": {
+      "feature": "recent_completed_conns_per_port[\"22\"]",
+      "escalate_min": 3,
+      "threshold": 9,
+      "confirm_max": 12
+    },
+    "http_flood": {
+      "feature": "http_requests / window_seconds",
+      "escalate_min": 45,
+      "threshold": 78,
+      "confirm_max": 98
+    }
+  }
+}

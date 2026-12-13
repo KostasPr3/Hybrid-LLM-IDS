@@ -1,0 +1,11 @@
+INFO ptyxiaki.detect.llm: eval-01: 1021 records, 0 already decided; prompt v2 ecb3d765b246; -> experiments\llm\eval\eval-01.ollama.gemma3-4b.predictions.jsonl
+--- LLM run summary ---
+load_ms: 34719
+decided: 976
+skipped_filtered: 45
+written: 1021
+parse_ok_rate: 1.000 (976/976)
+latency_p50_ms: 4228
+latency_p95_ms: 4739
+labels: BENIGN 71, HTTP_FLOOD 393, ICMP_FLOOD 21, PORT_SCAN 54, SSH_BRUTEFORCE 48, SYN_FLOOD 381, UDP_FLOOD 8
+wrote -> experiments\llm\eval\eval-01.ollama.gemma3-4b.predictions.jsonl

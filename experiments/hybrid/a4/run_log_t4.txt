@@ -1,0 +1,77 @@
+/home/kostas/ptyxiaki/.venv/lib/python3.14/site-packages/scapy/layers/tls/crypto/groups.py:25: CryptographyDeprecationWarning: Diffie-Hellman over finite fields (FFDH) is deprecated and support will be removed in a future release. Use a more modern key exchange algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dh import DHParameterNumbers
+INFO ptyxiaki.mitigate.runner: dry-run agent command: setup
+INFO ptyxiaki.mitigate.firewall: mitigation ready via dry-run (nothing is executed): ttl 300 s, never blocking 192.168.56.1, 192.168.56.20, 192.168.56.30; ip-mac policy learn, 4 static/learned bindings
+INFO ptyxiaki.detect.rules: hybrid zones 81cb65316363 (frozen): ssh_bruteforce ESCALATE [3, 9) CONFIRM [9, 12); http_flood ESCALATE [45, 78) CONFIRM [78, 98)
+INFO ptyxiaki.detect.rules: LLM gemma3:4b at http://192.168.56.1:11434 loaded in 17869 ms; prompt v2 ecb3d765b246
+INFO ptyxiaki.detect.rules: loaded 6 rules: http_flood, icmp_flood, port_scan, ssh_bruteforce, syn_flood, udp_flood
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: blocked 192.168.56.10 for 300 s (ssh_bruteforce, 0.005 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (ssh_bruteforce, 0.002 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (ssh_bruteforce, 0.008 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (ssh_bruteforce, 0.006 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (ssh_bruteforce, 0.004 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (ssh_bruteforce, 0.010 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (ssh_bruteforce, 0.003 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (ssh_bruteforce, 0.005 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (ssh_bruteforce, 0.021 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (ssh_bruteforce, 0.016 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (ssh_bruteforce, 0.000 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (ssh_bruteforce, 0.011 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (ssh_bruteforce, 0.000 s after the alert)
+--- detection summary ---
+records_seen: 42
+records_invalid: 0
+alerts_raised: 13
+rule_errors: 0
+rule_slow: 0
+routed_clear_attack: 4
+routed_confirm: 9
+routed_escalate: 7
+routed_clear_benign: 22
+hybrid_coalesced: 7
+llm_decisions: 9
+llm_attack_decisions: 9
+llm_parse_failures: 0
+llm_transient_errors: 0
+llm_skipped_filtered: 0
+llm_queue_dropped: 0
+llm_abandoned: 0
+llm_callback_errors: 0
+llm_worker_errors: 0
+llm_backend_refused: 0
+llm_queue_wait_p50_ms: 644.7
+llm_queue_wait_p95_ms: 2552.5
+llm_inference_p50_ms: 3930.2
+llm_inference_p95_ms: 20619.1
+alerts_protected: 0
+alerts_whitelisted: 0
+alerts_suppressed: 0
+alerts_cooldown: 0
+alerts_out_of_order: 1
+alerts_undated: 0
+alerts_fired: 13
+SSH_BRUTEFORCE: 13
+blocks_requested: 13
+blocks_applied: 1
+blocks_refreshed: 12
+blocks_refused: 0
+blocks_refused_ipmac: 0
+ipmac_unverified_blocks: 0
+blocks_failed: 0
+block_retries: 0
+blocks_abandoned: 0
+ipmac_bindings: 4
+ipmac_conflicts: 0

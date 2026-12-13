@@ -1,0 +1,25 @@
+# Phase 5C condition R: Suricata local.rules with the A3 calibration thresholds (calibration part only).
+# Same rules and translation as experiments/suricata/local.rules (3B E5b): a rate R/s over 2 s becomes
+# count 2R; ssh_bruteforce N connections in 60 s becomes detection_filter count N-1.
+# Thresholds: the gap midpoint where the calibration part has one (decision 7); otherwise the larger of
+# the lab value and just over the benign maximum (amendment 2026-11-22 (b)).
+# For the runs (A4), HOME_NET is 192.168.10.0/24 (config/sites/cicids2017.json).
+
+# port_scan: R threshold 170 (lab 20), no gap; amendment (b): just over the benign maximum.
+alert tcp $HOME_NET any -> any any (msg:"LOCAL PORT_SCAN - port scan, 170 closed-port RST-ACK replies within 2 s to one destination"; flags:RA,12; threshold: type threshold, track by_dst, count 170, seconds 2; sid:1000001; rev:3;)
+
+# syn_flood: R threshold 200 (lab 200), no attack window of its class, never tested on an attack; amendment (b): lab value (condition T).
+alert tcp any any -> any any (msg:"LOCAL SYN_FLOOD - SYN flood, 200 SYN within 2 s from one source"; flags:S,12; threshold: type threshold, track by_src, count 200, seconds 2; sid:1000002; rev:2;)
+
+# udp_flood: R threshold 1,193.6 (lab 200), no attack window of its class, never tested on an attack; amendment (b): just over the benign maximum.
+alert udp any any -> any any (msg:"LOCAL UDP_FLOOD - UDP flood, 2388 UDP packets within 2 s from one source"; dsize:<65535; threshold: type threshold, track by_src, count 2388, seconds 2; sid:1000003; rev:3;)
+
+# icmp_flood: R threshold 100 (lab 100), no attack window of its class, never tested on an attack; amendment (b): lab value (condition T).
+alert icmp any any -> any any (msg:"LOCAL ICMP_FLOOD - ICMP flood, 200 ICMP packets within 2 s from one source"; dsize:<65535; threshold: type threshold, track by_src, count 200, seconds 2; sid:1000004; rev:3;)
+
+# http_flood: R threshold 92.6 (lab 78), no gap; amendment (b): just over the benign maximum.
+alert http any any -> any 80 (msg:"LOCAL HTTP_FLOOD - HTTP flood, 186 requests within 2 s from one source"; flow:established,to_server; http.request_line; content:"HTTP/1."; threshold: type threshold, track by_src, count 186, seconds 2; sid:1000005; rev:2;)
+
+# ssh_bruteforce: R threshold 6 (lab 9), gap in the calibration part.
+alert ssh any any -> any 22 (msg:"LOCAL SSH_BRUTEFORCE - SSH brute force, 6 connections to 22 within 60 s from one source"; flow:established,to_server; ssh.proto; content:"2.0"; detection_filter: track by_src, count 5, seconds 60; sid:1000006; rev:2;)
+

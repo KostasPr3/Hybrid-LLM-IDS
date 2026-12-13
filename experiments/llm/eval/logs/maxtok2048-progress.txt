@@ -1,0 +1,7 @@
+=== maxtok2048 eval-01 START 2026-10-21 16:45:20
+  attempt 1 rc=0 {"rows_total": 76, "decided": 76, "skipped_filtered": 0, "parse_failures": 0, "transient_error": 0, "http_400": 0, "p50_ms": 8383, "p95_ms": 15147} 2026-10-21 16:56:41
+=== maxtok2048 eval-01 END 2026-10-21 16:56:41
+=== maxtok2048 eval-02 START 2026-10-21 16:56:41
+  attempt 1 rc=0 {"rows_total": 85, "decided": 85, "skipped_filtered": 0, "parse_failures": 0, "transient_error": 0, "http_400": 0, "p50_ms": 9011, "p95_ms": 14673} 2026-10-21 17:09:49
+=== maxtok2048 eval-02 END 2026-10-21 17:09:49
+ALL DONE 2026-10-21 17:09:49

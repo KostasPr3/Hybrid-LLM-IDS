@@ -1,0 +1,20 @@
+[2557 - Suricata-Main] 2026-10-21 21:44:15 Notice: suricata: This is Suricata version 8.0.3 RELEASE running in USER mode
+[2557 - Suricata-Main] 2026-10-21 21:44:15 Info: cpu: CPUs/cores online: 1
+[2557 - Suricata-Main] 2026-10-21 21:44:15 Info: suricata: Setting engine mode to IDS mode by default
+[2557 - Suricata-Main] 2026-10-21 21:44:15 Info: exception-policy: master exception-policy set to: auto
+[2557 - Suricata-Main] 2026-10-21 21:44:16 Info: suricata: Preparing unexpected signal handling
+[2557 - Suricata-Main] 2026-10-21 21:44:16 Info: logopenfile: fast output device (regular) initialized: fast.log
+[2557 - Suricata-Main] 2026-10-21 21:44:16 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[2557 - Suricata-Main] 2026-10-21 21:44:16 Info: logopenfile: stats output device (regular) initialized: stats.log
+[2557 - Suricata-Main] 2026-10-21 21:45:50 Info: detect: 2 rule files processed. 53228 rules successfully loaded, 0 rules failed, 0 rules skipped
+[2557 - Suricata-Main] 2026-10-21 21:45:50 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[2557 - Suricata-Main] 2026-10-21 21:45:50 Info: detect: 53233 signatures processed. 1207 are IP-only rules, 4530 are inspecting packet payload, 47256 inspect application layer, 110 are decoder event only
+[2557 - Suricata-Main] 2026-10-21 21:45:58 Notice: mpm-hs: Rule group caching - loaded: 120 newly cached: 0 total cacheable: 120
+[2557 - Suricata-Main] 2026-10-21 21:45:58 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket'
+[2572 - RX#01] 2026-10-21 21:45:58 Info: pcap: Starting file run for /home/kostas/captures/ssh_bruteforce_t4.pcap
+[2572 - RX#01] 2026-10-21 21:45:58 Info: pcap: pcap file /home/kostas/captures/ssh_bruteforce_t4.pcap end of file reached (pcap err code 0)
+[2557 - Suricata-Main] 2026-10-21 21:45:58 Notice: threads: Threads created -> RX: 1 W: 1 FM: 1 FR: 1   Engine started.
+[2557 - Suricata-Main] 2026-10-21 21:45:58 Notice: suricata: Signal Received.  Stopping engine.
+[2557 - Suricata-Main] 2026-10-21 21:45:58 Info: suricata: time elapsed 0.095s
+[2572 - RX#01] 2026-10-21 21:45:58 Notice: pcap: read 1 file, 464 packets, 77018 bytes
+[2557 - Suricata-Main] 2026-10-21 21:45:58 Info: counters: Alerts: 8

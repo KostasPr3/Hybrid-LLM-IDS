@@ -1,0 +1,2 @@
+10/04/2026-20:22:27.172935  [**] [1:2100366:8] GPL ICMP PING *NIX [**] [Classification: Misc activity] [Priority: 3] {ICMP} 192.168.56.10:8 -> 192.168.56.20:0
+10/04/2026-20:23:26.202975  [**] [1:2001219:20] ET SCAN Potential SSH Scan [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.56.10:48910 -> 192.168.56.20:22

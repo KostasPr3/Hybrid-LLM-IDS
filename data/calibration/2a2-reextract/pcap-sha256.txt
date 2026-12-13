@@ -1,0 +1,5 @@
+2726cf99bddb25420e7db894915264d69aaa14d1fb1c258d3a258846886bd406  /home/kostas/captures/baseline.pcap
+927c13b0eb252ec4f82ce0db0071ede67dd568fe4ededac4f820d67a96a394f0  /home/kostas/captures/port_scan.pcap
+39ef2ed39e9d7dbe67262190b9249e5af5e719db99426b3d026e3490a6899bb5  /home/kostas/captures/syn_flood.pcap
+46424d5059cbe95c681dab862b75f85ab193d27510ec7bbf99119275ff7a8690  /home/kostas/captures/udp_flood.pcap
+dcfb75bc86fb06b9426a551cb148c816e7e20f3c528aae5d797904308387328f  /home/kostas/captures/icmp_flood.pcap

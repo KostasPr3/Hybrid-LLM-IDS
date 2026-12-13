@@ -1,0 +1,11 @@
+INFO ptyxiaki.detect.llm: Gemini thinking setting accepted: {'thinkingLevel': 'low'}
+INFO ptyxiaki.detect.llm: maxtok2048-eval-01: 76 records, 0 already decided; prompt v2 ecb3d765b246; -> experiments\llm\eval\eval-01.gemini.gemini-3.8-flash.maxtok2048.predictions.jsonl
+--- LLM run summary ---
+load_ms: n/a
+decided: 76
+written: 76
+parse_ok_rate: 1.000 (76/76)
+latency_p50_ms: 8383
+latency_p95_ms: 17720
+labels: BENIGN 65, HTTP_FLOOD 4, SSH_BRUTEFORCE 7
+wrote -> experiments\llm\eval\eval-01.gemini.gemini-3.8-flash.maxtok2048.predictions.jsonl

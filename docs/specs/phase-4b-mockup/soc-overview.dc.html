@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<title>AI Firewall — SOC Επισκόπηση</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0B0F14}
+a{color:#60A5FA}a:hover{color:#93C5FD}
+</style>
+</helmet>
+<div style="min-height: 100vh; background: #0B0F14; color: #E6EDF3; font-family: Inter, system-ui, sans-serif; font-size: 14px; display: flex; flex-direction: column">
+
+<header style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 10px 20px; background: #0F141B; border-bottom: 1px solid #1F2A37">
+<div style="display: flex; align-items: center; gap: 10px; margin-right: 12px">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M9 12l2 2 4-4"></path></svg>
+<span style="font-weight: 700; font-size: 16px; letter-spacing: 0.2px">AI Firewall</span>
+<span style="color: #8B98A5; font-weight: 500">SOC Console</span>
+</div>
+<span style="font-family: JetBrains Mono, monospace; font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: #2A1F05; color: #FBBF24; border: 1px solid #5C4410">REPLAY · a7-demo</span>
+<span style="font-family: JetBrains Mono, monospace; font-size: 13px; color: #E6EDF3">14:30:41 UTC</span>
+<div style="flex: 1 1 40px"></div>
+<sc-for list="{{health}}" as="h" hint-placeholder-count="3">
+<span style="display: inline-flex; align-items: center; gap: 6px; font-size: 12px; padding: 4px 10px; border-radius: 6px; background: #121821; border: 1px solid #1F2A37; color: #C9D4DF"><span style="width: 8px; height: 8px; border-radius: 50%; background: #34D399"></span>{{h.label}}</span>
+</sc-for>
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: #C9D4DF; margin-left: 4px"><span style="width: 28px; height: 28px; border-radius: 50%; background: #1E3A5F; color: #BFDBFE; display: inline-flex; align-items: center; justify-content: center; font-weight: 600">K</span>kostas · αναλυτής</span>
+</header>
+
+<div style="display: flex; flex-wrap: wrap; flex: 1 1 auto">
+
+<nav aria-label="Κύρια πλοήγηση" style="flex: 1 1 200px; max-width: 220px; padding: 16px 10px; background: #0F141B; border-right: 1px solid #1F2A37; display: flex; flex-direction: column; gap: 4px">
+<sc-for list="{{nav}}" as="n" hint-placeholder-count="8">
+<a href="#" style="{{n.style}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{n.d}}"></path></svg><span style="flex: 1">{{n.label}}</span><sc-if value="{{n.badge}}" hint-placeholder-val="{{false}}"><span style="{{n.badgeStyle}}">{{n.badge}}</span></sc-if></a>
+</sc-for>
+<div style="margin-top: auto; padding: 12px 10px 0; font-size: 11px; line-height: 1.5; color: #8B98A5">Mockup · διάταξη ενδεικτική. Νούμερα από το A7 (02/11)· η λειτουργία έγκρισης είναι υποθετική.</div>
+</nav>
+
+<main style="flex: 999 1 560px; min-width: 0; padding: 16px 20px 20px; display: flex; flex-direction: column; gap: 14px">
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px">
+<sc-for list="{{kpis}}" as="k" hint-placeholder-count="6">
+<div style="background: #121821; border: 1px solid #1F2A37; border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 11px; font-weight: 600; letter-spacing: 0.6px; text-transform: uppercase; color: #8B98A5">{{k.label}}</span>
+<span style="{{k.valueStyle}}">{{k.value}}</span>
+<span style="font-size: 12px; color: #8B98A5; font-family: JetBrains Mono, monospace">{{k.sub}}</span>
+</div>
+</sc-for>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: stretch">
+
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+
+<section style="background: #121821; border: 1px solid #1F2A37; border-radius: 10px; padding: 14px 16px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; margin-bottom: 8px">
+<h2 style="margin: 0; font-size: 15px; font-weight: 600">Χρονογραμμή ανά host</h2>
+<span style="font-size: 12px; color: #8B98A5">τελευταία 8′ · zoom με τροχό</span>
+<div style="flex: 1"></div>
+<span style="display: inline-flex; gap: 14px; flex-wrap: wrap; font-size: 12px; color: #C9D4DF">
+<span><svg width="14" height="10" aria-hidden="true"><rect width="14" height="10" rx="2" fill="#5B1E22"></rect></svg> επίθεση σε εξέλιξη</span>
+<span><svg width="14" height="10" aria-hidden="true"><rect y="3" width="14" height="4" rx="2" fill="#F59E0B"></rect></svg> blocked</span>
+<span><svg width="10" height="10" aria-hidden="true"><circle cx="5" cy="5" r="4" fill="#F05252"></circle></svg> σωστή ανίχνευση</span>
+<span><svg width="10" height="10" aria-hidden="true"><path d="M1 1L9 9M9 1L1 9" stroke="#A78BFA" stroke-width="2"></path></svg> απορρίφθηκε / ψευδής</span>
+<span><svg width="10" height="10" aria-hidden="true"><rect x="1" y="1" width="8" height="8" rx="2" fill="none" stroke="#60A5FA" stroke-width="2"></rect></svg> εκκρεμεί</span>
+</span>
+</div>
+<svg viewBox="0 0 800 210" width="100%" role="img" aria-label="Χρονογραμμή: ο 192.168.56.10 επιτίθεται SSH 14:25–14:26 και HTTP από 14:30:25, μπλοκαρισμένος· ο 192.168.56.40 έχει ψευδείς συναγερμούς που απορρίφθηκαν και ένα εκκρεμές" style="display: block; font-family: JetBrains Mono, monospace">
+<g fill="#7D8996" font-size="10">
+<text x="60" y="205" text-anchor="middle">14:24</text><text x="240" y="205" text-anchor="middle">14:26</text><text x="420" y="205" text-anchor="middle">14:28</text><text x="600" y="205" text-anchor="middle">14:30</text><text x="780" y="205" text-anchor="middle">14:32</text>
+</g>
+<g stroke="#1F2A37"><line x1="60" y1="20" x2="60" y2="190"></line><line x1="240" y1="20" x2="240" y2="190"></line><line x1="420" y1="20" x2="420" y2="190"></line><line x1="600" y1="20" x2="600" y2="190"></line><line x1="780" y1="20" x2="780" y2="190"></line></g>
+<g font-size="10" fill="#C9D4DF"><text x="4" y="44">.10 attacker</text><text x="4" y="89">.40 client</text></g>
+<g font-size="10" fill="#7D8996"><text x="4" y="134">.20 victim</text><text x="4" y="174">.30 defender</text></g>
+<rect x="187" y="30" width="90" height="20" rx="4" fill="#5B1E22"></rect>
+<rect x="637" y="30" width="45" height="20" rx="4" fill="#5B1E22"></rect>
+<rect x="211" y="53" width="246" height="5" rx="2.5" fill="#F59E0B"></rect>
+<rect x="648" y="53" width="14" height="5" rx="2.5" fill="#F59E0B"></rect>
+<g fill="#F05252"><circle cx="211" cy="40" r="3.5"></circle><circle cx="217" cy="40" r="3.5"></circle><circle cx="226" cy="40" r="3.5"></circle><circle cx="238" cy="40" r="3.5"></circle><circle cx="250" cy="40" r="3.5"></circle><circle cx="262" cy="40" r="3.5"></circle><circle cx="648" cy="40" r="3.5"></circle><circle cx="654" cy="40" r="3.5"></circle><circle cx="660" cy="40" r="3.5"></circle></g>
+<g stroke="#A78BFA" stroke-width="2"><path d="M101 81l7 7M108 81l-7 7"></path><path d="M300 81l7 7M307 81l-7 7"></path><path d="M478 81l7 7M485 81l-7 7"></path><path d="M552 81l7 7M559 81l-7 7"></path></g>
+<rect x="623" y="80" width="9" height="9" rx="2" fill="none" stroke="#60A5FA" stroke-width="2"></rect>
+<line x1="20" y1="125" x2="790" y2="125" stroke="#1F2A37" stroke-dasharray="2 4"></line>
+<text x="420" y="138" font-size="9" fill="#7D8996" text-anchor="middle">εκτός αξιολόγησης · protected (ποτέ block, ποτέ στο LLM)</text>
+<line x1="20" y1="165" x2="790" y2="165" stroke="#1F2A37" stroke-dasharray="2 4"></line>
+<text x="420" y="178" font-size="9" fill="#7D8996" text-anchor="middle">εκτός αξιολόγησης · whitelist (αισθητήρας)</text>
+<line x1="661.5" y1="18" x2="661.5" y2="192" stroke="#60A5FA" stroke-width="1.5" stroke-dasharray="4 3"></line>
+<text x="666" y="16" font-size="10" fill="#60A5FA">τώρα</text>
+</svg>
+</section>
+
+<div style="display: flex; flex-wrap: wrap; gap: 14px">
+
+<section style="flex: 1 1 300px; background: #121821; border: 1px solid #1F2A37; border-radius: 10px; padding: 14px 16px">
+<h2 style="margin: 0 0 6px; font-size: 15px; font-weight: 600">Τοπολογία</h2>
+<svg viewBox="0 0 320 190" width="100%" role="img" aria-label="Τοπολογία: attacker 192.168.56.10 μπλοκαρισμένος, client 192.168.56.40 με εκκρεμές, victim 192.168.56.20 προστατευόμενος, defender 192.168.56.30 αισθητήρας" style="display: block; font-family: Inter, sans-serif">
+<g stroke="#2B3A4C" stroke-width="2"><line x1="160" y1="95" x2="62" y2="42"></line><line x1="160" y1="95" x2="62" y2="148"></line><line x1="160" y1="95" x2="258" y2="42"></line><line x1="160" y1="95" x2="258" y2="148"></line></g>
+<rect x="146" y="83" width="28" height="24" rx="5" fill="#1A2230" stroke="#3B4B5F"></rect>
+<text x="160" y="124" font-size="9" fill="#8B98A5" text-anchor="middle">host-only switch</text>
+<circle cx="62" cy="42" r="18" fill="#2A1508" stroke="#F59E0B" stroke-width="3"></circle><text x="62" y="46" font-size="10" fill="#FDE68A" text-anchor="middle" font-weight="700">.10</text>
+<text x="62" y="76" font-size="10" fill="#FBBF24" text-anchor="middle">attacker · blocked</text>
+<circle cx="62" cy="148" r="18" fill="#0E2238" stroke="#60A5FA" stroke-width="3" stroke-dasharray="5 3"></circle><text x="62" y="152" font-size="10" fill="#BFDBFE" text-anchor="middle" font-weight="700">.40</text>
+<text x="62" y="182" font-size="10" fill="#93C5FD" text-anchor="middle">client · εκκρεμές</text>
+<circle cx="258" cy="42" r="18" fill="#0E2A22" stroke="#34D399" stroke-width="3"></circle><text x="258" y="46" font-size="10" fill="#A7F3D0" text-anchor="middle" font-weight="700">.20</text>
+<text x="258" y="76" font-size="10" fill="#6EE7B7" text-anchor="middle">victim · protected</text>
+<circle cx="258" cy="148" r="18" fill="#161E2A" stroke="#8B98A5" stroke-width="3"></circle><text x="258" y="152" font-size="10" fill="#E6EDF3" text-anchor="middle" font-weight="700">.30</text>
+<text x="258" y="182" font-size="10" fill="#C9D4DF" text-anchor="middle">defender · αισθητήρας</text>
+</svg>
+</section>
+
+<section style="flex: 1 1 300px; background: #121821; border: 1px solid #1F2A37; border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-size: 15px; font-weight: 600">Υγεία συστήματος</h2>
+<sc-for list="{{healthRows}}" as="r" hint-placeholder-count="5">
+<div style="display: flex; align-items: center; gap: 10px; font-size: 13px">
+<span style="width: 8px; height: 8px; border-radius: 50%; background: #34D399; flex: none"></span>
+<span style="flex: 1; color: #C9D4DF">{{r.label}}</span>
+<span style="font-family: JetBrains Mono, monospace; font-size: 12px; color: #E6EDF3">{{r.value}}</span>
+</div>
+</sc-for>
+</section>
+
+</div>
+</div>
+
+<aside aria-label="Ουρά ειδοποιήσεων" style="flex: 1 1 340px; min-width: 0; background: #121821; border: 1px solid #1F2A37; border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: baseline; gap: 8px">
+<h2 style="margin: 0; font-size: 15px; font-weight: 600">Ουρά ειδοποιήσεων</h2>
+<span style="font-size: 12px; color: #8B98A5">νεότερες πρώτα</span>
+</div>
+<sc-for list="{{alerts}}" as="a" hint-placeholder-count="4">
+<article style="{{a.cardStyle}}">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px">
+<span style="font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 4px; background: #3A2A0A; color: #FCD34D">ΜΕΣΑΙΑ</span>
+<span style="font-weight: 600; font-size: 13px">{{a.cls}}</span>
+<span style="font-family: JetBrains Mono, monospace; font-size: 11px; padding: 2px 6px; border-radius: 4px; background: #1A2230; color: #C9D4DF">{{a.mitre}}</span>
+<div style="flex: 1"></div>
+<span style="{{a.statusStyle}}">{{a.status}}</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; font-family: JetBrains Mono, monospace; font-size: 12px; color: #C9D4DF">
+<span>{{a.ip}}</span><span style="color: #8B98A5">{{a.role}}</span><span style="color: #8B98A5">{{a.time}}</span>
+</div>
+<div style="font-family: JetBrains Mono, monospace; font-size: 12px; color: #8B98A5">ESCALATE · {{a.zone}}</div>
+<div style="font-size: 12px; color: #C9D4DF">{{a.note}}</div>
+<sc-if value="{{a.pending}}" hint-placeholder-val="{{false}}">
+<div style="display: flex; gap: 8px; margin-top: 2px">
+<button type="button" style="flex: 1; min-height: 44px; border-radius: 8px; border: 1px solid #B45309; background: #F59E0B; color: #1A1204; font: 600 13px Inter, sans-serif; cursor: pointer">Έγκριση block</button>
+<button type="button" style="flex: 1; min-height: 44px; border-radius: 8px; border: 1px solid #3B4B5F; background: transparent; color: #E6EDF3; font: 600 13px Inter, sans-serif; cursor: pointer">Απόρριψη (ψευδής)</button>
+</div>
+</sc-if>
+</article>
+</sc-for>
+</aside>
+
+</div>
+
+<section style="background: #0F141B; border: 1px solid #1F2A37; border-radius: 10px; padding: 12px 16px">
+<div style="display: flex; align-items: baseline; gap: 8px; margin-bottom: 8px">
+<h2 style="margin: 0; font-size: 15px; font-weight: 600">Ροή γεγονότων</h2>
+<span style="font-size: 12px; color: #8B98A5">detector · mitigation · audit</span>
+</div>
+<div style="overflow-x: auto">
+<div style="display: flex; flex-direction: column; gap: 3px; font-family: JetBrains Mono, monospace; font-size: 12px; white-space: nowrap; min-width: 640px">
+<sc-for list="{{events}}" as="e" hint-placeholder-count="7">
+<div style="display: flex; gap: 14px"><span style="color: #7D8996">{{e.t}}</span><span style="{{e.tagStyle}}">{{e.tag}}</span><span style="color: #C9D4DF">{{e.msg}}</span></div>
+</sc-for>
+</div>
+</div>
+</section>
+
+</main>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1060}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const navBase = 'display: flex; align-items: center; gap: 10px; min-height: 40px; padding: 0 10px; border-radius: 8px; text-decoration: none; font-size: 14px; ';
+    const badgeBlue = 'font-size: 11px; font-weight: 700; min-width: 20px; text-align: center; padding: 1px 6px; border-radius: 999px; background: #1E3A5F; color: #BFDBFE';
+    const navItems = [
+      { label: 'Επισκόπηση', d: 'M3 3h7v9H3zM14 3h7v5h-7zM14 12h7v9h-7zM3 16h7v5H3z', active: true },
+      { label: 'Ειδοποιήσεις', d: 'M18 8a6 6 0 10-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 01-3.4 0', badge: '17' },
+      { label: 'Περιστατικά', d: 'M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2', badge: '6' },
+      { label: 'Hosts', d: 'M4 4h16v10H4zM8 20h8M12 14v6' },
+      { label: 'Απόκριση', d: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z', badge: '1' },
+      { label: 'Υγεία', d: 'M3 12h4l3-8 4 16 3-8h4' },
+      { label: 'Ημερολόγιο', d: 'M4 6h16M4 12h16M4 18h10' },
+      { label: 'Αξιολόγηση', d: 'M4 20V10M10 20V4M16 20v-7M22 20H2' }
+    ];
+    const nav = navItems.map((n) => ({
+      ...n,
+      badgeStyle: badgeBlue,
+      style: navBase + (n.active ? 'background: #16263A; color: #E6EDF3; font-weight: 600' : 'color: #AAB6C2')
+    }));
+    const big = 'font-size: 26px; font-weight: 600; font-family: JetBrains Mono, monospace; ';
+    const kpis = [
+      { label: 'Ειδοποιήσεις (run)', value: '17', sub: '0 υψηλές · 17 μεσαίες', valueStyle: big + 'color: #E6EDF3' },
+      { label: 'Ενεργά blocks', value: '1', sub: '.10 · λήγει σε 1:51', valueStyle: big + 'color: #FBBF24' },
+      { label: 'Εκκρεμή έγκρισης', value: '1', sub: '.40 · αναμένει 0:31', valueStyle: big + 'color: #93C5FD' },
+      { label: 'MTTD', value: '11,1 s', sub: 'SSH 15,2 · HTTP 7,0', valueStyle: big + 'color: #E6EDF3' },
+      { label: 'Χρόνος ως block', value: '11,4 s', sub: 'SSH 15,5 · HTTP 7,3', valueStyle: big + 'color: #E6EDF3' },
+      { label: 'Ουρά LLM p95', value: '3,6 s', sub: '29 κλήσεις · 0 χαμένα', valueStyle: big + 'color: #E6EDF3' }
+    ];
+    const pill = 'font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 999px; ';
+    const card = 'display: flex; flex-direction: column; gap: 6px; padding: 10px 12px; border-radius: 8px; background: #0F141B; border: 1px solid ';
+    const alerts = [
+      { cls: 'HTTP_FLOOD', mitre: 'T1499', ip: '192.168.56.40', role: 'client', time: '14:30:10', zone: 'http_flood=48,5 ∈ [45, 78)', note: 'Μόνο το LLM — κάτω από το κατώφλι 78 του κανόνα.', status: 'Εκκρεμεί', statusStyle: pill + 'background: #0E2238; color: #93C5FD; border: 1px solid #1E4A7A', cardStyle: card + '#1E4A7A', pending: true },
+      { cls: 'HTTP_FLOOD', mitre: 'T1499', ip: '192.168.56.10', role: 'attacker', time: '14:30:32', zone: 'http_flood ∈ [45, 78)', note: 'Εγκρίθηκε από kostas · block 120 s · mitigation 0,339 s · ipmac verified', status: 'Blocked', statusStyle: pill + 'background: #2A1F05; color: #FBBF24; border: 1px solid #5C4410', cardStyle: card + '#1F2A37', pending: false },
+      { cls: 'HTTP_FLOOD', mitre: 'T1499', ip: '192.168.56.40', role: 'client', time: '14:29:05', zone: 'http_flood ∈ [45, 78)', note: 'Απορρίφθηκε ως ψευδής συναγερμός · νέα εκκρεμή σιγασμένα 10′', status: 'Απορρίφθηκε', statusStyle: pill + 'background: #1F1636; color: #C4B5FD; border: 1px solid #4C3A80', cardStyle: card + '#1F2A37', pending: false },
+      { cls: 'SSH_BRUTEFORCE', mitre: 'T1110', ip: '192.168.56.10', role: 'attacker', time: '14:25:40', zone: 'completed_22 ∈ [3, 9)', note: 'Εγκρίθηκε · block 120 s · mitigation 0,312 s · ανανεώθηκε, έληξε 14:28:25', status: 'Έληξε', statusStyle: pill + 'background: #161E2A; color: #C9D4DF; border: 1px solid #3B4B5F', cardStyle: card + '#1F2A37', pending: false }
+    ];
+    const tag = 'font-weight: 600; min-width: 120px; ';
+    const events = [
+      { t: '14:30:41.2', tag: 'ESCALATE', msg: '192.168.56.10  http_flood ∈ [45, 78) → LLM: HTTP_FLOOD (block ήδη ενεργό, refresh)', tagStyle: tag + 'color: #93C5FD' },
+      { t: '14:30:32.3', tag: 'BLOCK_APPLIED', msg: '192.168.56.10  HTTP_FLOOD  ttl=120s  mitigation=0,339 s  ipmac=verified', tagStyle: tag + 'color: #FBBF24' },
+      { t: '14:30:32.0', tag: 'APPROVED', msg: 'αίτημα #11  192.168.56.10  από kostas', tagStyle: tag + 'color: #6EE7B7' },
+      { t: '14:30:10.4', tag: 'PENDING', msg: '#10  192.168.56.40  HTTP_FLOOD  (ESCALATE http_flood=48,5)  — αναμονή έγκρισης', tagStyle: tag + 'color: #93C5FD' },
+      { t: '14:29:07.9', tag: 'REJECTED', msg: '#9  192.168.56.40  ψευδής συναγερμός  από kostas  · σίγαση 10′', tagStyle: tag + 'color: #C4B5FD' },
+      { t: '14:28:25.0', tag: 'BLOCK_EXPIRED', msg: '192.168.56.10  SSH_BRUTEFORCE  (TTL)', tagStyle: tag + 'color: #8B98A5' },
+      { t: '14:25:40.5', tag: 'BLOCK_APPLIED', msg: '192.168.56.10  SSH_BRUTEFORCE  ttl=120s  mitigation=0,312 s  ipmac=verified', tagStyle: tag + 'color: #FBBF24' },
+      { t: '14:24:58.1', tag: 'PROTECTED', msg: '192.168.56.20  CLEAR_ATTACK απάντηση του Victim → αγνοήθηκε (never-block)', tagStyle: tag + 'color: #6EE7B7' }
+    ];
+    return {
+      nav,
+      kpis,
+      alerts,
+      events,
+      health: [{ label: 'Detector' }, { label: 'Ollama · gemma3:4b' }, { label: 'Agent · Victim:2222' }],
+      healthRows: [
+        { label: 'Detector (heartbeat)', value: 'πριν 0,8 s' },
+        { label: 'Ollama · gemma3:4b', value: 'φορτωμένο · 100% GPU' },
+        { label: 'Κανάλι agent (ControlMaster)', value: 'ανοιχτό · 0 restarts' },
+        { label: 'Ουρά LLM', value: '0 / 64' },
+        { label: 'Τελευταίο πακέτο', value: 'πριν 0,1 s' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+i: suricata: This is Suricata version 8.0.3 RELEASE running in USER mode
+W: mpm-hs: Failed to create Hyperscan cache folder, make sure the  parent folder is writeable or adjust sgh-mpm-caching-path setting (/var/lib/suricata/cache/sgh)
+W: unix-manager: Unix socket: UNIX socket bind(/var/run/suricata/suricata-command.socket) error: Address already in use
+W: unix-manager: Unable to create unix command socket
+i: threads: Threads created -> RX: 1 W: 1 FM: 1 FR: 1   Engine started.
+i: suricata: Signal Received.  Stopping engine.
+i: pcap: read 1 file, 2288275 packets, 350760518 bytes

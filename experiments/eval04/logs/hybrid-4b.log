@@ -1,0 +1,9 @@
+INFO ptyxiaki.detect.hybrid: eval-04: 10394 records, 0 already done; zones 81cb65316363, prompt v2 ecb3d765b246; -> C:\Users\kostas\Desktop\Claude_project.V1\experiments\hybrid\eval\eval-04.hybrid.ollama.gemma3-4b.predictions.jsonl
+--- hybrid run summary ---
+llm_calls: 995
+routed_clear_attack: 971
+routed_clear_benign: 8428
+routed_confirm: 36
+routed_escalate: 959
+written: 10394
+wrote -> C:\Users\kostas\Desktop\Claude_project.V1\experiments\hybrid\eval\eval-04.hybrid.ollama.gemma3-4b.predictions.jsonl

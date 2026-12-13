@@ -1,0 +1,121 @@
+# Phase 4B dashboard (spec D7a, T1, T6). Streamlit reads this file from the current directory,
+# so start the dashboard from the repo root: streamlit run src/ptyxiaki/dashboard/app.py
+
+[server]
+# Only the loopback interface, never 0.0.0.0 or 192.168.56.30 (spec T6): on the Defender the
+# page is reached through `ssh -L 8501:localhost:8501 kostas@192.168.56.30`.
+address = "127.0.0.1"
+port = 8501
+headless = true
+runOnSave = false
+# The local fonts in src/ptyxiaki/dashboard/static/ (served as app/static/...).
+enableStaticServing = true
+# XSRF protection stays on (spec D10); it is the default, written here so it is not turned off by accident.
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+font = "Inter, sans-serif"
+codeFont = "'JetBrains Mono', monospace"
+headingFont = "Inter, sans-serif"
+baseFontSize = 14
+baseRadius = "0.6rem"
+buttonRadius = "0.5rem"
+showWidgetBorder = true
+showSidebarBorder = true
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/InterVariable.woff2"
+weight = "100 900"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "JetBrains Mono"
+url = "app/static/JetBrainsMono-Variable.ttf"
+weight = "100 800"
+style = "normal"
+
+# Dark "SOC console" theme (spec D16, the approved mockup docs/specs/phase-4b-mockup/) ...
+[theme.dark]
+primaryColor = "#60A5FA"
+backgroundColor = "#0B0F14"
+secondaryBackgroundColor = "#121821"
+textColor = "#E6EDF3"
+borderColor = "#1F2A37"
+dataframeBorderColor = "#1F2A37"
+dataframeHeaderBackgroundColor = "#0F141B"
+linkColor = "#60A5FA"
+codeBackgroundColor = "#0F141B"
+# Semantic roles (mockup README): attack red, blocked amber, pending blue, false/rejected violet,
+# healthy green, severity MEDIUM yellow, neutral gray. Badges and coloured markdown use these.
+redColor = "#F05252"
+redTextColor = "#FCA5A5"
+redBackgroundColor = "#3A1215"
+orangeColor = "#F59E0B"
+orangeTextColor = "#FBBF24"
+orangeBackgroundColor = "#2A1F05"
+yellowColor = "#FCD34D"
+yellowTextColor = "#FCD34D"
+yellowBackgroundColor = "#3A2A0A"
+blueColor = "#60A5FA"
+blueTextColor = "#93C5FD"
+blueBackgroundColor = "#0E2238"
+violetColor = "#A78BFA"
+violetTextColor = "#C4B5FD"
+violetBackgroundColor = "#1F1636"
+greenColor = "#34D399"
+greenTextColor = "#6EE7B7"
+greenBackgroundColor = "#0E2A22"
+grayColor = "#8B98A5"
+grayTextColor = "#C9D4DF"
+grayBackgroundColor = "#1A2230"
+
+[theme.dark.sidebar]
+backgroundColor = "#0F141B"
+secondaryBackgroundColor = "#121821"
+borderColor = "#1F2A37"
+
+# ... and the light alternative (Settings > Theme): the same roles, every text colour >= 4.5:1 on its
+# surface (checked 03/11 against page #F3F5F8, bar #FAFBFC, card #FFFFFF and each badge background).
+[theme.light]
+primaryColor = "#2563EB"
+backgroundColor = "#F3F5F8"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F1720"
+borderColor = "#D8DEE6"
+dataframeBorderColor = "#D8DEE6"
+dataframeHeaderBackgroundColor = "#EEF1F5"
+linkColor = "#1D4ED8"
+codeBackgroundColor = "#EEF1F5"
+redColor = "#D92D20"
+redTextColor = "#B42318"
+redBackgroundColor = "#FDE4E2"
+orangeColor = "#D97706"
+orangeTextColor = "#8A4B00"
+orangeBackgroundColor = "#FEF0C7"
+yellowColor = "#CA8A04"
+yellowTextColor = "#7A4A00"
+yellowBackgroundColor = "#FDF2C4"
+blueColor = "#2563EB"
+blueTextColor = "#1D4ED8"
+blueBackgroundColor = "#DBEAFE"
+violetColor = "#7C3AED"
+violetTextColor = "#6D28D9"
+violetBackgroundColor = "#EDE9FE"
+greenColor = "#059669"
+greenTextColor = "#047857"
+greenBackgroundColor = "#D1FAE5"
+grayColor = "#5F6B79"
+grayTextColor = "#2B3644"
+grayBackgroundColor = "#EEF1F5"
+
+[theme.light.sidebar]
+backgroundColor = "#FAFBFC"
+secondaryBackgroundColor = "#FFFFFF"
+borderColor = "#D8DEE6"

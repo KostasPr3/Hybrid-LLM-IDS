@@ -1,0 +1,50 @@
+---------------------------------------------------------------------------------------------------
+Date: 10/21/2026 -- 21:32:31 (uptime: 0d, 00h 01m 48s)
+---------------------------------------------------------------------------------------------------
+Counter                                                      | TM Name                   | Value
+---------------------------------------------------------------------------------------------------
+decoder.pkts                                                 | Total                     | 4926
+decoder.bytes                                                | Total                     | 295636
+decoder.ipv4                                                 | Total                     | 4922
+decoder.ethernet                                             | Total                     | 4926
+decoder.arp                                                  | Total                     | 4
+decoder.tcp                                                  | Total                     | 4920
+tcp.syn                                                      | Total                     | 2460
+tcp.rst                                                      | Total                     | 2460
+decoder.icmpv4                                               | Total                     | 2
+decoder.avg_pkt_size                                         | Total                     | 60
+decoder.max_pkt_size                                         | Total                     | 98
+flow.total                                                   | Total                     | 91
+flow.tcp                                                     | Total                     | 90
+flow.icmpv4                                                  | Total                     | 1
+flow.wrk.spare_sync_avg                                      | Total                     | 100
+flow.wrk.spare_sync                                          | Total                     | 1
+flow.wrk.flows_evicted_needs_work                            | Total                     | 90
+flow.wrk.flows_evicted_pkt_inject                            | Total                     | 90
+flow.wrk.flows_injected                                      | Total                     | 90
+tcp.sessions                                                 | Total                     | 90
+tcp.ssn_from_pool                                            | Total                     | 90
+detect.alert                                                 | Total                     | 132
+detect.alerts_suppressed                                     | Total                     | 4791
+flow.end.state.established                                   | Total                     | 1
+flow.end.state.closed                                        | Total                     | 90
+flow.end.tcp_state.closed                                    | Total                     | 90
+flow.mgr.rows_per_sec                                        | Total                     | 6553
+flow.spare                                                   | Total                     | 9900
+flow.mgr.rows_maxlen                                         | Total                     | 1
+flow.mgr.flows_checked                                       | Total                     | 4
+flow.mgr.flows_notimeout                                     | Total                     | 4
+memcap.pressure                                              | Total                     | 5
+memcap.pressure_max                                          | Total                     | 5
+defrag.memuse                                                | Total                     | 33554432
+flow.recycler.recycled                                       | Total                     | 1
+flow.recycler.queue_max                                      | Total                     | 1
+tcp.memuse                                                   | Total                     | 622592
+tcp.reassembly_memuse                                        | Total                     | 114688
+http.byterange.memuse                                        | Total                     | 168384
+http.byterange.memcap                                        | Total                     | 104857600
+ippair.memuse                                                | Total                     | 398144
+ippair.memcap                                                | Total                     | 16777216
+host.memuse                                                  | Total                     | 382144
+host.memcap                                                  | Total                     | 33554432
+flow.memuse                                                  | Total                     | 7154304

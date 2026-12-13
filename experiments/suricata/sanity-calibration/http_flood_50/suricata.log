@@ -1,0 +1,21 @@
+[2474 - Suricata-Main] 2026-10-21 21:38:45 Notice: suricata: This is Suricata version 8.0.3 RELEASE running in USER mode
+[2474 - Suricata-Main] 2026-10-21 21:38:45 Info: cpu: CPUs/cores online: 1
+[2474 - Suricata-Main] 2026-10-21 21:38:45 Info: suricata: Setting engine mode to IDS mode by default
+[2474 - Suricata-Main] 2026-10-21 21:38:45 Info: exception-policy: master exception-policy set to: auto
+[2474 - Suricata-Main] 2026-10-21 21:38:45 Info: suricata: Preparing unexpected signal handling
+[2474 - Suricata-Main] 2026-10-21 21:38:45 Info: logopenfile: fast output device (regular) initialized: fast.log
+[2474 - Suricata-Main] 2026-10-21 21:38:45 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[2474 - Suricata-Main] 2026-10-21 21:38:45 Info: logopenfile: stats output device (regular) initialized: stats.log
+[2474 - Suricata-Main] 2026-10-21 21:40:23 Info: detect: 2 rule files processed. 53228 rules successfully loaded, 0 rules failed, 0 rules skipped
+[2474 - Suricata-Main] 2026-10-21 21:40:24 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[2474 - Suricata-Main] 2026-10-21 21:40:24 Info: detect: 53233 signatures processed. 1207 are IP-only rules, 4530 are inspecting packet payload, 47256 inspect application layer, 110 are decoder event only
+[2474 - Suricata-Main] 2026-10-21 21:40:31 Notice: mpm-hs: Rule group caching - loaded: 120 newly cached: 0 total cacheable: 120
+[2474 - Suricata-Main] 2026-10-21 21:40:31 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket'
+[2494 - RX#01] 2026-10-21 21:40:31 Info: pcap: Starting file run for /home/kostas/captures/http_flood_50.pcap
+[2494 - RX#01] 2026-10-21 21:40:31 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
+[2474 - Suricata-Main] 2026-10-21 21:40:31 Notice: threads: Threads created -> RX: 1 W: 1 FM: 1 FR: 1   Engine started.
+[2494 - RX#01] 2026-10-21 21:40:32 Info: pcap: pcap file /home/kostas/captures/http_flood_50.pcap end of file reached (pcap err code 0)
+[2474 - Suricata-Main] 2026-10-21 21:40:32 Notice: suricata: Signal Received.  Stopping engine.
+[2474 - Suricata-Main] 2026-10-21 21:40:33 Info: suricata: time elapsed 1.710s
+[2494 - RX#01] 2026-10-21 21:40:33 Notice: pcap: read 1 file, 15065 packets, 2974474 bytes
+[2474 - Suricata-Main] 2026-10-21 21:40:33 Info: counters: Alerts: 1

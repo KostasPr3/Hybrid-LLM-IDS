@@ -1,0 +1,10 @@
+{"attack_type": "PORT_SCAN", "src_ip": "172.16.0.1", "t_start": "2017-07-07T16:55:32.117Z", "t_end": "2017-07-07T16:57:34.252Z", "name": "PortScan", "run": 1}
+{"attack_type": "PORT_SCAN", "src_ip": "172.16.0.1", "t_start": "2017-07-07T16:58:52.147Z", "t_end": "2017-07-07T17:00:36.416Z", "name": "PortScan", "run": 2}
+{"attack_type": "PORT_SCAN", "src_ip": "172.16.0.1", "t_start": "2017-07-07T17:14:00.964Z", "t_end": "2017-07-07T17:16:04.098Z", "name": "PortScan", "run": 3}
+{"attack_type": "PORT_SCAN", "src_ip": "172.16.0.1", "t_start": "2017-07-07T17:17:09.551Z", "t_end": "2017-07-07T17:19:08.581Z", "name": "PortScan", "run": 4}
+{"attack_type": "PORT_SCAN", "src_ip": "172.16.0.1", "t_start": "2017-07-07T17:51:02.002Z", "t_end": "2017-07-07T17:53:05.102Z", "name": "PortScan", "run": 5}
+{"attack_type": "PORT_SCAN", "src_ip": "172.16.0.1", "t_start": "2017-07-07T17:54:15.181Z", "t_end": "2017-07-07T17:56:00.372Z", "name": "PortScan", "run": 6}
+{"attack_type": "PORT_SCAN", "src_ip": "172.16.0.1", "t_start": "2017-07-07T18:03:13.788Z", "t_end": "2017-07-07T18:03:18.791Z", "name": "PortScan", "run": 7}
+{"attack_type": "PORT_SCAN", "src_ip": "172.16.0.1", "t_start": "2017-07-07T18:08:01.728Z", "t_end": "2017-07-07T18:15:01.236Z", "name": "PortScan", "run": 8}
+{"attack_type": "PORT_SCAN", "src_ip": "172.16.0.1", "t_start": "2017-07-07T18:21:25.826Z", "t_end": "2017-07-07T18:24:01.699Z", "name": "PortScan", "run": 9}
+{"attack_type": "HTTP_FLOOD", "src_ip": "172.16.0.1", "t_start": "2017-07-07T18:56:31.796Z", "t_end": "2017-07-07T19:16:12.217Z", "name": "DDoS LOIT"}

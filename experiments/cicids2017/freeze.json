@@ -1,0 +1,99 @@
+{
+ "version": 1,
+ "phase": "5C",
+ "tag": "prereg-cicids2017",
+ "written": "2026-11-22T17:15:11Z",
+ "note": "Every file and value A4 uses (C9). `data:` paths are on the data drive (E:/ptyxiaki-data/cicids2017). The manifests hold the part lines (C8).",
+ "files": {
+  "site": {
+   "path": "config/sites/cicids2017.json",
+   "sha256": "52a3ca6e80854c9164e165bccae474748c6f5e1d796e2ddb4f241e8bb442892b"
+  },
+  "r_thresholds": {
+   "path": "config/sites/cicids2017-r-thresholds.json",
+   "sha256": "d06e12209bcf9aa9612eccf7910125063b38671afc4d3104d23e2b38118221c8"
+  },
+  "r_zones": {
+   "path": "config/sites/cicids2017-hybrid-zones.json",
+   "sha256": "4b9a7026c6d8e5748653c3d331f3f1b5c1a38280898b132d3fe2a0f6249e379b"
+  },
+  "t_zones": {
+   "path": "config/hybrid-zones.json",
+   "sha256": "81cb65316363ed09dfe8845af7407e35f6bcef4384bb2eb06e74cdb46823f9dc"
+  },
+  "r_local_rules": {
+   "path": "experiments/cicids2017/local.rules",
+   "sha256": "0183fa332a66a51e0acb246c1920728d412eb74285340f092c712ed0c4e6fdf8"
+  },
+  "t_local_rules": {
+   "path": "experiments/suricata/local.rules",
+   "sha256": "9abfb12adc870596c5782361359f3acd2878c02f7c769c9c69b0fa2bb13df899"
+  },
+  "r_rf": {
+   "path": "data:models-r/rf.pkl",
+   "sha256": "487e396d0f9bee544f772103374126981a3ea5d35a7842699adba3b5151efeb5"
+  },
+  "r_xgb": {
+   "path": "data:models-r/xgb.pkl",
+   "sha256": "f8bb25c1d75b236a128344a167259f577c18dc906fc3ec7394f1db7920539b0b"
+  },
+  "r_models_json": {
+   "path": "data:models-r/models.json",
+   "sha256": "8070e56fe97f45cce326d8a7a86f3b128a82cff49ba027bb7f7552ea57a10f13"
+  },
+  "t_rf": {
+   "path": "experiments/ml/rf.pkl",
+   "sha256": "007ff7f8734f48b572f0c60d8c84c6350ed0c2b15eb7d5fafe38cf7e00aa3866"
+  },
+  "t_xgb": {
+   "path": "experiments/ml/xgb.pkl",
+   "sha256": "245ed919cd2f95c8f1495a88ea29fec354d1c7d6fc925559a0b39c58076c117a"
+  },
+  "t_models_json": {
+   "path": "experiments/ml/models.json",
+   "sha256": "63075315d226b59540b0f37e7bb1a371ae0f98acbdf3c3a83404bb934dc60762"
+  },
+  "calibration_data": {
+   "path": "experiments/cicids2017/calibration-data.json",
+   "sha256": "b62e578ad9a3d76a371f905d6bfec3abe58aaa2fb2236ed6636cbc4bf6d634cc"
+  },
+  "manifest_monday": {
+   "path": "experiments/cicids2017/manifests-amended/monday.manifest.jsonl",
+   "sha256": "17893335e4fc9c9361f9d87a509ff0237e83156a0fa4986d9e02c26ad2a16a59"
+  },
+  "manifest_tuesday": {
+   "path": "experiments/cicids2017/manifests-amended/tuesday.manifest.jsonl",
+   "sha256": "0a8a008884717312f6a6bff2777f6163b30b3d9e1bb59e0c2a68531ecd1fc142"
+  },
+  "manifest_wednesday": {
+   "path": "experiments/cicids2017/manifests-amended/wednesday.manifest.jsonl",
+   "sha256": "e94d0e31dc8daac7e5ae7b3d8e7e68594c364e481cbb6a9798546fe76521a92f"
+  },
+  "manifest_friday": {
+   "path": "experiments/cicids2017/manifests-amended/friday.manifest.jsonl",
+   "sha256": "d814618bad1e2e443ec56802a39579c4ff65959795b97893a1f31a6b420d0c01"
+  },
+  "labelled_tuesday": {
+   "path": "data:labelled-amended/tuesday.labelled.jsonl",
+   "sha256": "4f2165a29198240443b9ba0921b0f814cdc1c516a16d5143c5739531cedf69f1"
+  },
+  "labelled_wednesday": {
+   "path": "data:labelled-amended/wednesday.labelled.jsonl",
+   "sha256": "7abdb1739c897219a7401f729b62ecbccc34d214f28b1576e21707b248811759"
+  },
+  "labelled_friday": {
+   "path": "data:labelled-amended/friday.labelled.jsonl",
+   "sha256": "6e1179e6323d54d1e71b8d913f20125a783622abff3b6567d2bb0a39723d66f6"
+  }
+ },
+ "values": {
+  "prompt_hash_v2": "ecb3d765b24626c5f18737cb13fd3b2560b03f6608b513e521c9eb5761de1be1",
+  "ollama_gemma3_4b_digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+  "suricata": "8.0.3 on the Defender, as in 3B/4A",
+  "et_open_rules_sha256": "abf634328488c2e107020c237012aecd7e80f696250a06011376a1a2736d692a",
+  "pcap_sha256_tuesday": "080c2250154c5a174c03660ed0f75a3858d41a27511ba716e780d7bcb1ec4c57",
+  "pcap_sha256_wednesday": "cd2674db7559a53f24bc03be3239b315700174ccaef72d10f5edc4c1a08f6186",
+  "pcap_sha256_friday": "beff0dcce1eebc9b2454582f4dc8ed0ba0112b2c619a710bf03af93147254cd0",
+  "llm_cap_per_condition": "3000"
+ }
+}

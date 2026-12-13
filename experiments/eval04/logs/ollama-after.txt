@@ -1,0 +1,3 @@
+﻿ollama version is 0.40.19
+NAME         ID              SIZE      MODIFIED    
+gemma3:4b    68ceab7e468a    3.4 GB    4 weeks ago    

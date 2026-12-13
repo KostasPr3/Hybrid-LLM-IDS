@@ -1,0 +1,195 @@
+#!/usr/bin/env bash
+# ptyxiaki-traffic-agent: the only thing the Defender may run on the Attacker
+# (.10) or the benign client (.40) during a Phase 2D evaluation (spec A1).
+#
+# It is the traffic-side twin of the Victim's ptyxiaki-fw-agent. The Defender
+# holds a dedicated key per destination, bound as a forced command in
+# authorized_keys:
+#
+#   restrict,from="192.168.56.30",command="/home/kostas/ptyxiaki/scripts/eval/ptyxiaki-traffic-agent" ssh-ed25519 AAAA... ptyxiaki-traffic@defender
+#
+# The Defender cannot run an arbitrary command: whatever it asks for arrives in
+# SSH_ORIGINAL_COMMAND, and this wrapper runs ONLY a script whose name is on the
+# allow-list below, after checking every argument (an allow-listed flag, a
+# numeric value in range, an enum, the Victim .20 as the only target). Anything else is
+# refused with a clear message and a non-zero exit. The four raw-socket attack
+# scripts are run through `sudo -n` (one sudoers NOPASSWD rule each, full path);
+# everything else runs as the login user. See docs/lab-setup.md.
+#
+# No eval, no shell expansion of the request: globbing is disabled and the
+# request is split on whitespace only, so a value can never run a command.
+#
+# Phase 5D (eval-04): realistic.sh, the benign traffic of several client
+# addresses, runs on the client. Its flags are checked by their own function
+# (check_realistic_flag) and no other flag reaches it; a source address flag
+# (--proxy-src, --backup-src, --monitor-src) accepts only the benign pool
+# 192.168.56.41-.51 (check_src), and --target stays the Victim only.
+
+set -euo pipefail
+set -f  # no globbing of the request
+
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+ATTACKS="$HERE/../attacks"
+BENIGN="$HERE/../benign"
+
+die() { echo "refusing: $*" >&2; exit 2; }
+
+# Allow-list: script name -> directory. Nothing outside this map ever runs.
+declare -A SCRIPT_DIR=(
+    [port_scan.sh]="$ATTACKS"
+    [syn_flood.sh]="$ATTACKS"
+    [udp_flood.sh]="$ATTACKS"
+    [icmp_flood.sh]="$ATTACKS"
+    [http_flood.sh]="$ATTACKS"
+    [ssh_bruteforce.sh]="$ATTACKS"
+    [benign_web.sh]="$ATTACKS"
+    [benign_ssh.sh]="$ATTACKS"
+    [background.sh]="$BENIGN"
+    [realistic.sh]="$BENIGN"
+)
+# Scripts that open raw sockets and must run as root (via one sudoers rule each).
+declare -A NEEDS_ROOT=(
+    [port_scan.sh]=1 [syn_flood.sh]=1 [udp_flood.sh]=1 [icmp_flood.sh]=1
+)
+
+is_int() { [[ "$1" =~ ^[0-9]+$ ]]; }
+is_num() { [[ "$1" =~ ^[0-9]+([.][0-9]+)?$ ]]; }
+
+int_in() {  # int_in FLAG VALUE MIN MAX
+    is_int "$2" || die "$1 must be an integer, got '$2'"
+    (( 10#$2 >= $3 && 10#$2 <= $4 )) || die "$1 must be in [$3, $4], got $2"
+}
+
+# The only host any traffic script may be pointed at: the Victim. Not the
+# Windows host (.1), the Defender (.30), the client (.40) or the Attacker
+# (.10), and nothing off the lab. Exact match, so "192.168.56.200" fails too.
+readonly ALLOWED_TARGET="192.168.56.20"
+
+check_target() {
+    [[ "$1" == "$ALLOWED_TARGET" ]] || die "--target '$1' is not the Victim $ALLOWED_TARGET"
+}
+
+check_ports() {  # 'N' or 'N-M' inside 1..65535
+    [[ "$1" =~ ^[0-9]{1,5}(-[0-9]{1,5})?$ ]] || die "--ports must be 'N' or 'N-M', got '$1'"
+    local lo="${1%%-*}" hi="${1##*-}"
+    (( lo >= 1 && lo <= 65535 && hi >= 1 && hi <= 65535 && lo <= hi )) || die "--ports out of 1..65535: '$1'"
+}
+
+check_path() {  # absolute, restricted charset, no traversal
+    [[ "$1" =~ ^/[A-Za-z0-9_./-]*$ ]] || die "--path must be an absolute path of [A-Za-z0-9_./-], got '$1'"
+    [[ "$1" != *..* ]] || die "--path must not contain '..'"
+}
+
+check_user() { [[ "$1" =~ ^[a-z_][a-z0-9_-]*$ ]] || die "--user must be a plain unix name, got '$1'"; }
+
+# Phase 5D: the benign source pool of the client (spec N1), exact match, so
+# "192.168.56.4", "192.168.56.410" or ".40" (the client's own address) fail.
+check_src() {  # check_src FLAG VALUE
+    [[ "$2" =~ ^192\.168\.56\.(4[1-9]|5[01])$ ]] || die "$1 '$2' is not in the benign pool 192.168.56.41-.51"
+}
+
+# check_realistic_flag FLAG VALUE - the only flags realistic.sh accepts remotely.
+check_realistic_flag() {
+    local flag="$1" value="$2"
+    case "$flag" in
+        --target) check_target "$value" ;;
+        --duration) int_in "$flag" "$value" 1 86400 ;;
+        --seed) int_in "$flag" "$value" 0 2147483647 ;;
+        --only) [[ "$value" =~ ^(browse|monitor|udp|f1|f2|b1|b2)(,(browse|monitor|udp|f1|f2|b1|b2))*$ ]] \
+                    || die "--only must be a comma list of browse,monitor,udp,f1,f2,b1,b2, got '$value'" ;;
+        --f1-at|--f2-at|--b1-at|--b2-at) int_in "$flag" "$value" 0 86400 ;;
+        --f1-len|--f2-len) int_in "$flag" "$value" 1 3600 ;;
+        --f1-users|--f2-users) int_in "$flag" "$value" 1 100 ;;
+        --b1-files|--b2-files) int_in "$flag" "$value" 1 12 ;;
+        --crowd-think-min|--crowd-think-max|--dns-rate-min|--dns-rate-max)
+            is_num "$value" || die "$flag must be a number, got '$value'" ;;
+        --dns-burst-min|--dns-burst-max) int_in "$flag" "$value" 0 500 ;;
+        --ntp-min|--ntp-max|--monitor-ssh-every|--monitor-http-every) int_in "$flag" "$value" 1 3600 ;;
+        --proxy-src|--backup-src|--monitor-src) check_src "$flag" "$value" ;;
+        *) die "realistic.sh: flag '$flag' is not allowed" ;;
+    esac
+}
+
+# check_flag SCRIPT FLAG VALUE - die unless (flag, value) is allowed for script.
+check_flag() {
+    local script="$1" flag="$2" value="$3"
+    # --wordlist is never accepted from the Defender (it could read any file);
+    # the scripts use their committed default.
+    [[ "$flag" != "--wordlist" ]] || die "$flag is not allowed remotely; the default wordlist is used"
+    case "$flag" in
+        --target) check_target "$value" ;;
+        --rate)
+            case "$script" in
+                http_flood.sh) int_in "$flag" "$value" 1 100000 ;;
+                *) int_in "$flag" "$value" 1 1000000 ;;
+            esac ;;
+        --duration) int_in "$flag" "$value" 1 86400 ;;
+        --port) int_in "$flag" "$value" 1 65535 ;;
+        --spread) int_in "$flag" "$value" 0 65535 ;;
+        --workers) int_in "$flag" "$value" 1 100 ;;
+        --max-requests) int_in "$flag" "$value" 0 100000000 ;;
+        --users|--web-users) int_in "$flag" "$value" 1 100 ;;
+        --seed) int_in "$flag" "$value" 0 2147483647 ;;
+        --ssh-every) int_in "$flag" "$value" 1 86400 ;;
+        --ping-every) int_in "$flag" "$value" 1 3600 ;;
+        --tasks) int_in "$flag" "$value" 1 16 ;;
+        --keepalive) [[ "$value" == on || "$value" == off ]] || die "--keepalive must be on or off, got '$value'" ;;
+        --ports) check_ports "$value" ;;
+        --path) check_path "$value" ;;
+        --user) check_user "$value" ;;
+        --think-min|--think-max) is_num "$value" || die "$flag must be a number, got '$value'" ;;
+        # Phase 4A (eval-03 part K): only for the script that has them.
+        --wrong)
+            [[ "$script" == benign_ssh.sh ]] || die "$script: flag '$flag' is not allowed"
+            int_in "$flag" "$value" 0 5 ;;
+        --heavy-from|--heavy-burst-users|--heavy-burst-len|--heavy-burst-every|--heavy-ssh-every|--heavy-ssh-wrong)
+            [[ "$script" == background.sh ]] || die "$script: flag '$flag' is not allowed"
+            case "$flag" in
+                --heavy-from|--heavy-ssh-every) int_in "$flag" "$value" 1 86400 ;;
+                --heavy-burst-users) int_in "$flag" "$value" 0 100 ;;
+                --heavy-burst-len|--heavy-burst-every) int_in "$flag" "$value" 1 3600 ;;
+                --heavy-ssh-wrong) int_in "$flag" "$value" 0 5 ;;
+            esac ;;
+        *) die "$script: flag '$flag' is not allowed" ;;
+    esac
+}
+
+main() {
+    local request="${SSH_ORIGINAL_COMMAND:-}"
+    [[ -n "$request" ]] || die "no command (this key only runs ptyxiaki-traffic-agent <script> <args>)"
+
+    # Split on whitespace only, no globbing or expansion.
+    read -ra tokens <<< "$request"
+    # Drop a leading program name if the client included it.
+    if [[ "${tokens[0]##*/}" == "ptyxiaki-traffic-agent" ]]; then
+        tokens=( "${tokens[@]:1}" )
+    fi
+    [[ ${#tokens[@]} -ge 1 ]] || die "no script named"
+
+    local script="${tokens[0]}"
+    [[ -n "${SCRIPT_DIR[$script]:-}" ]] || die "script '$script' is not on the allow-list"
+    local path="${SCRIPT_DIR[$script]}/$script"
+    [[ -x "$path" ]] || die "script '$script' not found or not executable at $path"
+
+    # Validate the arguments in flag/value pairs.
+    local args=( "${tokens[@]:1}" )
+    local i=0
+    while (( i < ${#args[@]} )); do
+        local flag="${args[$i]}"
+        [[ "$flag" == --* ]] || die "expected a --flag, got '$flag'"
+        (( i + 1 < ${#args[@]} )) || die "flag '$flag' needs a value"
+        if [[ "$script" == realistic.sh ]]; then
+            check_realistic_flag "$flag" "${args[$((i + 1))]}"
+        else
+            check_flag "$script" "$flag" "${args[$((i + 1))]}"
+        fi
+        i=$(( i + 2 ))
+    done
+
+    if [[ -n "${NEEDS_ROOT[$script]:-}" ]]; then
+        exec sudo -n "$path" "${args[@]}"
+    fi
+    exec "$path" "${args[@]}"
+}
+
+main

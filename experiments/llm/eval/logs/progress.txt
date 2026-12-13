@@ -1,0 +1,31 @@
+=== gemma3:4b eval-01 START 2026-10-20 14:56:09
+  attempt 1 rc=0 {"rows_total": 1021, "decided": 976, "skipped_filtered": 45, "parse_failures": 0, "transient_error": 0, "p50_ms": 4228, "p95_ms": 4737} 2026-10-20 16:05:40
+=== gemma3:4b eval-01 END 2026-10-20 16:05:40
+=== gemma3:4b eval-02 START 2026-10-20 16:05:41
+  attempt 1 rc=0 {"rows_total": 1015, "decided": 973, "skipped_filtered": 42, "parse_failures": 0, "transient_error": 0, "p50_ms": 4193, "p95_ms": 4736} 2026-10-20 17:13:23
+=== gemma3:4b eval-02 END 2026-10-20 17:13:23
+=== gemma3:1b eval-01 START 2026-10-20 17:13:23
+  attempt 1 rc=0 {"rows_total": 1021, "decided": 553, "skipped_filtered": 45, "parse_failures": 0, "transient_error": 423, "p50_ms": 1947, "p95_ms": 2177} 2026-10-20 18:00:54
+  attempt 2 rc=0 {"rows_total": 1021, "decided": 922, "skipped_filtered": 45, "parse_failures": 0, "transient_error": 54, "p50_ms": 1870, "p95_ms": 2163} 2026-10-20 18:16:09
+  attempt 3 rc=0 {"rows_total": 1021, "decided": 976, "skipped_filtered": 45, "parse_failures": 0, "transient_error": 0, "p50_ms": 1867, "p95_ms": 2160} 2026-10-20 18:18:19
+=== gemma3:1b eval-01 END 2026-10-20 18:18:19
+=== gemma3:1b eval-02 START 2026-10-20 18:18:20
+  attempt 1 rc=0 {"rows_total": 1015, "decided": 892, "skipped_filtered": 42, "parse_failures": 0, "transient_error": 81, "p50_ms": 1805, "p95_ms": 1913} 2026-10-20 18:50:35
+  attempt 2 rc=0 {"rows_total": 1015, "decided": 953, "skipped_filtered": 42, "parse_failures": 0, "transient_error": 20, "p50_ms": 1806, "p95_ms": 1912} 2026-10-20 18:54:21
+  attempt 3 rc=0 {"rows_total": 1015, "decided": 965, "skipped_filtered": 42, "parse_failures": 0, "transient_error": 8, "p50_ms": 1806, "p95_ms": 1912} 2026-10-20 18:55:47
+  attempt 4 rc=0 {"rows_total": 1015, "decided": 973, "skipped_filtered": 42, "parse_failures": 0, "transient_error": 0, "p50_ms": 1806, "p95_ms": 1912} 2026-10-20 18:56:33
+=== gemma3:1b eval-02 END 2026-10-20 18:56:34
+ALL DONE 2026-10-20 18:56:34
+=== gemini-3.8-flash eval-01 START 2026-10-20 21:46:12
+  attempt 1 rc=0 {"rows_total": 1021, "decided": 976, "skipped_filtered": 45, "parse_failures": 76, "transient_error": 0, "http_400": 0, "p50_ms": 3496, "p95_ms": 5007} 2026-10-20 22:45:35
+=== gemini-3.8-flash eval-01 END 2026-10-20 22:45:35
+=== gemini-3.8-flash eval-02 START 2026-10-20 22:45:35
+  attempt 1 rc=3 {"rows_total": 985, "decided": 944, "skipped_filtered": 41, "parse_failures": 81, "transient_error": 0, "http_400": 0, "p50_ms": 3482, "p95_ms": 5255} 2026-10-20 23:45:03
+  STOP rc=3 (see experiments/llm/eval/logs/eval-02.gemini-3.8-flash.log); rerun the same command to resume
+=== gemini-3.8-flash eval-01 START 2026-10-21 00:11:30
+  attempt 1 rc=0 {"rows_total": 1021, "decided": 976, "skipped_filtered": 45, "parse_failures": 76, "transient_error": 0, "http_400": 0, "p50_ms": 3496, "p95_ms": 5007} 2026-10-21 00:11:38
+=== gemini-3.8-flash eval-01 END 2026-10-21 00:11:38
+=== gemini-3.8-flash eval-02 START 2026-10-21 00:11:38
+  attempt 1 rc=0 {"rows_total": 1015, "decided": 973, "skipped_filtered": 42, "parse_failures": 85, "transient_error": 0, "http_400": 0, "p50_ms": 3485, "p95_ms": 5265} 2026-10-21 00:13:39
+=== gemini-3.8-flash eval-02 END 2026-10-21 00:13:39
+ALL DONE 2026-10-21 00:13:39

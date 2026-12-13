@@ -1,0 +1,81 @@
+# Phase 3B E5b: Suricata tuned with the calibration thresholds of our own rule detectors.
+#
+# Each rule translates one detector of src/ptyxiaki/detect/rules/ with the values in its
+# DEFAULT_THRESHOLDS (calibration 2A.2, 2026-09-27, and 2C.1, 2026-10-04). No value comes from
+# the evaluation captures eval-01/eval-02. Written and committed before any tuned run.
+#
+# Shared translation choices:
+# - Our rules judge one source per 2.0 s window (extractor DEFAULT_WINDOW_SECONDS) and look at
+#   all of that source's traffic, whatever the destination. So every rule tracks by_src and uses
+#   "any -> any"; HOME_NET does not restrict them. Exception: the port scan (sid 1000001, see
+#   there) counts the Victim's replies by destination. The evaluation filter (whitelist, protected
+#   Victim) is applied afterwards, as for every detector.
+# - A rate threshold R/s over a 2 s window becomes "count 2R, seconds 2". Suricata's period is
+#   fixed: it starts at the first match and restarts with the first match after it expires. It is
+#   not aligned to the extractor's 2 s grid.
+# - Volume rules use "threshold: type threshold": an alert means "count matches within 2 s", the
+#   same test as the rule. During a long flood it repeats every "count" matches, so each 2 s grid
+#   window of the flood gets an alert. "type both" gives one alert per Suricata period, which is
+#   not aligned to the grid and can leave a grid window without one. "detection_filter" would
+#   alert on every packet after the count (thousands per window in a flood) and change no
+#   window's prediction.
+# - The SSH rule uses "detection_filter" (see there).
+# - Suricata alerts on threshold "type threshold" when the count is reached (>= count), and on
+#   detection_filter only above it (> count; detect-engine-threshold.c, 8.0.3).
+# - The msg starts with "LOCAL <CLASS>" and then names the attack in plain words, because the
+#   E5 signature -> class mapping matches whole words ("SYN_FLOOD" alone is one word, not "SYN").
+# - "dsize:<65535" matches every packet: a payload is always below 65535 bytes (the Victim's
+#   network has MTU 1500). It only stops Suricata from treating a protocol-only rule as IP-only,
+#   which inspects only the first packet of each flow direction. Rev 2 of sids 1000003/1000004
+#   (2026-10-22, syntax only): rev 1 had "dsize:>=0", which Suricata 8.0.3 rejects
+#   ("detect-dsize: Parsing '>=0' failed" in suricata -T).
+
+# port_scan: unique_ports >= 20 in one window (min_unique_ports 20).
+# DIFFERENCE: Suricata cannot count distinct destination ports. Closest form (rev 2, review of
+# 2026-10-21): the Victim's RST-ACK answers to probes of closed ports, 20 within 2 s to one
+# destination (track by_dst). A scan of closed ports gets one RST-ACK per port, so 20 ~ 20 ports;
+# a SYN flood on an open port (syn_flood.sh default 80, Apache) gets SYN-ACKs, not RST-ACKs.
+# Rev 1 (20 SYN within 2 s by source) fired on every SYN flood and, PORT_SCAN being first in the
+# class order, took the flood's windows.
+# Unlike the rule it sees only scans of HOME_NET (the Victim), only closed ports, only TCP, and
+# it also fires on 20 connections refused by one closed port (e.g. a SYN flood on a closed port).
+# MAPPING (spec E5b, only for this sid): the alert's packet goes Victim -> scanner, so the alert
+# counts for the window of its dest_ip, not its src_ip.
+alert tcp $HOME_NET any -> any any (msg:"LOCAL PORT_SCAN - port scan, 20 closed-port RST-ACK replies within 2 s to one destination"; flags:RA,12; threshold: type threshold, track by_dst, count 20, seconds 2; sid:1000001; rev:2;)
+
+# syn_flood: syn_count >= 200 in one window (min_syn 200) AND syn_count / max(ack_count, 1) >= 5
+# (min_syn_ack) AND syn_count / max(unique_ports, 1) >= 5 (min_syn_per_port).
+# DIFFERENCE: only the count is expressible. The SYN:ACK ratio and SYNs per port need two
+# counters of the same source at once, which Suricata does not have. Closest form: pure SYNs
+# from one source, 200 within 2 s. It also fires on a fast scan of 200+ ports in 2 s.
+alert tcp any any -> any any (msg:"LOCAL SYN_FLOOD - SYN flood, 200 SYN within 2 s from one source"; flags:S,12; threshold: type threshold, track by_src, count 200, seconds 2; sid:1000002; rev:1;)
+
+# udp_flood: protocol_counts.udp / window_seconds >= 200 (min_udp_rate 200/s) -> 400 in 2 s.
+# Same quantity (all UDP packets of the source).
+alert udp any any -> any any (msg:"LOCAL UDP_FLOOD - UDP flood, 400 UDP packets within 2 s from one source"; dsize:<65535; threshold: type threshold, track by_src, count 400, seconds 2; sid:1000003; rev:2;)
+
+# icmp_flood: protocol_counts.icmp / window_seconds >= 100 (min_icmp_rate 100/s) -> 200 in 2 s.
+# Same quantity (all ICMP packets of the source, echo replies included, as in the rule).
+alert icmp any any -> any any (msg:"LOCAL ICMP_FLOOD - ICMP flood, 200 ICMP packets within 2 s from one source"; dsize:<65535; threshold: type threshold, track by_src, count 200, seconds 2; sid:1000004; rev:2;)
+
+# http_flood: http_requests / window_seconds >= 78 (min_http_rate 78/s) -> 156 in 2 s.
+# http_requests counts request lines to port 80. Closest form: one match per HTTP/1.x request
+# (transaction) parsed on port 80. DIFFERENCE: a request Suricata's HTTP parser does not accept
+# as HTTP/1.x is not counted.
+alert http any any -> any 80 (msg:"LOCAL HTTP_FLOOD - HTTP flood, 156 requests within 2 s from one source"; flow:established,to_server; http.request_line; content:"HTTP/1."; threshold: type threshold, track by_src, count 156, seconds 2; sid:1000005; rev:1;)
+
+# ssh_bruteforce: recent_completed_conns_per_port["22"] >= 9 (port 22, min_attempts 9) over the
+# extractor's 60 s per-source horizon.
+# DIFFERENCES:
+# - "Completed connection" (the source ACKs the SYN-ACK) is not a Suricata condition. Closest
+#   form: one match per SSH connection to port 22 whose client version string was parsed
+#   (ssh.proto is per transaction, one per connection). A real SSH client sends it right after
+#   the handshake; a connection that completes and sends nothing is not counted.
+# - The horizon is a sliding 60 s in the extractor; detection_filter uses a fixed 60 s period
+#   from the first connection, then starts again. ">= 9" is "count 8" (it alerts above the count).
+# - detection_filter, not threshold: our rule fires in every window while the count holds, and
+#   detection_filter alerts on every connection after the count within the period, so each
+#   window with a new connection gets an alert. A threshold would give one alert per count
+#   connections or per 60 s, so at most a few windows per minute. Unlike the rule (60 s memory),
+#   Suricata does not fire in windows without a new connection.
+alert ssh any any -> any 22 (msg:"LOCAL SSH_BRUTEFORCE - SSH brute force, 9 connections to 22 within 60 s from one source"; flow:established,to_server; ssh.proto; content:"2.0"; detection_filter: track by_src, count 8, seconds 60; sid:1000006; rev:1;)

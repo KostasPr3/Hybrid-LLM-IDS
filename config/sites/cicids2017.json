@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "name": "cicids2017",
+  "description": "CIC-IDS2017 victim network (Phase 5C spec C3). Addresses from the dataset page, https://www.unb.ca/cic/datasets/ids-2017.html, read 2026-11-20; the attacker address as seen in the capture is measured in A2.",
+  "home_net": ["192.168.10.0/24"],
+  "protected_hosts": ["192.168.10.3", "192.168.10.50", "192.168.10.51"],
+  "whitelist": [],
+  "victim_servers": ["192.168.10.3", "192.168.10.50", "192.168.10.51"],
+  "nat_address": "172.16.0.1",
+  "attacker_seen": "172.16.0.1",
+  "external_attackers": ["205.174.165.73", "205.174.165.69", "205.174.165.70", "205.174.165.71"],
+  "firewall": ["205.174.165.80", "172.16.0.1"]
+}

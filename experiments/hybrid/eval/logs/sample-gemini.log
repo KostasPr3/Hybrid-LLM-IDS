@@ -1,0 +1,3 @@
+sample: 50 windows, {'written': 50, 'decided': 50} -> experiments\hybrid\eval\eval-03.hybrid.gemini.gemini-3.8-flash.determinism-sample.predictions.jsonl
+wrote -> experiments/hybrid/eval/eval-03.determinism-sample.gemini.md
+attempt 1 rc=0 {"rows_total": 50, "decided": 50, "skipped_filtered": 0, "parse_failures": 0, "transient_error": 0, "http_400": 0, "p50_ms": 3271, "p95_ms": 16100}

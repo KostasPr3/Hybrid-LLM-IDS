@@ -1,0 +1,18 @@
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-04T12:20:00.401Z", "t_end": "2017-07-04T13:20:17.175Z", "name": "FTP-Patator"}
+{"attack_type": "SSH_BRUTEFORCE", "src_ip": "172.16.0.1", "t_start": "2017-07-04T17:09:01.049Z", "t_end": "2017-07-04T18:11:26.103Z", "name": "SSH-Patator"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-04T12:17:52.000Z", "t_end": "2017-07-04T12:17:54.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-04T12:17:56.000Z", "t_end": "2017-07-04T12:17:58.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-04T12:19:20.000Z", "t_end": "2017-07-04T12:19:24.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-04T12:19:26.000Z", "t_end": "2017-07-04T12:19:32.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-04T12:19:34.000Z", "t_end": "2017-07-04T12:19:36.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-04T12:19:42.000Z", "t_end": "2017-07-04T12:19:44.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-04T12:19:46.000Z", "t_end": "2017-07-04T12:19:50.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-04T12:19:52.000Z", "t_end": "2017-07-04T12:20:00.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-04T13:30:02.000Z", "t_end": "2017-07-04T13:30:04.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-04T13:30:08.000Z", "t_end": "2017-07-04T13:30:10.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-04T17:09:00.000Z", "t_end": "2017-07-04T17:09:02.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-04T18:11:26.000Z", "t_end": "2017-07-04T18:11:28.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-04T19:04:14.000Z", "t_end": "2017-07-04T19:04:16.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-04T19:04:18.000Z", "t_end": "2017-07-04T19:04:20.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"part": "calibration", "t_start": "2017-07-04T11:53:31.364Z", "t_end": "2017-07-04T17:40:13.576Z"}
+{"part": "test", "t_start": "2017-07-04T17:40:13.576Z", "t_end": "2017-07-04T20:00:41.076Z"}

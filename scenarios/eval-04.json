@@ -1,0 +1,31 @@
+{
+  "seed": 20261124,
+  "benign": {
+    "duration_s": 1800,
+    "generator": "realistic",
+    "realistic": {"f2_users": 8, "dns_burst": [2, 5]}
+  },
+  "parts": [
+    {"name": "N",  "from_s": 0,    "to_s": 300},
+    {"name": "F1", "from_s": 300,  "to_s": 420},
+    {"name": "N2", "from_s": 420,  "to_s": 480},
+    {"name": "F2", "from_s": 480,  "to_s": 540},
+    {"name": "N3", "from_s": 540,  "to_s": 660},
+    {"name": "B1", "from_s": 660,  "to_s": 720},
+    {"name": "N4", "from_s": 720,  "to_s": 840},
+    {"name": "B2", "from_s": 840,  "to_s": 900},
+    {"name": "N5", "from_s": 900,  "to_s": 1200},
+    {"name": "A",  "from_s": 1200, "to_s": 1740},
+    {"name": "N6", "from_s": 1740, "to_s": 1800}
+  ],
+  "episodes": [
+    {"at_s": 1210, "type": "PORT_SCAN",      "src": "192.168.56.10", "repeat": 3, "args": {"ports": "1-1000"}},
+    {"at_s": 1230, "type": "SYN_FLOOD",      "src": "192.168.56.10", "duration_s": 20, "args": {"port": 80, "rate": 2000}},
+    {"at_s": 1270, "type": "HTTP_FLOOD",     "src": "192.168.56.10", "duration_s": 30, "args": {"rate": 200, "keepalive": "on"}},
+    {"at_s": 1370, "type": "UDP_FLOOD",      "src": "192.168.56.10", "duration_s": 20, "args": {"port": 53, "rate": 3000}},
+    {"at_s": 1400, "type": "ICMP_FLOOD",     "src": "192.168.56.10", "duration_s": 20, "args": {"rate": 2000}},
+    {"at_s": 1440, "type": "SSH_BRUTEFORCE", "src": "192.168.56.10", "duration_s": 60, "args": {"tasks": 4}},
+    {"at_s": 1570, "type": "SSH_BRUTEFORCE", "src": "192.168.56.10", "duration_s": 60, "args": {"tasks": 2}},
+    {"at_s": 1700, "type": "HTTP_FLOOD",     "src": "192.168.56.10", "duration_s": 20, "args": {"rate": 74, "keepalive": "on"}}
+  ]
+}

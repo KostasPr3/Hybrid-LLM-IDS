@@ -1,0 +1,1 @@
+{"event": "block_applied", "ip": "192.168.56.10", "rule": "http_flood", "attack_type": "HTTP_FLOOD", "window_start": "2026-10-13T22:55:12Z", "window_end": "2026-10-13T22:55:14Z", "t_alert": 1791932114.0046864, "t_applied": 1791932114.5033438, "attempts": 1, "ttl": 300, "error": null, "src_macs": ["08:00:27:fc:32:05"], "ipmac": "verified"}

@@ -1,0 +1,68 @@
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Local Claude session outputs
+Claude outputs/
+
+# Editors
+.vscode/
+.idea/
+
+# Environments / secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Build output
+dist/
+build/
+*.egg-info/
+
+# Data & experiment artifacts (large / regenerated)
+data/*
+!data/.gitkeep
+# The calibration set is small (JSONL feature records) and backs the report.
+!data/calibration/
+# Phase 2D evaluation captures stay gitignored (large); only the committed
+# IP-to-MAC bindings template under data/lab/ is tracked.
+!data/lab/
+data/lab/*
+!data/lab/mac-bindings.example.json
+# The A7 feature records (Phase 4B spec T3) stay local; only their provenance README is tracked.
+!data/lab/a7/
+data/lab/a7/*
+!data/lab/a7/README.md
+# Only the provenance README of the evaluation set is tracked (date, commit,
+# kernel drops, label histograms, PCAP SHA-256); the captures stay local.
+!data/evaluation/
+data/evaluation/*
+!data/evaluation/README.md
+experiments/results/*
+!experiments/results/.gitkeep
+# Text logs of the 2C.1 live acceptance (no PCAP), referenced by its report.
+!experiments/results/2c1-2026-10-13/
+*.pcap
+*.pcapng
+
+# Parquet is a derived, large export of the labelled JSONL (Phase 2D, D6/R8).
+*.parquet
+
+# Keep the small captures the end-to-end test replays.
+!tests/fixtures/*.pcap
+
+# Suricata eve.json is large (~85 MB per run); only the alert subset
+# (eve-alerts.json.gz) and its SHA-256 are tracked.
+experiments/suricata/**/eve.json
+CLAUDE.md

@@ -1,0 +1,40 @@
+{
+ "monday": {
+  "nat_rule": {
+   "benign, explained": 2
+  },
+  "nat_lines": 0,
+  "fw443_clients": 0,
+  "fw443_certificate_names": {}
+ },
+ "tuesday": {
+  "nat_rule": {
+   "out of scope": 21,
+   "benign, explained": 248
+  },
+  "nat_lines": 14,
+  "fw443_clients": 206,
+  "fw443_certificate_names": {
+   "support": 10
+  }
+ },
+ "wednesday": {
+  "nat_rule": {
+   "out of scope": 75,
+   "benign, explained": 2242
+  },
+  "nat_lines": 42,
+  "fw443_clients": 2350,
+  "fw443_certificate_names": {
+   "support": 42
+  }
+ },
+ "friday": {
+  "nat_rule": {
+   "out of scope": 246
+  },
+  "nat_lines": 219,
+  "fw443_clients": 0,
+  "fw443_certificate_names": {}
+ }
+}

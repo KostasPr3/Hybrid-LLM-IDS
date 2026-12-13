@@ -1,0 +1,38 @@
+/home/kostas/ptyxiaki/.venv/lib/python3.14/site-packages/scapy/layers/tls/crypto/groups.py:25: CryptographyDeprecationWarning: Diffie-Hellman over finite fields (FFDH) is deprecated and support will be removed in a future release. Use a more modern key exchange algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dh import DHParameterNumbers
+INFO ptyxiaki.mitigate.firewall: mitigation ready via ssh kostas@192.168.56.20:2222: ttl 300 s, never blocking 192.168.56.1, 192.168.56.20, 192.168.56.30; ip-mac policy learn, 0 static/learned bindings
+INFO ptyxiaki.detect.rules: loaded 6 rules: http_flood, icmp_flood, port_scan, ssh_bruteforce, syn_flood, udp_flood
+INFO ptyxiaki.capture.sniffer: capture receive buffer: requested 16777216 bytes, Linux reports 33554432 (32.0 MiB, twice the request unless capped)
+INFO ptyxiaki.mitigate.ipmac: ip-mac binding learned from quiet: 192.168.56.10 -> 08:00:27:fc:32:05
+INFO ptyxiaki.mitigate.ipmac: ip-mac binding learned from quiet: 192.168.56.20 -> 08:00:27:7a:19:94
+INFO ptyxiaki.mitigate.firewall: blocked 192.168.56.10 for 300 s (ssh_bruteforce, 0.190 s after the alert)
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (ssh_bruteforce, 0.340 s after the alert)
+--- detection summary ---
+records_seen: 43
+records_invalid: 0
+alerts_raised: 9
+rule_errors: 0
+rule_slow: 0
+alerts_protected: 0
+alerts_whitelisted: 0
+alerts_suppressed: 0
+alerts_cooldown: 7
+alerts_out_of_order: 0
+alerts_undated: 0
+alerts_fired: 2
+SSH_BRUTEFORCE: 2
+capture_kernel_packets: 446
+capture_kernel_drops: 8
+WARNING: kernel dropped 8 packets - results undercount the traffic
+blocks_requested: 2
+blocks_applied: 1
+blocks_refreshed: 1
+blocks_refused: 0
+blocks_refused_ipmac: 0
+ipmac_unverified_blocks: 0
+blocks_failed: 0
+block_retries: 0
+blocks_abandoned: 0
+ipmac_bindings: 2
+ipmac_conflicts: 0
+ssh_master_restarts: 0

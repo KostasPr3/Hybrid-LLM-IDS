@@ -1,0 +1,8 @@
+{
+  "seed": 20261102,
+  "benign": {"duration_s": 450, "web_users": 10, "think": [0.5, 2.0], "ssh_every_s": 120},
+  "episodes": [
+    {"at_s": 60,  "type": "SSH_BRUTEFORCE", "src": "192.168.56.10", "duration_s": 60, "args": {"tasks": 2}},
+    {"at_s": 360, "type": "HTTP_FLOOD",     "src": "192.168.56.10", "duration_s": 30, "args": {"rate": 74, "keepalive": "on"}}
+  ]
+}

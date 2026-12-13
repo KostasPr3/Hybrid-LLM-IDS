@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "status": "frozen",
+  "frozen": "2026-11-22",
+  "condition": "R (Phase 5C, CIC-IDS2017); condition T uses config/hybrid-zones.json unchanged",
+  "approved": "2026-11-22, by the user (Phase 5C spec, amendment 2026-11-22 (b), point 2)",
+  "derived_from": "the calibration part of CIC-IDS2017 only; tables in experiments/cicids2017/calibration.md",
+  "semantics": "ESCALATE: no rule fires and escalate_min <= value < threshold. CONFIRM: the rule fires and threshold <= value < confirm_max. CLEAR_ATTACK: value >= confirm_max. Rules without an entry here have no zone: any hit is CLEAR_ATTACK.",
+  "zones": {
+    "ssh_bruteforce": {
+      "feature": "recent_completed_conns_per_port[\"22\"]",
+      "escalate_min": 5,
+      "threshold": 6,
+      "confirm_max": 8
+    },
+    "http_flood": {
+      "feature": "http_requests / window_seconds",
+      "escalate_min": 64.8,
+      "threshold": 92.6,
+      "confirm_max": 116
+    }
+  }
+}

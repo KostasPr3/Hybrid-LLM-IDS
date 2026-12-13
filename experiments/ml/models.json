@@ -1,0 +1,62 @@
+{
+  "generated": "2026-11-19T20:21:24Z",
+  "code": "2c4107dff2cc23dadeae500d4354e7a27dcbfc6a",
+  "versions": {
+    "python": "3.14.4",
+    "numpy": "2.5.4",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1"
+  },
+  "training": {
+    "eval-01": {
+      "path": "data/evaluation/eval-01.labelled.jsonl",
+      "sha256": "25aa8bda6c959be58cae70ec115ab3ecc5866853b315f123e3c6d264eb7fc5ca",
+      "windows": 1021
+    },
+    "eval-02": {
+      "path": "data/evaluation/eval-02.labelled.jsonl",
+      "sha256": "54d23cbe805b1e845d8f895dcc5bb06a692a94c50dcec3765721c32ffed311f2",
+      "windows": 1015
+    }
+  },
+  "features": [
+    "packet_count",
+    "packet_rate",
+    "syn_count",
+    "ack_count",
+    "syn_ack_ratio",
+    "unique_ports",
+    "conns_per_ip",
+    "new_conns",
+    "http_requests",
+    "protocol_counts.tcp",
+    "protocol_counts.udp",
+    "protocol_counts.icmp",
+    "new_conns_per_port.22",
+    "new_conns_per_port.80",
+    "new_conns_per_port.other_max",
+    "completed_conns_per_port.22",
+    "completed_conns_per_port.80",
+    "completed_conns_per_port.other_max",
+    "recent_new_conns_per_port.22",
+    "recent_new_conns_per_port.80",
+    "recent_new_conns_per_port.other_max",
+    "recent_completed_conns_per_port.22",
+    "recent_completed_conns_per_port.80",
+    "recent_completed_conns_per_port.other_max"
+  ],
+  "models": {
+    "rf": {
+      "path": "experiments/ml/rf.pkl",
+      "sha256": "007ff7f8734f48b572f0c60d8c84c6350ed0c2b15eb7d5fafe38cf7e00aa3866",
+      "bytes": 2266453,
+      "train_seconds": 1.118
+    },
+    "xgb": {
+      "path": "experiments/ml/xgb.pkl",
+      "sha256": "245ed919cd2f95c8f1495a88ea29fec354d1c7d6fc925559a0b39c58076c117a",
+      "bytes": 1658363,
+      "train_seconds": 0.829
+    }
+  }
+}

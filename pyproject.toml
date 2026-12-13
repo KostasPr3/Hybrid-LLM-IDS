@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ptyxiaki"
+version = "0.1.0"
+description = "LLM-agent-based intrusion prevention/detection system"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+# Phase 4B dashboard (spec D6/T2): only the dashboard imports it, never the core or its tests.
+dashboard = ["streamlit==1.66.1"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools.package-data]
+"ptyxiaki.detect.llm" = ["prompts/*.txt"]
+"ptyxiaki.dashboard" = ["style.css", "static/*"]

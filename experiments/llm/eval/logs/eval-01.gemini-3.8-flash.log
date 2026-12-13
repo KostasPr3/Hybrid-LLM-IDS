@@ -1,0 +1,23 @@
+INFO ptyxiaki.detect.llm: Gemini thinking setting accepted: {'thinkingLevel': 'low'}
+INFO ptyxiaki.detect.llm: eval-01: 1021 records, 0 already decided; prompt v2 ecb3d765b246; -> experiments\llm\eval\eval-01.gemini.gemini-3.8-flash.predictions.jsonl
+--- LLM run summary ---
+load_ms: n/a
+decided: 976
+parse_failures: 76
+skipped_filtered: 45
+written: 1021
+parse_ok_rate: 0.922 (900/976)
+latency_p50_ms: 3495
+latency_p95_ms: 5020
+labels: BENIGN 687, HTTP_FLOOD 68, ICMP_FLOOD 21, PORT_SCAN 139, SSH_BRUTEFORCE 39, SYN_FLOOD 11, UDP_FLOOD 11
+errors: truncated 76
+wrote -> experiments\llm\eval\eval-01.gemini.gemini-3.8-flash.predictions.jsonl
+INFO ptyxiaki.detect.llm: Gemini thinking setting accepted: {'thinkingLevel': 'low'}
+INFO ptyxiaki.detect.llm: eval-01: 1021 records, 1021 already decided; prompt v2 ecb3d765b246; -> experiments\llm\eval\eval-01.gemini.gemini-3.8-flash.predictions.jsonl
+--- LLM run summary ---
+load_ms: n/a
+already_done: 1021
+latency_p50_ms: n/a
+latency_p95_ms: n/a
+labels: 
+wrote -> experiments\llm\eval\eval-01.gemini.gemini-3.8-flash.predictions.jsonl

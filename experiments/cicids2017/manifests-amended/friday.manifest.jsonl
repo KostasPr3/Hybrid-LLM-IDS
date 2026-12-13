@@ -1,0 +1,246 @@
+{"attack_type": "PORT_SCAN", "src_ip": "172.16.0.1", "t_start": "2017-07-07T16:55:32.117Z", "t_end": "2017-07-07T16:57:34.252Z", "name": "PortScan", "run": 1}
+{"attack_type": "PORT_SCAN", "src_ip": "172.16.0.1", "t_start": "2017-07-07T16:58:52.147Z", "t_end": "2017-07-07T17:00:36.416Z", "name": "PortScan", "run": 2}
+{"attack_type": "PORT_SCAN", "src_ip": "172.16.0.1", "t_start": "2017-07-07T17:14:00.964Z", "t_end": "2017-07-07T17:16:04.098Z", "name": "PortScan", "run": 3}
+{"attack_type": "PORT_SCAN", "src_ip": "172.16.0.1", "t_start": "2017-07-07T17:17:09.551Z", "t_end": "2017-07-07T17:19:08.581Z", "name": "PortScan", "run": 4}
+{"attack_type": "PORT_SCAN", "src_ip": "172.16.0.1", "t_start": "2017-07-07T17:51:02.002Z", "t_end": "2017-07-07T17:53:05.102Z", "name": "PortScan", "run": 5}
+{"attack_type": "PORT_SCAN", "src_ip": "172.16.0.1", "t_start": "2017-07-07T17:54:15.181Z", "t_end": "2017-07-07T17:56:00.372Z", "name": "PortScan", "run": 6}
+{"attack_type": "PORT_SCAN", "src_ip": "172.16.0.1", "t_start": "2017-07-07T18:03:13.788Z", "t_end": "2017-07-07T18:03:18.791Z", "name": "PortScan", "run": 7}
+{"attack_type": "PORT_SCAN", "src_ip": "172.16.0.1", "t_start": "2017-07-07T18:08:01.728Z", "t_end": "2017-07-07T18:15:01.236Z", "name": "PortScan", "run": 8}
+{"attack_type": "PORT_SCAN", "src_ip": "172.16.0.1", "t_start": "2017-07-07T18:21:25.826Z", "t_end": "2017-07-07T18:24:01.699Z", "name": "PortScan", "run": 9}
+{"attack_type": "HTTP_FLOOD", "src_ip": "172.16.0.1", "t_start": "2017-07-07T18:56:31.796Z", "t_end": "2017-07-07T19:16:12.217Z", "name": "DDoS LOIT"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "192.168.10.14", "t_start": "2017-07-07T13:24:28.810Z", "t_end": "2017-07-07T20:00:52.879Z", "name": "Botnet ARES C&C"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "192.168.10.15", "t_start": "2017-07-07T13:06:54.961Z", "t_end": "2017-07-07T20:01:21.730Z", "name": "Botnet ARES C&C"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "192.168.10.5", "t_start": "2017-07-07T13:29:00.680Z", "t_end": "2017-07-07T20:00:52.699Z", "name": "Botnet ARES C&C"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "192.168.10.8", "t_start": "2017-07-07T13:36:10.919Z", "t_end": "2017-07-07T20:01:21.611Z", "name": "Botnet ARES C&C"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "192.168.10.9", "t_start": "2017-07-07T13:04:13.990Z", "t_end": "2017-07-07T20:01:06.016Z", "name": "Botnet ARES C&C"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "205.174.165.73", "t_start": "2017-07-07T13:04:13.990Z", "t_end": "2017-07-07T20:01:21.730Z", "name": "Botnet ARES C&C"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T14:47:46.000Z", "t_end": "2017-07-07T14:47:48.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T14:47:52.000Z", "t_end": "2017-07-07T14:47:56.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T14:48:00.000Z", "t_end": "2017-07-07T14:48:02.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T14:53:48.000Z", "t_end": "2017-07-07T14:53:50.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T14:53:54.000Z", "t_end": "2017-07-07T14:53:56.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T14:53:58.000Z", "t_end": "2017-07-07T14:54:00.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T14:54:02.000Z", "t_end": "2017-07-07T14:54:04.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T15:37:56.000Z", "t_end": "2017-07-07T15:37:58.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T15:38:02.000Z", "t_end": "2017-07-07T15:38:04.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T16:05:32.000Z", "t_end": "2017-07-07T16:05:34.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T16:05:38.000Z", "t_end": "2017-07-07T16:05:42.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T16:05:44.000Z", "t_end": "2017-07-07T16:05:46.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T16:05:54.000Z", "t_end": "2017-07-07T16:05:56.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T16:05:58.000Z", "t_end": "2017-07-07T16:06:02.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T16:06:04.000Z", "t_end": "2017-07-07T16:06:06.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T16:52:00.000Z", "t_end": "2017-07-07T16:52:02.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T16:52:06.000Z", "t_end": "2017-07-07T16:52:08.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T16:57:34.000Z", "t_end": "2017-07-07T16:57:36.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T17:00:36.000Z", "t_end": "2017-07-07T17:00:38.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T17:16:04.000Z", "t_end": "2017-07-07T17:16:06.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T17:17:08.000Z", "t_end": "2017-07-07T17:17:10.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T17:19:08.000Z", "t_end": "2017-07-07T17:19:10.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T17:44:08.000Z", "t_end": "2017-07-07T17:44:10.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T17:54:14.000Z", "t_end": "2017-07-07T17:54:16.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T17:56:00.000Z", "t_end": "2017-07-07T17:56:02.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T18:03:12.000Z", "t_end": "2017-07-07T18:03:14.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T18:03:18.000Z", "t_end": "2017-07-07T18:03:20.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T18:08:00.000Z", "t_end": "2017-07-07T18:08:02.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T18:21:24.000Z", "t_end": "2017-07-07T18:21:26.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T18:56:30.000Z", "t_end": "2017-07-07T18:56:32.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:16:12.000Z", "t_end": "2017-07-07T19:16:14.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:16:26.000Z", "t_end": "2017-07-07T19:16:28.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:16:30.000Z", "t_end": "2017-07-07T19:16:32.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:16:34.000Z", "t_end": "2017-07-07T19:16:36.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:16:38.000Z", "t_end": "2017-07-07T19:16:40.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:18:24.000Z", "t_end": "2017-07-07T19:18:26.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:18:28.000Z", "t_end": "2017-07-07T19:18:30.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:18:32.000Z", "t_end": "2017-07-07T19:18:34.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:18:36.000Z", "t_end": "2017-07-07T19:18:38.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:18:40.000Z", "t_end": "2017-07-07T19:18:42.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:18:46.000Z", "t_end": "2017-07-07T19:18:48.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:18:52.000Z", "t_end": "2017-07-07T19:18:54.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:18:56.000Z", "t_end": "2017-07-07T19:18:58.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:19:02.000Z", "t_end": "2017-07-07T19:19:04.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:20:26.000Z", "t_end": "2017-07-07T19:20:30.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:20:34.000Z", "t_end": "2017-07-07T19:20:36.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:20:38.000Z", "t_end": "2017-07-07T19:20:40.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:20:42.000Z", "t_end": "2017-07-07T19:20:44.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:20:46.000Z", "t_end": "2017-07-07T19:20:48.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:20:54.000Z", "t_end": "2017-07-07T19:20:56.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:20:58.000Z", "t_end": "2017-07-07T19:21:00.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:21:04.000Z", "t_end": "2017-07-07T19:21:06.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:22:26.000Z", "t_end": "2017-07-07T19:22:28.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:22:30.000Z", "t_end": "2017-07-07T19:22:32.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:22:34.000Z", "t_end": "2017-07-07T19:22:36.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:22:38.000Z", "t_end": "2017-07-07T19:22:40.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:22:42.000Z", "t_end": "2017-07-07T19:22:44.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:22:48.000Z", "t_end": "2017-07-07T19:22:50.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:22:54.000Z", "t_end": "2017-07-07T19:22:56.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:22:58.000Z", "t_end": "2017-07-07T19:23:00.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:23:04.000Z", "t_end": "2017-07-07T19:23:06.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:24:28.000Z", "t_end": "2017-07-07T19:24:32.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:24:36.000Z", "t_end": "2017-07-07T19:24:38.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:24:40.000Z", "t_end": "2017-07-07T19:24:42.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:24:44.000Z", "t_end": "2017-07-07T19:24:46.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:24:50.000Z", "t_end": "2017-07-07T19:24:52.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:24:56.000Z", "t_end": "2017-07-07T19:24:58.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:25:00.000Z", "t_end": "2017-07-07T19:25:02.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:25:06.000Z", "t_end": "2017-07-07T19:25:08.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:26:28.000Z", "t_end": "2017-07-07T19:26:30.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:26:32.000Z", "t_end": "2017-07-07T19:26:34.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:26:36.000Z", "t_end": "2017-07-07T19:26:38.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:26:40.000Z", "t_end": "2017-07-07T19:26:42.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:26:44.000Z", "t_end": "2017-07-07T19:26:46.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:26:50.000Z", "t_end": "2017-07-07T19:26:52.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:26:56.000Z", "t_end": "2017-07-07T19:26:58.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:27:00.000Z", "t_end": "2017-07-07T19:27:02.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:27:06.000Z", "t_end": "2017-07-07T19:27:08.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:28:30.000Z", "t_end": "2017-07-07T19:28:34.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:28:38.000Z", "t_end": "2017-07-07T19:28:40.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:28:42.000Z", "t_end": "2017-07-07T19:28:44.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:28:46.000Z", "t_end": "2017-07-07T19:28:48.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:28:52.000Z", "t_end": "2017-07-07T19:28:54.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:28:58.000Z", "t_end": "2017-07-07T19:29:00.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:29:02.000Z", "t_end": "2017-07-07T19:29:04.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:29:08.000Z", "t_end": "2017-07-07T19:29:10.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:30:30.000Z", "t_end": "2017-07-07T19:30:32.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:30:34.000Z", "t_end": "2017-07-07T19:30:36.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:30:38.000Z", "t_end": "2017-07-07T19:30:40.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:30:42.000Z", "t_end": "2017-07-07T19:30:44.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:30:46.000Z", "t_end": "2017-07-07T19:30:48.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:30:52.000Z", "t_end": "2017-07-07T19:30:54.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:30:58.000Z", "t_end": "2017-07-07T19:31:00.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:31:02.000Z", "t_end": "2017-07-07T19:31:04.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:31:08.000Z", "t_end": "2017-07-07T19:31:10.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:32:32.000Z", "t_end": "2017-07-07T19:32:36.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:32:40.000Z", "t_end": "2017-07-07T19:32:42.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:32:44.000Z", "t_end": "2017-07-07T19:32:46.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:32:48.000Z", "t_end": "2017-07-07T19:32:50.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:32:54.000Z", "t_end": "2017-07-07T19:32:56.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:33:00.000Z", "t_end": "2017-07-07T19:33:02.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:33:04.000Z", "t_end": "2017-07-07T19:33:06.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:33:10.000Z", "t_end": "2017-07-07T19:33:12.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:34:32.000Z", "t_end": "2017-07-07T19:34:34.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:34:36.000Z", "t_end": "2017-07-07T19:34:38.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:34:40.000Z", "t_end": "2017-07-07T19:34:42.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:34:44.000Z", "t_end": "2017-07-07T19:34:46.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:34:48.000Z", "t_end": "2017-07-07T19:34:50.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:34:54.000Z", "t_end": "2017-07-07T19:34:56.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:35:00.000Z", "t_end": "2017-07-07T19:35:02.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:35:04.000Z", "t_end": "2017-07-07T19:35:06.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:35:10.000Z", "t_end": "2017-07-07T19:35:12.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:36:34.000Z", "t_end": "2017-07-07T19:36:38.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:36:42.000Z", "t_end": "2017-07-07T19:36:44.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:36:46.000Z", "t_end": "2017-07-07T19:36:48.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:36:50.000Z", "t_end": "2017-07-07T19:36:52.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:36:56.000Z", "t_end": "2017-07-07T19:36:58.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:37:02.000Z", "t_end": "2017-07-07T19:37:04.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:37:06.000Z", "t_end": "2017-07-07T19:37:08.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:37:12.000Z", "t_end": "2017-07-07T19:37:14.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:38:34.000Z", "t_end": "2017-07-07T19:38:36.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:38:38.000Z", "t_end": "2017-07-07T19:38:40.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:38:42.000Z", "t_end": "2017-07-07T19:38:44.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:38:46.000Z", "t_end": "2017-07-07T19:38:48.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:38:50.000Z", "t_end": "2017-07-07T19:38:52.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:38:56.000Z", "t_end": "2017-07-07T19:38:58.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:39:02.000Z", "t_end": "2017-07-07T19:39:04.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:39:06.000Z", "t_end": "2017-07-07T19:39:08.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:39:12.000Z", "t_end": "2017-07-07T19:39:14.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:40:36.000Z", "t_end": "2017-07-07T19:40:40.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:40:44.000Z", "t_end": "2017-07-07T19:40:46.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:40:48.000Z", "t_end": "2017-07-07T19:40:50.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:40:52.000Z", "t_end": "2017-07-07T19:40:54.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:40:58.000Z", "t_end": "2017-07-07T19:41:00.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:41:04.000Z", "t_end": "2017-07-07T19:41:06.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:41:08.000Z", "t_end": "2017-07-07T19:41:10.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:41:14.000Z", "t_end": "2017-07-07T19:41:16.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:42:36.000Z", "t_end": "2017-07-07T19:42:38.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:42:40.000Z", "t_end": "2017-07-07T19:42:42.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:42:44.000Z", "t_end": "2017-07-07T19:42:46.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:42:48.000Z", "t_end": "2017-07-07T19:42:50.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:42:52.000Z", "t_end": "2017-07-07T19:42:54.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:42:58.000Z", "t_end": "2017-07-07T19:43:00.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:43:04.000Z", "t_end": "2017-07-07T19:43:06.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:43:08.000Z", "t_end": "2017-07-07T19:43:10.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:43:14.000Z", "t_end": "2017-07-07T19:43:16.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:44:38.000Z", "t_end": "2017-07-07T19:44:42.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:44:46.000Z", "t_end": "2017-07-07T19:44:48.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:44:50.000Z", "t_end": "2017-07-07T19:44:52.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:44:54.000Z", "t_end": "2017-07-07T19:44:56.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:45:00.000Z", "t_end": "2017-07-07T19:45:02.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:45:06.000Z", "t_end": "2017-07-07T19:45:08.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:45:10.000Z", "t_end": "2017-07-07T19:45:12.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:45:16.000Z", "t_end": "2017-07-07T19:45:18.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:46:38.000Z", "t_end": "2017-07-07T19:46:40.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:46:42.000Z", "t_end": "2017-07-07T19:46:46.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:46:48.000Z", "t_end": "2017-07-07T19:46:50.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:46:52.000Z", "t_end": "2017-07-07T19:46:56.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:47:00.000Z", "t_end": "2017-07-07T19:47:02.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:47:06.000Z", "t_end": "2017-07-07T19:47:08.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:47:10.000Z", "t_end": "2017-07-07T19:47:12.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:47:16.000Z", "t_end": "2017-07-07T19:47:18.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:48:40.000Z", "t_end": "2017-07-07T19:48:44.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:48:46.000Z", "t_end": "2017-07-07T19:48:50.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:48:52.000Z", "t_end": "2017-07-07T19:48:54.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:48:56.000Z", "t_end": "2017-07-07T19:48:58.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:49:02.000Z", "t_end": "2017-07-07T19:49:04.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:49:08.000Z", "t_end": "2017-07-07T19:49:10.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:49:12.000Z", "t_end": "2017-07-07T19:49:14.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:49:18.000Z", "t_end": "2017-07-07T19:49:20.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:50:40.000Z", "t_end": "2017-07-07T19:50:42.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:50:44.000Z", "t_end": "2017-07-07T19:50:48.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:50:50.000Z", "t_end": "2017-07-07T19:50:52.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:50:54.000Z", "t_end": "2017-07-07T19:50:58.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:51:02.000Z", "t_end": "2017-07-07T19:51:04.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:51:08.000Z", "t_end": "2017-07-07T19:51:10.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:51:12.000Z", "t_end": "2017-07-07T19:51:14.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:51:18.000Z", "t_end": "2017-07-07T19:51:20.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:52:42.000Z", "t_end": "2017-07-07T19:52:46.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:52:48.000Z", "t_end": "2017-07-07T19:52:52.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:52:54.000Z", "t_end": "2017-07-07T19:52:56.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:52:58.000Z", "t_end": "2017-07-07T19:53:00.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:53:04.000Z", "t_end": "2017-07-07T19:53:06.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:53:10.000Z", "t_end": "2017-07-07T19:53:12.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:53:14.000Z", "t_end": "2017-07-07T19:53:16.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:53:20.000Z", "t_end": "2017-07-07T19:53:22.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:54:42.000Z", "t_end": "2017-07-07T19:54:44.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:54:46.000Z", "t_end": "2017-07-07T19:54:50.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:54:52.000Z", "t_end": "2017-07-07T19:54:54.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:54:56.000Z", "t_end": "2017-07-07T19:55:00.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:55:04.000Z", "t_end": "2017-07-07T19:55:06.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:55:10.000Z", "t_end": "2017-07-07T19:55:12.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:55:14.000Z", "t_end": "2017-07-07T19:55:16.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:55:20.000Z", "t_end": "2017-07-07T19:55:22.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:56:44.000Z", "t_end": "2017-07-07T19:56:48.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:56:50.000Z", "t_end": "2017-07-07T19:56:54.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:56:56.000Z", "t_end": "2017-07-07T19:56:58.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:57:00.000Z", "t_end": "2017-07-07T19:57:02.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:57:06.000Z", "t_end": "2017-07-07T19:57:08.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:57:12.000Z", "t_end": "2017-07-07T19:57:14.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:57:16.000Z", "t_end": "2017-07-07T19:57:18.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:57:22.000Z", "t_end": "2017-07-07T19:57:24.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:58:44.000Z", "t_end": "2017-07-07T19:58:46.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:58:48.000Z", "t_end": "2017-07-07T19:58:52.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:58:54.000Z", "t_end": "2017-07-07T19:58:56.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:58:58.000Z", "t_end": "2017-07-07T19:59:02.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:59:06.000Z", "t_end": "2017-07-07T19:59:08.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:59:12.000Z", "t_end": "2017-07-07T19:59:14.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:59:16.000Z", "t_end": "2017-07-07T19:59:18.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T19:59:22.000Z", "t_end": "2017-07-07T19:59:24.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T20:00:46.000Z", "t_end": "2017-07-07T20:00:50.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T20:00:52.000Z", "t_end": "2017-07-07T20:00:56.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T20:00:58.000Z", "t_end": "2017-07-07T20:01:00.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T20:01:02.000Z", "t_end": "2017-07-07T20:01:04.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T20:01:08.000Z", "t_end": "2017-07-07T20:01:10.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T20:01:14.000Z", "t_end": "2017-07-07T20:01:16.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T20:01:18.000Z", "t_end": "2017-07-07T20:01:20.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-07T20:01:24.000Z", "t_end": "2017-07-07T20:01:26.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.2", "t_start": "2017-07-07T17:50:32.000Z", "t_end": "2017-07-07T17:50:36.000Z", "name": "NAT rule (amendment 2026-11-22)"}
+{"part": "excluded", "t_start": "2017-07-07T11:59:38.599Z", "t_end": "2017-07-07T15:00:00.000Z"}
+{"part": "calibration", "t_start": "2017-07-07T15:00:00.000Z", "t_end": "2017-07-07T16:58:13.200Z"}
+{"part": "test", "t_start": "2017-07-07T16:58:13.200Z", "t_end": "2017-07-07T17:07:18.690Z"}
+{"part": "calibration", "t_start": "2017-07-07T17:07:18.690Z", "t_end": "2017-07-07T17:16:36.824Z"}
+{"part": "test", "t_start": "2017-07-07T17:16:36.824Z", "t_end": "2017-07-07T17:35:05.292Z"}
+{"part": "calibration", "t_start": "2017-07-07T17:35:05.292Z", "t_end": "2017-07-07T17:53:40.142Z"}
+{"part": "test", "t_start": "2017-07-07T17:53:40.142Z", "t_end": "2017-07-07T18:05:40.260Z"}
+{"part": "calibration", "t_start": "2017-07-07T18:05:40.260Z", "t_end": "2017-07-07T18:18:13.531Z"}
+{"part": "test", "t_start": "2017-07-07T18:18:13.531Z", "t_end": "2017-07-07T18:40:16.748Z"}
+{"part": "calibration", "t_start": "2017-07-07T18:40:16.748Z", "t_end": "2017-07-07T19:06:22.007Z"}
+{"part": "test", "t_start": "2017-07-07T19:06:22.007Z", "t_end": "2017-07-07T20:02:51.169Z"}

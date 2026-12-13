@@ -1,0 +1,2 @@
+{"attack_type": "OUT_OF_SCOPE", "src_ip": "172.16.0.1", "t_start": "2017-07-04T12:20:00.401Z", "t_end": "2017-07-04T13:20:17.175Z", "name": "FTP-Patator"}
+{"attack_type": "SSH_BRUTEFORCE", "src_ip": "172.16.0.1", "t_start": "2017-07-04T17:09:01.049Z", "t_end": "2017-07-04T18:00:59.801Z", "name": "SSH-Patator"}

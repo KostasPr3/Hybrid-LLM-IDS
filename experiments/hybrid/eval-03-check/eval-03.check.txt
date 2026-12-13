@@ -1,0 +1,11 @@
+windows of 192.168.56.40 in part K: 78
+web req/s: p50 46.0, p90 49.5, p99 51.0, max 51.5 (want 55-71): FAIL
+web windows >= 45 (ESCALATE band): 51, > 71: 0, >= 78 (rule fires): 0
+completed_22: max 7 (want <= 7): ok; windows >= 3: 45, >= 9: 0
+-> web peak outside the target: keep the capture and report it (H10, 30/10); capture again only for a technical failure
+verdict: FAIL
+capture_kernel_drops: 0 (545117 captured)
+{"part": "S", "t_start": "2026-10-31T16:26:00Z", "t_end": "2026-10-31T16:30:50Z"}
+{"part": "M", "t_start": "2026-10-31T16:30:50Z", "t_end": "2026-10-31T16:38:25Z"}
+{"part": "K", "t_start": "2026-10-31T16:38:25Z", "t_end": "2026-10-31T16:41:00Z"}
+e4afba6bce8eb47a7634087debf0d844f65bcd58fcf61ef873146c2098a69f12  /home/kostas/captures/eval-03.pcap

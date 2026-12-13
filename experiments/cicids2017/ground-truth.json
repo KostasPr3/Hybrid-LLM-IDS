@@ -1,0 +1,717 @@
+{
+ "offset_hours": -3,
+ "offset_table": [
+  {
+   "offset_hours": -3,
+   "attacks_with_packets": 9,
+   "packets": 2436965,
+   "per_attack": {
+    "FTP-Patator": 43507,
+    "SSH-Patator": 55700,
+    "DoS slowloris": 37236,
+    "DoS Slowhttptest": 32507,
+    "DoS Hulk": 1245906,
+    "DoS GoldenEye": 66795,
+    "Heartbleed": 28412,
+    "PortScan": 163064,
+    "DDoS LOIT": 763838
+   }
+  },
+  {
+   "offset_hours": -2,
+   "attacks_with_packets": 6,
+   "packets": 40707,
+   "per_attack": {
+    "FTP-Patator": 1121,
+    "SSH-Patator": 0,
+    "DoS slowloris": 4,
+    "DoS Slowhttptest": 0,
+    "DoS Hulk": 21388,
+    "DoS GoldenEye": 17009,
+    "Heartbleed": 0,
+    "PortScan": 925,
+    "DDoS LOIT": 260
+   }
+  },
+  {
+   "offset_hours": -4,
+   "attacks_with_packets": 5,
+   "packets": 1864575,
+   "per_attack": {
+    "FTP-Patator": 184,
+    "SSH-Patator": 11017,
+    "DoS slowloris": 992132,
+    "DoS Slowhttptest": 29635,
+    "DoS Hulk": 0,
+    "DoS GoldenEye": 0,
+    "Heartbleed": 0,
+    "PortScan": 831607,
+    "DDoS LOIT": 0
+   }
+  },
+  {
+   "offset_hours": -5,
+   "attacks_with_packets": 2,
+   "packets": 763844,
+   "per_attack": {
+    "FTP-Patator": 0,
+    "SSH-Patator": 6,
+    "DoS slowloris": 0,
+    "DoS Slowhttptest": 0,
+    "DoS Hulk": 0,
+    "DoS GoldenEye": 0,
+    "Heartbleed": 0,
+    "PortScan": 763838,
+    "DDoS LOIT": 0
+   }
+  },
+  {
+   "offset_hours": -1,
+   "attacks_with_packets": 2,
+   "packets": 383,
+   "per_attack": {
+    "FTP-Patator": 0,
+    "SSH-Patator": 0,
+    "DoS slowloris": 0,
+    "DoS Slowhttptest": 0,
+    "DoS Hulk": 0,
+    "DoS GoldenEye": 0,
+    "Heartbleed": 0,
+    "PortScan": 32,
+    "DDoS LOIT": 351
+   }
+  }
+ ],
+ "pcaps": {
+  "monday": {
+   "file": "Monday-WorkingHours.pcap",
+   "bytes": 10822507416,
+   "sha256": "f6eac599358f216b074338813a1cf7be3cc4e91d116e13efc0dc71f2cca11972",
+   "packets": 11709971,
+   "ipv4": 11626492,
+   "not_ipv4": 83479,
+   "out_of_order": 3284,
+   "max_backward_seconds": 1.4e-05,
+   "linktypes": {
+    "1": 11709971
+   },
+   "first": "2017-07-03T11:55:58.598Z",
+   "last": "2017-07-03T20:01:34.472Z",
+   "rows": 4
+  },
+  "tuesday": {
+   "file": "Tuesday-WorkingHours.pcap",
+   "bytes": 11048283608,
+   "sha256": "080c2250154c5a174c03660ed0f75a3858d41a27511ba716e780d7bcb1ec4c57",
+   "packets": 11551954,
+   "ipv4": 11469736,
+   "not_ipv4": 82218,
+   "out_of_order": 3753,
+   "max_backward_seconds": 1.7e-05,
+   "linktypes": {
+    "1": 11551954
+   },
+   "first": "2017-07-04T11:53:32.364Z",
+   "last": "2017-07-04T20:00:31.076Z",
+   "rows": 12947
+  },
+  "wednesday": {
+   "file": "Wednesday-workingHours.pcap",
+   "bytes": 13420789612,
+   "sha256": "cd2674db7559a53f24bc03be3239b315700174ccaef72d10f5edc4c1a08f6186",
+   "packets": 13788878,
+   "ipv4": 13705555,
+   "not_ipv4": 83323,
+   "out_of_order": 14608,
+   "max_backward_seconds": 1.8e-05,
+   "linktypes": {
+    "1": 13788878
+   },
+   "first": "2017-07-05T11:42:42.084Z",
+   "last": "2017-07-05T20:10:19.780Z",
+   "rows": 22705
+  },
+  "friday": {
+   "file": "Friday-WorkingHours.pcap",
+   "bytes": 8839309056,
+   "sha256": "beff0dcce1eebc9b2454582f4dc8ed0ba0112b2c619a710bf03af93147254cd0",
+   "packets": 9997874,
+   "ipv4": 9915680,
+   "not_ipv4": 82194,
+   "out_of_order": 8374,
+   "max_backward_seconds": 1.4e-05,
+   "linktypes": {
+    "1": 9997874
+   },
+   "first": "2017-07-07T11:59:39.599Z",
+   "last": "2017-07-07T20:02:41.169Z",
+   "rows": 330808
+  }
+ },
+ "attacks": {
+  "FTP-Patator": {
+   "attack": {
+    "day": "tuesday",
+    "name": "FTP-Patator",
+    "attack_type": "OUT_OF_SCOPE",
+    "local_start": "2017-07-04 09:20",
+    "local_end": "2017-07-04 10:20",
+    "victim": "192.168.10.50",
+    "proto": "tcp",
+    "port": 21
+   },
+   "offset_hours": -3,
+   "src": "172.16.0.1",
+   "sources": {
+    "172.16.0.1": 43507
+   },
+   "first_ts": 1499170800.4010448,
+   "last_ts": 1499174417.175201,
+   "packets": 43507,
+   "packets_before": 365,
+   "packets_after": 0,
+   "margin_before_seconds": 1800,
+   "margin_after_seconds": 1800,
+   "t_start": "2017-07-04T12:20:00.401Z",
+   "t_end": "2017-07-04T13:20:17.175Z",
+   "extent": {
+    "first_ts": 1499170760.1524758,
+    "last_ts": 1499174417.175201,
+    "t_start": "2017-07-04T12:19:20.152Z",
+    "t_end": "2017-07-04T13:20:17.175Z"
+   }
+  },
+  "SSH-Patator": {
+   "attack": {
+    "day": "tuesday",
+    "name": "SSH-Patator",
+    "attack_type": "SSH_BRUTEFORCE",
+    "local_start": "2017-07-04 14:00",
+    "local_end": "2017-07-04 15:00",
+    "victim": "192.168.10.50",
+    "proto": "tcp",
+    "port": 22
+   },
+   "offset_hours": -3,
+   "src": "172.16.0.1",
+   "sources": {
+    "172.16.0.1": 55700
+   },
+   "first_ts": 1499188141.0496159,
+   "last_ts": 1499191259.8012218,
+   "packets": 55700,
+   "packets_before": 0,
+   "packets_after": 9995,
+   "margin_before_seconds": 1800,
+   "margin_after_seconds": 1800,
+   "t_start": "2017-07-04T17:09:01.049Z",
+   "t_end": "2017-07-04T18:00:59.801Z",
+   "extent": {
+    "first_ts": 1499188141.0496159,
+    "last_ts": 1499191886.1036038,
+    "t_start": "2017-07-04T17:09:01.049Z",
+    "t_end": "2017-07-04T18:11:26.103Z"
+   }
+  },
+  "DoS slowloris": {
+   "attack": {
+    "day": "wednesday",
+    "name": "DoS slowloris",
+    "attack_type": "OUT_OF_SCOPE",
+    "local_start": "2017-07-05 09:47",
+    "local_end": "2017-07-05 10:10",
+    "victim": "192.168.10.50",
+    "proto": "tcp",
+    "port": 80
+   },
+   "offset_hours": -3,
+   "src": "172.16.0.1",
+   "sources": {
+    "172.16.0.1": 37236
+   },
+   "first_ts": 1499258926.211817,
+   "last_ts": 1499260239.58551,
+   "packets": 37236,
+   "packets_before": 0,
+   "packets_after": 2,
+   "margin_before_seconds": 1800,
+   "margin_after_seconds": 180,
+   "t_start": "2017-07-05T12:48:46.211Z",
+   "t_end": "2017-07-05T13:10:39.585Z",
+   "extent": {
+    "first_ts": 1499258926.211817,
+    "last_ts": 1499260262.6093,
+    "t_start": "2017-07-05T12:48:46.211Z",
+    "t_end": "2017-07-05T13:11:02.609Z"
+   }
+  },
+  "DoS Slowhttptest": {
+   "attack": {
+    "day": "wednesday",
+    "name": "DoS Slowhttptest",
+    "attack_type": "OUT_OF_SCOPE",
+    "local_start": "2017-07-05 10:14",
+    "local_end": "2017-07-05 10:35",
+    "victim": "192.168.10.50",
+    "proto": "tcp",
+    "port": 80
+   },
+   "offset_hours": -3,
+   "src": "172.16.0.1",
+   "sources": {
+    "172.16.0.1": 32507
+   },
+   "first_ts": 1499260537.936806,
+   "last_ts": 1499261752.384512,
+   "packets": 32507,
+   "packets_before": 2,
+   "packets_after": 128,
+   "margin_before_seconds": 180,
+   "margin_after_seconds": 420,
+   "t_start": "2017-07-05T13:15:37.936Z",
+   "t_end": "2017-07-05T13:35:52.384Z",
+   "extent": {
+    "first_ts": 1499260537.936806,
+    "last_ts": 1499261764.416589,
+    "t_start": "2017-07-05T13:15:37.936Z",
+    "t_end": "2017-07-05T13:36:04.416Z"
+   }
+  },
+  "DoS Hulk": {
+   "attack": {
+    "day": "wednesday",
+    "name": "DoS Hulk",
+    "attack_type": "HTTP_FLOOD",
+    "local_start": "2017-07-05 10:43",
+    "local_end": "2017-07-05 11:00",
+    "victim": "192.168.10.50",
+    "proto": "tcp",
+    "port": 80
+   },
+   "offset_hours": -3,
+   "src": "172.16.0.1",
+   "sources": {
+    "172.16.0.1": 1245906
+   },
+   "first_ts": 1499262203.1947038,
+   "last_ts": 1499263257.712424,
+   "packets": 1245906,
+   "packets_before": 128,
+   "packets_after": 1046,
+   "margin_before_seconds": 420,
+   "margin_after_seconds": 540,
+   "t_start": "2017-07-05T13:43:23.194Z",
+   "t_end": "2017-07-05T14:00:57.712Z",
+   "extent": {
+    "first_ts": 1499262203.1947038,
+    "last_ts": 1499263337.1916978,
+    "t_start": "2017-07-05T13:43:23.194Z",
+    "t_end": "2017-07-05T14:02:17.191Z"
+   }
+  },
+  "DoS GoldenEye": {
+   "attack": {
+    "day": "wednesday",
+    "name": "DoS GoldenEye",
+    "attack_type": "HTTP_FLOOD",
+    "local_start": "2017-07-05 11:10",
+    "local_end": "2017-07-05 11:23",
+    "victim": "192.168.10.50",
+    "proto": "tcp",
+    "port": 80
+   },
+   "offset_hours": -3,
+   "src": "172.16.0.1",
+   "sources": {
+    "172.16.0.1": 66795
+   },
+   "first_ts": 1499263803.2317529,
+   "last_ts": 1499264408.915675,
+   "packets": 66795,
+   "packets_before": 1046,
+   "packets_after": 0,
+   "margin_before_seconds": 540,
+   "margin_after_seconds": 1800,
+   "t_start": "2017-07-05T14:10:03.231Z",
+   "t_end": "2017-07-05T14:20:08.915Z",
+   "extent": {
+    "first_ts": 1499263803.2317529,
+    "last_ts": 1499264408.915675,
+    "t_start": "2017-07-05T14:10:03.231Z",
+    "t_end": "2017-07-05T14:20:08.915Z"
+   }
+  },
+  "Heartbleed": {
+   "attack": {
+    "day": "wednesday",
+    "name": "Heartbleed",
+    "attack_type": "OUT_OF_SCOPE",
+    "local_start": "2017-07-05 15:12",
+    "local_end": "2017-07-05 15:32",
+    "victim": "192.168.10.51",
+    "proto": "tcp",
+    "port": 444
+   },
+   "offset_hours": -3,
+   "src": "172.16.0.1",
+   "sources": {
+    "172.16.0.1": 28412
+   },
+   "first_ts": 1499278335.650811,
+   "last_ts": 1499279563.2944548,
+   "packets": 28412,
+   "packets_before": 35,
+   "packets_after": 0,
+   "margin_before_seconds": 1800,
+   "margin_after_seconds": 1800,
+   "t_start": "2017-07-05T18:12:15.650Z",
+   "t_end": "2017-07-05T18:32:43.294Z",
+   "extent": {
+    "first_ts": 1499278335.650811,
+    "last_ts": 1499279563.2944548,
+    "t_start": "2017-07-05T18:12:15.650Z",
+    "t_end": "2017-07-05T18:32:43.294Z"
+   }
+  },
+  "PortScan": {
+   "attack": {
+    "day": "friday",
+    "name": "PortScan",
+    "attack_type": "PORT_SCAN",
+    "local_start": "2017-07-07 13:55",
+    "local_end": "2017-07-07 15:29",
+    "victim": "192.168.10.50",
+    "proto": "any",
+    "port": null
+   },
+   "offset_hours": -3,
+   "src": "172.16.0.1",
+   "sources": {
+    "172.16.0.1": 163059,
+    "172.16.0.2": 5
+   },
+   "first_ts": 1499446532.11709,
+   "last_ts": 1499451841.6992378,
+   "packets": 163059,
+   "packets_before": 4,
+   "packets_after": 0,
+   "margin_before_seconds": 1800,
+   "margin_after_seconds": 1560,
+   "t_start": "2017-07-07T16:55:32.117Z",
+   "t_end": "2017-07-07T18:24:01.699Z",
+   "extent": {
+    "first_ts": 1499446532.11709,
+    "last_ts": 1499451841.6992378,
+    "t_start": "2017-07-07T16:55:32.117Z",
+    "t_end": "2017-07-07T18:24:01.699Z"
+   }
+  },
+  "DDoS LOIT": {
+   "attack": {
+    "day": "friday",
+    "name": "DDoS LOIT",
+    "attack_type": "HTTP_FLOOD",
+    "local_start": "2017-07-07 15:56",
+    "local_end": "2017-07-07 16:16",
+    "victim": "192.168.10.50",
+    "proto": "tcp",
+    "port": 80
+   },
+   "offset_hours": -3,
+   "src": "172.16.0.1",
+   "sources": {
+    "172.16.0.1": 763838
+   },
+   "first_ts": 1499453791.796937,
+   "last_ts": 1499454972.217066,
+   "packets": 763838,
+   "packets_before": 0,
+   "packets_after": 0,
+   "margin_before_seconds": 1560,
+   "margin_after_seconds": 1800,
+   "t_start": "2017-07-07T18:56:31.796Z",
+   "t_end": "2017-07-07T19:16:12.217Z",
+   "extent": {
+    "first_ts": 1499453791.796937,
+    "last_ts": 1499454972.217066,
+    "t_start": "2017-07-07T18:56:31.796Z",
+    "t_end": "2017-07-07T19:16:12.217Z"
+   }
+  }
+ },
+ "scan_gap_seconds": 60.0,
+ "extent_gap_seconds": 60.0,
+ "port_scan_runs": [
+  {
+   "first_ts": 1499446532.11709,
+   "last_ts": 1499446654.252498,
+   "packets": 161,
+   "ports": 5,
+   "protocols": {
+    "tcp": 161
+   },
+   "syn_only": 104,
+   "t_start": "2017-07-07T16:55:32.117Z",
+   "t_end": "2017-07-07T16:57:34.252Z"
+  },
+  {
+   "first_ts": 1499446732.1478438,
+   "last_ts": 1499446836.4165618,
+   "packets": 262,
+   "ports": 5,
+   "protocols": {
+    "tcp": 262
+   },
+   "syn_only": 122,
+   "t_start": "2017-07-07T16:58:52.147Z",
+   "t_end": "2017-07-07T17:00:36.416Z"
+  },
+  {
+   "first_ts": 1499447640.9645789,
+   "last_ts": 1499447764.098368,
+   "packets": 434,
+   "ports": 5,
+   "protocols": {
+    "tcp": 434
+   },
+   "syn_only": 118,
+   "t_start": "2017-07-07T17:14:00.964Z",
+   "t_end": "2017-07-07T17:16:04.098Z"
+  },
+  {
+   "first_ts": 1499447829.551283,
+   "last_ts": 1499447948.5819318,
+   "packets": 39,
+   "ports": 2,
+   "protocols": {
+    "udp": 39
+   },
+   "syn_only": 0,
+   "t_start": "2017-07-07T17:17:09.551Z",
+   "t_end": "2017-07-07T17:19:08.581Z"
+  },
+  {
+   "first_ts": 1499449862.002719,
+   "last_ts": 1499449985.102304,
+   "packets": 59148,
+   "ports": 997,
+   "protocols": {
+    "icmp": 4,
+    "tcp": 59144
+   },
+   "syn_only": 58827,
+   "t_start": "2017-07-07T17:51:02.002Z",
+   "t_end": "2017-07-07T17:53:05.102Z"
+  },
+  {
+   "first_ts": 1499450055.181814,
+   "last_ts": 1499450160.372022,
+   "packets": 81568,
+   "ports": 998,
+   "protocols": {
+    "tcp": 81568
+   },
+   "syn_only": 80758,
+   "t_start": "2017-07-07T17:54:15.181Z",
+   "t_end": "2017-07-07T17:56:00.372Z"
+  },
+  {
+   "first_ts": 1499450593.7889829,
+   "last_ts": 1499450598.7917938,
+   "packets": 8,
+   "ports": 1,
+   "protocols": {
+    "tcp": 8
+   },
+   "syn_only": 2,
+   "t_start": "2017-07-07T18:03:13.788Z",
+   "t_end": "2017-07-07T18:03:18.791Z"
+  },
+  {
+   "first_ts": 1499450881.728451,
+   "last_ts": 1499451301.2367659,
+   "packets": 11958,
+   "ports": 1082,
+   "protocols": {
+    "tcp": 11579,
+    "udp": 228,
+    "icmp": 31,
+    "2": 60,
+    "132": 60
+   },
+   "syn_only": 11094,
+   "t_start": "2017-07-07T18:08:01.728Z",
+   "t_end": "2017-07-07T18:15:01.236Z"
+  },
+  {
+   "first_ts": 1499451685.8267238,
+   "last_ts": 1499451841.6992378,
+   "packets": 9481,
+   "ports": 1000,
+   "protocols": {
+    "icmp": 2,
+    "2": 2,
+    "udp": 1,
+    "132": 2,
+    "tcp": 9474
+   },
+   "syn_only": 9076,
+   "t_start": "2017-07-07T18:21:25.826Z",
+   "t_end": "2017-07-07T18:24:01.699Z"
+  }
+ ],
+ "ddos_check": {
+  "packets": 763838,
+  "by_protocol": {
+   "tcp/80": 763838
+  },
+  "tcp80_packets": 763838,
+  "tcp80_syn_only": 95683,
+  "tcp80_payload_packets": 95685,
+  "http_requests": 95685,
+  "active_seconds": 1095,
+  "duration_seconds": 1180.4,
+  "requests_per_active_second_median": 86,
+  "requests_per_active_second_max": 270,
+  "http_request_flood": true,
+  "criterion": "TCP/80 share >= 0.9 and request lines per TCP/80 payload segment >= 0.5"
+ },
+ "monday_attack_side_to_victims": {},
+ "manifests": {
+  "monday": [],
+  "tuesday": [
+   {
+    "attack_type": "OUT_OF_SCOPE",
+    "src_ip": "172.16.0.1",
+    "t_start": "2017-07-04T12:20:00.401Z",
+    "t_end": "2017-07-04T13:20:17.175Z",
+    "name": "FTP-Patator"
+   },
+   {
+    "attack_type": "SSH_BRUTEFORCE",
+    "src_ip": "172.16.0.1",
+    "t_start": "2017-07-04T17:09:01.049Z",
+    "t_end": "2017-07-04T18:00:59.801Z",
+    "name": "SSH-Patator"
+   }
+  ],
+  "wednesday": [
+   {
+    "attack_type": "OUT_OF_SCOPE",
+    "src_ip": "172.16.0.1",
+    "t_start": "2017-07-05T12:48:46.211Z",
+    "t_end": "2017-07-05T13:10:39.585Z",
+    "name": "DoS slowloris"
+   },
+   {
+    "attack_type": "OUT_OF_SCOPE",
+    "src_ip": "172.16.0.1",
+    "t_start": "2017-07-05T13:15:37.936Z",
+    "t_end": "2017-07-05T13:35:52.384Z",
+    "name": "DoS Slowhttptest"
+   },
+   {
+    "attack_type": "HTTP_FLOOD",
+    "src_ip": "172.16.0.1",
+    "t_start": "2017-07-05T13:43:23.194Z",
+    "t_end": "2017-07-05T14:00:57.712Z",
+    "name": "DoS Hulk"
+   },
+   {
+    "attack_type": "HTTP_FLOOD",
+    "src_ip": "172.16.0.1",
+    "t_start": "2017-07-05T14:10:03.231Z",
+    "t_end": "2017-07-05T14:20:08.915Z",
+    "name": "DoS GoldenEye"
+   },
+   {
+    "attack_type": "OUT_OF_SCOPE",
+    "src_ip": "172.16.0.1",
+    "t_start": "2017-07-05T18:12:15.650Z",
+    "t_end": "2017-07-05T18:32:43.294Z",
+    "name": "Heartbleed"
+   }
+  ],
+  "friday": [
+   {
+    "attack_type": "PORT_SCAN",
+    "src_ip": "172.16.0.1",
+    "t_start": "2017-07-07T16:55:32.117Z",
+    "t_end": "2017-07-07T16:57:34.252Z",
+    "name": "PortScan",
+    "run": 1
+   },
+   {
+    "attack_type": "PORT_SCAN",
+    "src_ip": "172.16.0.1",
+    "t_start": "2017-07-07T16:58:52.147Z",
+    "t_end": "2017-07-07T17:00:36.416Z",
+    "name": "PortScan",
+    "run": 2
+   },
+   {
+    "attack_type": "PORT_SCAN",
+    "src_ip": "172.16.0.1",
+    "t_start": "2017-07-07T17:14:00.964Z",
+    "t_end": "2017-07-07T17:16:04.098Z",
+    "name": "PortScan",
+    "run": 3
+   },
+   {
+    "attack_type": "PORT_SCAN",
+    "src_ip": "172.16.0.1",
+    "t_start": "2017-07-07T17:17:09.551Z",
+    "t_end": "2017-07-07T17:19:08.581Z",
+    "name": "PortScan",
+    "run": 4
+   },
+   {
+    "attack_type": "PORT_SCAN",
+    "src_ip": "172.16.0.1",
+    "t_start": "2017-07-07T17:51:02.002Z",
+    "t_end": "2017-07-07T17:53:05.102Z",
+    "name": "PortScan",
+    "run": 5
+   },
+   {
+    "attack_type": "PORT_SCAN",
+    "src_ip": "172.16.0.1",
+    "t_start": "2017-07-07T17:54:15.181Z",
+    "t_end": "2017-07-07T17:56:00.372Z",
+    "name": "PortScan",
+    "run": 6
+   },
+   {
+    "attack_type": "PORT_SCAN",
+    "src_ip": "172.16.0.1",
+    "t_start": "2017-07-07T18:03:13.788Z",
+    "t_end": "2017-07-07T18:03:18.791Z",
+    "name": "PortScan",
+    "run": 7
+   },
+   {
+    "attack_type": "PORT_SCAN",
+    "src_ip": "172.16.0.1",
+    "t_start": "2017-07-07T18:08:01.728Z",
+    "t_end": "2017-07-07T18:15:01.236Z",
+    "name": "PortScan",
+    "run": 8
+   },
+   {
+    "attack_type": "PORT_SCAN",
+    "src_ip": "172.16.0.1",
+    "t_start": "2017-07-07T18:21:25.826Z",
+    "t_end": "2017-07-07T18:24:01.699Z",
+    "name": "PortScan",
+    "run": 9
+   },
+   {
+    "attack_type": "HTTP_FLOOD",
+    "src_ip": "172.16.0.1",
+    "t_start": "2017-07-07T18:56:31.796Z",
+    "t_end": "2017-07-07T19:16:12.217Z",
+    "name": "DDoS LOIT"
+   }
+  ]
+ }
+}

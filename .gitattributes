@@ -1,0 +1,16 @@
+# Force LF line endings for all text files in the repo and on checkout.
+# This project's actual runtime targets (Defender/Victim/Attacker VMs) are
+# Linux; Windows is only the editing machine. CRLF in a .sh script breaks
+# it on Linux ("$'\r': command not found"), so don't let autocrlf drift.
+* text=auto eol=lf
+
+*.pcap binary
+*.pcapng binary
+*.parquet binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pkl binary
+
+# Phase 5C: the freeze list (experiments/cicids2017/freeze.json) pins these bytes, CRLF included; keep them as is.
+experiments/cicids2017/calibration-data.json -text

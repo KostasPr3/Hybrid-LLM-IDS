@@ -1,0 +1,2 @@
+{"attack_type": "SSH_BRUTEFORCE", "src_ip": "192.168.56.10", "t_start": "2026-10-25T21:31:35Z", "t_end": "2026-10-25T21:32:36Z"}
+{"attack_type": "HTTP_FLOOD", "src_ip": "192.168.56.10", "t_start": "2026-10-25T21:33:35Z", "t_end": "2026-10-25T21:34:05Z"}

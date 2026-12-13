@@ -1,0 +1,201 @@
+/home/kostas/ptyxiaki/.venv/lib/python3.14/site-packages/scapy/layers/tls/crypto/groups.py:25: CryptographyDeprecationWarning: Diffie-Hellman over finite fields (FFDH) is deprecated and support will be removed in a future release. Use a more modern key exchange algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dh import DHParameterNumbers
+INFO ptyxiaki.mitigate.runner: dry-run agent command: setup
+INFO ptyxiaki.mitigate.firewall: mitigation ready via dry-run (nothing is executed): ttl 300 s, never blocking 192.168.56.1, 192.168.56.20, 192.168.56.30; ip-mac policy learn, 4 static/learned bindings
+INFO ptyxiaki.detect.rules: LLM gemma3:4b at http://192.168.56.1:11434 loaded in 17104 ms; prompt v2 ecb3d765b246
+INFO ptyxiaki.capture.sniffer: capture receive buffer: requested 16777216 bytes, Linux reports 33554432 (32.0 MiB, twice the request unless capped)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: blocked 192.168.56.40 for 300 s (ssh_bruteforce, 0.006 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.014 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.004 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.008 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (ssh_bruteforce, 0.004 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.011 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.008 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (ssh_bruteforce, 0.008 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.004 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.006 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.014 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (ssh_bruteforce, 0.004 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.004 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.005 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (ssh_bruteforce, 0.003 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.004 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.006 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.005 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.005 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.006 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: blocked 192.168.56.10 for 300 s (ssh_bruteforce, 0.004 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (ssh_bruteforce, 0.003 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.004 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.001 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (ssh_bruteforce, 0.007 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.004 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (ssh_bruteforce, 0.003 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.007 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (ssh_bruteforce, 0.006 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.007 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (ssh_bruteforce, 0.005 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.004 s after the alert)
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (LLM: unique_ports 101, syn_count 97, ack_count 394: probing many ports.) - taken as reply traffic; the source may be spoofed
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (ssh_bruteforce, 0.003 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.10 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.10 for 300 s (ssh_bruteforce, 0.001 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.003 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.004 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.004 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.004 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.003 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.005 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.004 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.008 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.003 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.003 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.004 s after the alert)
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (LLM: conns_per_ip 101, unique_ports 101, syn_count 99: probing many ports.) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (LLM: conns_per_ip 105, unique_ports 105, syn_count 95: probing many ports.) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.detect.rules.filters: protected host 192.168.56.20: not alerting on port_scan (LLM: unique_ports 109, syn_count 99, ack_count 794: probing many ports.) - taken as reply traffic; the source may be spoofed
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (ssh_bruteforce, 0.004 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.004 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.004 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.004 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.004 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.007 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.009 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.002 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.004 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.004 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.008 s after the alert)
+INFO ptyxiaki.mitigate.runner: dry-run agent command: block 192.168.56.40 300
+INFO ptyxiaki.mitigate.firewall: refreshed block on 192.168.56.40 for 300 s (http_flood, 0.004 s after the alert)
+WARNING ptyxiaki.mitigate.firewall: refusing to block '192.168.56.20' for syn_flood: protected or whitelisted host (the source may be spoofed)
+--- detection summary ---
+llm_decisions: 123
+llm_attack_decisions: 100
+llm_parse_failures: 0
+llm_transient_errors: 0
+llm_skipped_filtered: 10
+llm_queue_dropped: 161
+llm_abandoned: 0
+llm_callback_errors: 0
+llm_worker_errors: 0
+llm_backend_refused: 0
+llm_queue_wait_p50_ms: 207978.4
+llm_queue_wait_p95_ms: 280125.0
+llm_inference_p50_ms: 4372.1
+llm_inference_p95_ms: 4945.2
+alerts_protected: 4
+alerts_whitelisted: 0
+alerts_suppressed: 0
+alerts_cooldown: 0
+alerts_out_of_order: 0
+alerts_undated: 0
+alerts_fired: 96
+HTTP_FLOOD: 43
+SSH_BRUTEFORCE: 14
+SYN_FLOOD: 39
+capture_kernel_packets: 118554
+capture_kernel_drops: 0
+blocks_requested: 96
+blocks_applied: 2
+blocks_refreshed: 55
+blocks_refused: 39
+blocks_refused_ipmac: 0
+ipmac_unverified_blocks: 0
+blocks_failed: 0
+block_retries: 0
+blocks_abandoned: 0
+ipmac_bindings: 4
+ipmac_conflicts: 0

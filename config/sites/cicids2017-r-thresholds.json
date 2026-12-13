@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "status": "frozen",
+  "frozen": "2026-11-22",
+  "condition": "R (Phase 5C, CIC-IDS2017); condition T uses the rules' DEFAULT_THRESHOLDS unchanged",
+  "approved": "2026-11-22, by the user (Phase 5C spec, decision 7 and amendment 2026-11-22 (b), point 1)",
+  "derived_from": "the calibration part of CIC-IDS2017 only; tables in experiments/cicids2017/calibration.md",
+  "thresholds": {
+    "ssh_bruteforce": {"min_attempts": 6},
+    "http_flood": {"min_http_rate": 92.6},
+    "port_scan": {"min_unique_ports": 170},
+    "syn_flood": {"min_syn": 200},
+    "udp_flood": {"min_udp_rate": 1193.6},
+    "icmp_flood": {"min_icmp_rate": 100.0}
+  }
+}

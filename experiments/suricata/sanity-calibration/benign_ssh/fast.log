@@ -1,0 +1,12 @@
+10/04/2026-20:00:54.984082  [**] [1:2100366:8] GPL ICMP PING *NIX [**] [Classification: Misc activity] [Priority: 3] {ICMP} 192.168.56.10:8 -> 192.168.56.20:0
+10/04/2026-20:00:55.117501  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.56.10:51394 -> 192.168.56.20:22
+10/04/2026-20:00:55.169477  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.56.20:22 -> 192.168.56.10:51394
+10/04/2026-20:01:00.970627  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.56.10:36764 -> 192.168.56.20:22
+10/04/2026-20:01:01.002002  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.56.20:22 -> 192.168.56.10:36764
+10/04/2026-20:01:06.797961  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.56.10:36774 -> 192.168.56.20:22
+10/04/2026-20:01:06.829680  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.56.20:22 -> 192.168.56.10:36774
+10/04/2026-20:01:10.773695  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.56.10:58692 -> 192.168.56.20:22
+10/04/2026-20:01:10.805834  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.56.20:22 -> 192.168.56.10:58692
+10/04/2026-20:01:16.591665  [**] [1:2001219:20] ET SCAN Potential SSH Scan [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.56.10:58698 -> 192.168.56.20:22
+10/04/2026-20:01:16.608895  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.56.10:58698 -> 192.168.56.20:22
+10/04/2026-20:01:16.647021  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.56.20:22 -> 192.168.56.10:58698

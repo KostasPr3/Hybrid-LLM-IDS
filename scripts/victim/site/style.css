@@ -1,0 +1,5 @@
+/* Test site for the Phase 2C.1 lab: static, no server-side code. */
+body { font-family: sans-serif; margin: 2rem; background: #fafafa; color: #222; }
+h1 { font-size: 1.4rem; }
+.tiles { display: grid; grid-template-columns: repeat(4, 160px); gap: 8px; }
+.tiles img { display: block; }

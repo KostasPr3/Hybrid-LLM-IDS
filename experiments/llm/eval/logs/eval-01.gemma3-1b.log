@@ -1,0 +1,37 @@
+INFO ptyxiaki.detect.llm: eval-01: 1021 records, 0 already decided; prompt v2 ecb3d765b246; -> experiments\llm\eval\eval-01.ollama.gemma3-1b.predictions.jsonl
+--- LLM run summary ---
+load_ms: 6787
+decided: 553
+skipped_filtered: 45
+transient_errors: 423
+written: 1021
+parse_ok_rate: 1.000 (553/553)
+latency_p50_ms: 1947
+latency_p95_ms: 2177
+labels: BENIGN 6, HTTP_FLOOD 139, PORT_SCAN 1, SSH_BRUTEFORCE 407
+WARNING: 423 transient errors (5xx / timeout / network): not decided, not scored; rerun the same command to retry them
+wrote -> experiments\llm\eval\eval-01.ollama.gemma3-1b.predictions.jsonl
+INFO ptyxiaki.detect.llm: eval-01: 1021 records, 598 already decided; prompt v2 ecb3d765b246; -> experiments\llm\eval\eval-01.ollama.gemma3-1b.predictions.jsonl
+--- LLM run summary ---
+load_ms: 64
+already_done: 598
+decided: 369
+transient_errors: 54
+written: 423
+parse_ok_rate: 1.000 (369/369)
+latency_p50_ms: 1799
+latency_p95_ms: 1909
+labels: BENIGN 10, HTTP_FLOOD 85, SSH_BRUTEFORCE 274
+WARNING: 54 transient errors (5xx / timeout / network): not decided, not scored; rerun the same command to retry them
+wrote -> experiments\llm\eval\eval-01.ollama.gemma3-1b.predictions.jsonl
+INFO ptyxiaki.detect.llm: eval-01: 1021 records, 967 already decided; prompt v2 ecb3d765b246; -> experiments\llm\eval\eval-01.ollama.gemma3-1b.predictions.jsonl
+--- LLM run summary ---
+load_ms: 62
+already_done: 967
+decided: 54
+written: 54
+parse_ok_rate: 1.000 (54/54)
+latency_p50_ms: 1836
+latency_p95_ms: 1933
+labels: HTTP_FLOOD 8, SSH_BRUTEFORCE 46
+wrote -> experiments\llm\eval\eval-01.ollama.gemma3-1b.predictions.jsonl

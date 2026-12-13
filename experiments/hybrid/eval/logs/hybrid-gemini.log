@@ -1,0 +1,10 @@
+INFO ptyxiaki.detect.hybrid: eval-03: 1125 records, 0 already done; zones 81cb65316363, prompt v2 ecb3d765b246; -> experiments\hybrid\eval\eval-03.hybrid.gemini.gemini-3.8-flash.predictions.jsonl
+--- hybrid run summary ---
+llm_calls: 474
+routed_clear_attack: 506
+routed_clear_benign: 145
+routed_confirm: 25
+routed_escalate: 449
+written: 1125
+wrote -> experiments\hybrid\eval\eval-03.hybrid.gemini.gemini-3.8-flash.predictions.jsonl
+attempt 1 rc=0 {"rows_total": 1125, "decided": 1125, "skipped_filtered": 0, "parse_failures": 0, "transient_error": 0, "http_400": 0, "p50_ms": null, "p95_ms": null}

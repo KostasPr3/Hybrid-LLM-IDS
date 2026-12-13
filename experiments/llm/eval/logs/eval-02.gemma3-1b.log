@@ -1,0 +1,50 @@
+INFO ptyxiaki.detect.llm: eval-02: 1015 records, 0 already decided; prompt v2 ecb3d765b246; -> experiments\llm\eval\eval-02.ollama.gemma3-1b.predictions.jsonl
+--- LLM run summary ---
+load_ms: 62
+decided: 892
+skipped_filtered: 42
+transient_errors: 81
+written: 1015
+parse_ok_rate: 1.000 (892/892)
+latency_p50_ms: 1805
+latency_p95_ms: 1913
+labels: BENIGN 17, HTTP_FLOOD 174, PORT_SCAN 1, SSH_BRUTEFORCE 700
+WARNING: 81 transient errors (5xx / timeout / network): not decided, not scored; rerun the same command to retry them
+wrote -> experiments\llm\eval\eval-02.ollama.gemma3-1b.predictions.jsonl
+INFO ptyxiaki.detect.llm: eval-02: 1015 records, 934 already decided; prompt v2 ecb3d765b246; -> experiments\llm\eval\eval-02.ollama.gemma3-1b.predictions.jsonl
+--- LLM run summary ---
+load_ms: 66
+already_done: 934
+decided: 61
+transient_errors: 20
+written: 81
+parse_ok_rate: 1.000 (61/61)
+latency_p50_ms: 1842
+latency_p95_ms: 1909
+labels: HTTP_FLOOD 8, SSH_BRUTEFORCE 53
+WARNING: 20 transient errors (5xx / timeout / network): not decided, not scored; rerun the same command to retry them
+wrote -> experiments\llm\eval\eval-02.ollama.gemma3-1b.predictions.jsonl
+INFO ptyxiaki.detect.llm: eval-02: 1015 records, 995 already decided; prompt v2 ecb3d765b246; -> experiments\llm\eval\eval-02.ollama.gemma3-1b.predictions.jsonl
+--- LLM run summary ---
+load_ms: 62
+already_done: 995
+decided: 12
+transient_errors: 8
+written: 20
+parse_ok_rate: 1.000 (12/12)
+latency_p50_ms: 1809
+latency_p95_ms: 1908
+labels: HTTP_FLOOD 3, SSH_BRUTEFORCE 9
+WARNING: 8 transient errors (5xx / timeout / network): not decided, not scored; rerun the same command to retry them
+wrote -> experiments\llm\eval\eval-02.ollama.gemma3-1b.predictions.jsonl
+INFO ptyxiaki.detect.llm: eval-02: 1015 records, 1007 already decided; prompt v2 ecb3d765b246; -> experiments\llm\eval\eval-02.ollama.gemma3-1b.predictions.jsonl
+--- LLM run summary ---
+load_ms: 62
+already_done: 1007
+decided: 8
+written: 8
+parse_ok_rate: 1.000 (8/8)
+latency_p50_ms: 1837
+latency_p95_ms: 1888
+labels: HTTP_FLOOD 1, SSH_BRUTEFORCE 7
+wrote -> experiments\llm\eval\eval-02.ollama.gemma3-1b.predictions.jsonl
