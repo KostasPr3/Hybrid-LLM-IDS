@@ -5,7 +5,7 @@ This repository is the code, data provenance and evaluation of my undergraduate 
 which answers that question in an isolated 4-VM lab: a detector that summarises network
 traffic in 2-second windows, decides with **calibrated rules, local LLMs (gemma3), a cloud
 LLM (Gemini), classic ML (Random Forest, XGBoost) or a hybrid of rules + LLM**, and blocks
-the attacker on the victim's `nftables` firewall — with a SOC-style console where a human
+the attacker on the victim's `nftables` firewall,  with a SOC-style console where a human
 approves every block that rests on the model alone.
 
 ![SOC console: live overview of a run](docs/figures/readme/soc-overview.png)
