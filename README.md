@@ -1,4 +1,4 @@
-# Hybrid LLM IDS/IPS — calibrated rules, LLMs and a human in the loop
+# Hybrid LLM IDS/IPS - calibrated rules, LLMs and a human in the loop
 
 Can a large language model make an intrusion prevention system better, or just noisier?
 This repository is the code, data provenance and evaluation of my undergraduate thesis,
